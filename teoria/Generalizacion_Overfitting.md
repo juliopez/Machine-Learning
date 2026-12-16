@@ -14,13 +14,13 @@ Al finalizar la sesión, el estudiante debería ser capaz de:
 * Relacionar complejidad del modelo y cantidad/calidad de datos con el riesgo de sobreajuste.
 * Comprender la relación entre sesgo y varianza.
 * Identificar estrategias generales para reducir el *overfitting*.
-* Relacionar estos conceptos con la preparación del dataset y el posterior entrenamiento de la CNN del proyecto integrador.
+* Relacionar estos conceptos con la preparación del dataset y el posterior entrenamiento de la CNN del proyecto práctico.
 
 ---
 
 # 2. El objetivo no es memorizar
 
-Durante la Semana 1 introdujimos una idea fundamental:
+En el tema «Introducción al Machine Learning» introdujimos una idea fundamental:
 
 **Machine Learning no significa memorizar los datos de entrenamiento.**
 
@@ -165,7 +165,7 @@ Esto demuestra que el *overfitting* no siempre significa literalmente memorizar 
 
 # 7. Train, Validation y Test
 
-Durante la Semana 6 dividimos el dataset en tres conjuntos.
+En el tema «Preparación y etiquetado» dividimos el dataset en tres conjuntos.
 
 Ahora podemos comprender con mayor precisión por qué cada uno es necesario.
 
@@ -453,7 +453,7 @@ Por tanto:
 
 **diversidad de ejemplos → mayor oportunidad de aprender patrones generales**
 
-Esta relación será importante durante la Semana 8 cuando trabajemos *data augmentation*.
+Esta relación será importante En el tema «Validación y aumento de datos» cuando trabajemos *data augmentation*.
 
 ---
 
@@ -693,15 +693,15 @@ sigue siendo:
 
 **gato**
 
-Esta técnica será desarrollada con mayor profundidad en la Semana 8.
+Esta técnica será desarrollada con mayor profundidad En el tema «Validación y aumento de datos».
 
 ---
 
-# 25. Overfitting y el proyecto integrador
+# 25. Overfitting y el proyecto práctico
 
-El proyecto integrador de clasificación de imágenes será especialmente sensible al sobreajuste.
+El proyecto práctico de clasificación de imágenes será especialmente sensible al sobreajuste.
 
-Cada dupla deberá considerar:
+cada equipo de trabajo deberá considerar:
 
 * número de imágenes;
 * cantidad de clases;
@@ -911,7 +911,7 @@ El modelo podría reconocer patrones casi idénticos y obtener una puntuación m
 
 Pero ese resultado no representa correctamente su capacidad frente a imágenes realmente nuevas.
 
-Por eso la preparación realizada en la Semana 6 influye directamente en la validez de la evaluación.
+Por eso la preparación realizada En el tema «Preparación y etiquetado» influye directamente en la validez de la evaluación.
 
 ---
 
@@ -1044,7 +1044,7 @@ Un modelo obtiene 55% tanto en entrenamiento como en validación.
 
 ### Caso 3
 
-Una dupla utiliza las imágenes de prueba para decidir cuántas épocas debe entrenar.
+un equipo de trabajo utiliza las imágenes de prueba para decidir cuántas épocas debe entrenar.
 
 **Pregunta:** ¿Por qué esta estrategia es incorrecta?
 
@@ -1068,7 +1068,7 @@ Un clasificador obtiene menor accuracy de entrenamiento después de aplicar drop
 
 ---
 
-# 37. Síntesis de la Semana 7
+# 37. Síntesis conceptual
 
 Al finalizar esta sesión deben quedar instaladas ocho ideas fundamentales:
 
@@ -1080,20 +1080,4 @@ Al finalizar esta sesión deben quedar instaladas ocho ideas fundamentales:
 6. **Cantidad, diversidad de datos y complejidad del modelo influyen en la capacidad de generalización.**
 7. **Early stopping, regularización, dropout y data augmentation son estrategias que pueden contribuir a reducir el overfitting.**
 8. **La evaluación de un modelo debe considerar no solamente cuánto acierta, sino sobre qué datos se calculó ese desempeño.**
-
-### Hacia la Semana 8
-
-Durante la Unidad 2 hemos avanzado desde la construcción del dataset hacia la evaluación de su capacidad para producir modelos generalizables:
-
-**Semana 5:** ¿Qué datos necesitamos?
-
-**Semana 6:** ¿Cómo los limpiamos, etiquetamos, transformamos y dividimos?
-
-**Semana 7:** ¿Cómo evitamos que el modelo simplemente memorice esos datos?
-
-La **Semana 8** cerrará la unidad abordando:
-
-**¿Cómo validamos de manera más robusta nuestros datos y modelos y cómo podemos aumentar la diversidad del conjunto de entrenamiento?**
-
-Para ello estudiaremos **validación cruzada, evaluación del conjunto de datos y data augmentation**, cerrando además la preparación del **dataset definitivo del proyecto integrador**.
 
