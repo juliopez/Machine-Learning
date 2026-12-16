@@ -23,9 +23,9 @@ Las dos imágenes se encuentran incorporadas y explicadas en la [guía de métri
 
 ## Continuar aprendiendo
 
-- [Ruta de notebooks prácticos](../03_Notebooks/README.md): actividades ejecutables en Google Colab, desde exploración de datos hasta redes neuronales y despliegue.
-- [Datasets](../02_Datasets/): conjuntos de datos y archivos utilizados en las prácticas.
-- [Simuladores interactivos](../06_Simuladores/): recursos visuales para explorar conceptos de redes neuronales y CNN.
-- [Portal de recursos educativos abiertos](https://juliopez.github.io/Taller-Fundamentos-Data-Science-Python/): acceso general al material disponible.
+- [Ruta de notebooks prácticos](../notebooks/README.md): actividades ejecutables en Google Colab, desde exploración de datos hasta redes neuronales y despliegue.
+- [Datasets](../datasets/): conjuntos de datos y archivos utilizados en las prácticas.
+- [Simuladores interactivos](../simuladores/): recursos visuales para explorar conceptos de redes neuronales y CNN.
+- [Portal de recursos educativos abiertos](../README.md): acceso general al material disponible.
 
 Puedes volver a esta carpeta cada vez que necesites interpretar los resultados de un experimento: **no es una etapa obligatoria de una secuencia fija, sino un material de apoyo transversal**.
