@@ -1034,7 +1034,7 @@ Por tanto:
 
 **los datos sintéticos heredan las limitaciones de los datos utilizados para entrenarlos.**
 
-Esto conecta directamente con los conceptos de calidad y representatividad estudiados en UA2.
+Esto conecta directamente con los conceptos de calidad y representatividad de la preparación de datos.
 
 ---
 
