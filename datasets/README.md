@@ -21,6 +21,12 @@ Algunos datasets contienen **datos sintéticos** o inconsistencias intencionales
 4. **Prepara el conjunto:** documenta las transformaciones y separa entrenamiento, validación y prueba cuando corresponda.
 5. **Experimenta e interpreta:** aplica tus métodos y justifica los resultados con evidencia.
 
+## Actividad práctica: diagnóstico de calidad de datos
+
+Analiza el [dataset de clientes de retail](01_clientes_retail_video_limpieza.csv) e identifica los problemas de calidad y preparación que deben resolverse antes de utilizarlo en Machine Learning.
+
+Para cada problema, describe qué encontraste, cómo lo detectaste, qué tratamiento propones y, cuando sea posible, implementa la solución en Python.
+
 ## Consideraciones importantes
 
 - Los datasets de ejemplo no deben confundirse con estadísticas oficiales ni con datos de personas reales cuando se identifican como sintéticos.
