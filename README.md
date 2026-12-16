@@ -19,3 +19,8 @@ Recursos educativos para Machine Learning, Deep Learning y MLOps. Material docen
 ## Procedencia y estado
 
 Material consolidado a partir de los recursos docentes de 2026 para su reutilización docente. Véase [migración](MIGRACION.md) e [inventario de procedencia](MIGRACION_INVENTARIO.tsv). Los repositorios originales se conservan. La validación funcional y las condiciones de reutilización por recurso están pendientes.
+
+
+## Licencias
+
+Material docente propio: **CC BY 4.0**. Código propio: **MIT**. Se respetan las licencias preexistentes y los derechos de terceros. Consulta [Licencias y atribución](LICENCIAS.md).
