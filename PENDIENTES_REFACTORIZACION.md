@@ -30,3 +30,5 @@ Actualizar este registro después de cada bloque con evidencia de commits y limi
 ## Incidencia de revisión PDF
 - 5.4 sigue abierta: descarga directa de Semana_01.pdf desde raw.githubusercontent.com falló por resolución DNS en el entorno de ejecución. No se inspeccionó ni modificó ningún PDF. Alternativa: proporcionar ZIP de presentaciones o extracción local verificable. Se permite avanzar en tareas independientes sin cerrar 5.4.
 - Revisión inicial del README de proyectos/clasificador-imagenes: ya describe una aplicación técnica, sin rúbricas ni año académico; falta revisar los demás recursos relacionados antes de cerrar 5.5.
+
+- 5.5: revisados app.py, model_contract.json y README del clasificador; sin instrucciones académicas en estos archivos. Reformulada teoría/Validacion_Soluciones.md como guía técnica (commit 9af3c3a8eeb0a809347a0a2433402bfbeb0ae9ee). Pendiente revisión transversal de referencias en otros documentos y PDFs; no se ejecutó inferencia.
