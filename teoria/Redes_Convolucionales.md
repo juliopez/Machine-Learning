@@ -15,13 +15,13 @@ Al finalizar la sesión, el estudiante debería ser capaz de:
 * Identificar la progresión desde características simples hacia representaciones más complejas.
 * Comprender la estructura general de una CNN para clasificación.
 * Implementar conceptualmente una CNN sencilla utilizando Keras.
-* Relacionar esta arquitectura con el núcleo del proyecto integrador.
+* Relacionar esta arquitectura con el núcleo del proyecto práctico.
 
 ---
 
 # 2. El problema de utilizar redes densas con imágenes
 
-Durante la Semana 4 construimos conceptualmente una red neuronal básica.
+En el tema «Redes neuronales» construimos conceptualmente una red neuronal básica.
 
 Supongamos una imagen:
 
@@ -395,7 +395,7 @@ Finalmente:
 
 **partes → objetos**
 
-Esta progresión constituye el aprendizaje jerárquico de representaciones estudiado durante la Semana 9.
+Esta progresión constituye el aprendizaje jerárquico de representaciones estudiado En el tema «Fundamentos de Deep Learning».
 
 ---
 
@@ -1193,7 +1193,7 @@ Arquitectura conceptual:
 
 **Clasificación**
 
-Esta combinación será especialmente relevante para el proyecto integrador.
+Esta combinación será especialmente relevante para el proyecto práctico.
 
 ---
 
@@ -1268,7 +1268,7 @@ sino como:
 
 # 39. Diseñar antes de copiar
 
-Cada dupla debería poder justificar preguntas como:
+cada equipo de trabajo debería poder justificar preguntas como:
 
 **¿Cuál es el tamaño de entrada?**
 
@@ -1449,7 +1449,7 @@ la predicción será:
 
 **Vidrio — 88%**
 
-Este flujo es exactamente el que utilizará la aplicación final del proyecto integrador.
+Este flujo es exactamente el que utilizará la aplicación final del proyecto práctico.
 
 ---
 
@@ -1545,11 +1545,11 @@ Por tanto:
 
 ---
 
-# 49. Aplicación al proyecto integrador
+# 49. Aplicación al proyecto práctico
 
-A partir de esta semana comienza directamente la construcción del **núcleo técnico del proyecto integrador**.
+A partir de esta semana comienza directamente la construcción del **núcleo técnico del proyecto práctico**.
 
-Cada dupla utilizará:
+cada equipo de trabajo utilizará:
 
 **dataset preparado**
 
@@ -1696,7 +1696,7 @@ Validation = 68%
 
 ### Caso 6
 
-Una dupla utiliza cuatro clases pero su capa final posee diez neuronas con Softmax.
+un equipo de trabajo utiliza cuatro clases pero su capa final posee diez neuronas con Softmax.
 
 **Pregunta:** ¿Qué inconsistencia existe?
 
@@ -1708,7 +1708,7 @@ El modelo tiene buen accuracy global, pero clasifica correctamente solo la mitad
 
 ---
 
-# 52. Síntesis de la Semana 10
+# 52. Síntesis conceptual
 
 Al finalizar esta sesión deben quedar instaladas diez ideas fundamentales:
 
@@ -1721,21 +1721,5 @@ Al finalizar esta sesión deben quedar instaladas diez ideas fundamentales:
 7. **Una CNN combina una etapa de extracción de características con una etapa final de clasificación.**
 8. **El número de clases debe reflejarse correctamente en la capa de salida.**
 9. **El modelo debe evaluarse no solo mediante accuracy global, sino también analizando su comportamiento por clase y sus errores.**
-10. **La CNN constituye el núcleo técnico del proyecto integrador y deberá ser diseñada, entrenada, evaluada y posteriormente almacenada como modelo definitivo.**
-
-### Hacia la Semana 11
-
-Hasta ahora, dentro de la Unidad 3, hemos avanzado desde:
-
-**Semana 9:** ¿Qué es Deep Learning y cómo se estructura una red profunda?
-
-hacia:
-
-**Semana 10:** ¿Cómo puede una CNN aprender características visuales y clasificar imágenes?
-
-La siguiente sesión ampliará el panorama hacia otro tipo de información:
-
-**¿Qué ocurre cuando los datos poseen un orden temporal o secuencial y el contexto anterior influye en el siguiente elemento?**
-
-La **Semana 11** abordará **redes para datos secuenciales, particularmente LSTM, y su aplicación en texto y secuencias**, manteniendo la CNN como arquitectura central del proyecto integrador.
+10. **La CNN constituye el núcleo técnico del proyecto práctico y deberá ser diseñada, entrenada, evaluada y posteriormente almacenada como modelo definitivo.**
 
