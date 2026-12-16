@@ -181,7 +181,7 @@ Puede resultar más sencillo para proyectos pequeños.
 
 No necesitamos necesariamente pagar infraestructura remota.
 
-Para nuestro proyecto académico, esta opción puede ser perfectamente válida.
+Para un prototipo, esta opción puede ser perfectamente válida.
 
 ---
 
@@ -1341,7 +1341,7 @@ Una API abierta sin control podría recibir:
 * solicitudes masivas;
 * contenido inválido.
 
-Aunque el proyecto sea académico, reconocer estas amenazas forma parte de una implementación profesional.
+Incluso en un prototipo, reconocer estas amenazas forma parte de una implementación profesional.
 
 ---
 
@@ -1848,7 +1848,7 @@ Por tanto:
 
 ---
 
-# 65. Preguntas para discusión en clase
+# 65. Preguntas para reflexión y análisis
 
 ### Caso 1
 
