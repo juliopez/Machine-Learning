@@ -1639,7 +1639,7 @@ Este modelo será una primera versión antes de experimentar con alternativas m�
 
 ---
 
-# 51. Preguntas para discusión en clase
+# 51. Preguntas para reflexión y análisis
 
 ### Caso 1
 
