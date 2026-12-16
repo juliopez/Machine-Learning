@@ -1109,7 +1109,7 @@ Las arquitecturas responden a diferentes estructuras de datos.
 | Dato típico              | Imagen              | Texto / serie temporal    |
 | Relación importante      | Vecindad espacial   | Orden temporal/secuencial |
 | Operación característica | Convolución         | Recurrencia y memoria     |
-| Proyecto integrador      | **Sí**              | No como modelo central    |
+| proyecto práctico      | **Sí**              | No como modelo central    |
 
 Por tanto:
 
@@ -1222,7 +1222,7 @@ como paradigma fundamental.
 
 # 44. ¿Qué debemos retener para el curso?
 
-No necesitamos convertir el proyecto integrador en un proyecto LSTM.
+No necesitamos convertir el proyecto práctico en un proyecto LSTM.
 
 La finalidad de esta sesión es reconocer que diferentes tipos de datos requieren arquitecturas diferentes.
 
@@ -1246,9 +1246,9 @@ Esto permite construir un mapa más amplio de Deep Learning.
 
 ---
 
-# 45. Aplicación indirecta al proyecto integrador
+# 45. Aplicación indirecta al proyecto práctico
 
-Aunque el modelo final seguirá siendo una CNN, esta semana entrega una competencia importante:
+Aunque el modelo final seguirá siendo una CNN, este tema desarrolla una competencia importante:
 
 **seleccionar una arquitectura en función de la estructura del problema.**
 
@@ -1370,7 +1370,7 @@ Un problema requiere analizar simultáneamente qué aparece en cada frame de un 
 
 ---
 
-# 48. Síntesis de la Semana 11
+# 48. Síntesis conceptual
 
 Al finalizar esta sesión deben quedar instaladas nueve ideas fundamentales:
 
@@ -1383,24 +1383,4 @@ Al finalizar esta sesión deben quedar instaladas nueve ideas fundamentales:
 7. **LSTM puede aplicarse a texto, series temporales y otros datos secuenciales.**
 8. **CNN y LSTM responden a estructuras diferentes: principalmente espacial y secuencial, respectivamente.**
 9. **Seleccionar una arquitectura adecuada requiere comprender primero la naturaleza de los datos y del problema.**
-
-### Hacia la Semana 12
-
-Dentro de la Unidad 3 hemos revisado:
-
-**Semana 9:** fundamentos de Deep Learning.
-
-**Semana 10:** CNN para aprender patrones espaciales y clasificar imágenes.
-
-**Semana 11:** LSTM para aprender dependencias dentro de secuencias.
-
-La siguiente sesión ampliará nuevamente el mapa de arquitecturas mediante dos enfoques diferentes:
-
-**¿Puede una red aprender una representación comprimida de los datos?**
-
-y:
-
-**¿Puede una red aprender a generar ejemplos nuevos?**
-
-La **Semana 12** abordará **Autoencoders y Redes Generativas Adversarias (GAN)**, revisando su funcionamiento conceptual, diferencias y principales aplicaciones.
 
