@@ -18,4 +18,4 @@ Recursos educativos para Machine Learning, Deep Learning y MLOps. Material docen
 
 ## Procedencia y estado
 
-Material consolidado a partir de los recursos docentes de 2026 para preparar el año académico 2027. Véase [migración](MIGRACION.md) e [inventario de procedencia](MIGRACION_INVENTARIO.tsv). Los repositorios originales se conservan. La validación funcional y las condiciones de reutilización por recurso están pendientes.
+Material consolidado a partir de los recursos docentes de 2026 para su reutilización docente. Véase [migración](MIGRACION.md) e [inventario de procedencia](MIGRACION_INVENTARIO.tsv). Los repositorios originales se conservan. La validación funcional y las condiciones de reutilización por recurso están pendientes.
