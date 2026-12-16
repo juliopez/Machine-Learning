@@ -15,14 +15,14 @@ Al finalizar la sesión, el estudiante debería ser capaz de:
 * Explicar qué es *data augmentation*.
 * Identificar transformaciones válidas e inválidas en imágenes.
 * Comprender cómo el aumento de datos puede ayudar a reducir overfitting.
-* Diseñar una estrategia de validación y aumento de datos para el proyecto integrador.
+* Diseñar una estrategia de validación y aumento de datos para el proyecto práctico.
 * Consolidar el dataset definitivo que será utilizado posteriormente para entrenar la CNN.
 
 ---
 
 # 2. ¿Por qué necesitamos validar?
 
-Durante la Semana 7 establecimos que un modelo no debe evaluarse únicamente utilizando los datos con los que fue entrenado.
+En el tema «Generalización y overfitting» establecimos que un modelo no debe evaluarse únicamente utilizando los datos con los que fue entrenado.
 
 La pregunta ahora es:
 
@@ -272,7 +272,7 @@ Por esta razón, en Deep Learning muchas veces se utilizan estrategias diferente
 
 El descriptor incluye la validación cruzada como contenido obligatorio, por lo que debemos comprender su lógica. 
 
-Sin embargo, esto no significa que necesariamente debamos entrenar cinco o diez CNN completas para cada experimento del proyecto integrador.
+Sin embargo, esto no significa que necesariamente debamos entrenar cinco o diez CNN completas para cada experimento del proyecto práctico.
 
 En nuestro caso podremos utilizar principalmente:
 
@@ -1020,7 +1020,7 @@ Aunque disminuyó el desempeño sobre entrenamiento, mejoró la generalización.
 
 ---
 
-# 37. Validación de datos en el proyecto integrador
+# 37. Validación de datos en el proyecto práctico
 
 **¿Cuántas imágenes posee?**
 
@@ -1048,7 +1048,7 @@ Estas respuestas forman parte de la justificación técnica del dataset.
 
 # 38. Producto esperado al cerrar la UA2
 
-Al terminar esta unidad, cada dupla debería poseer:
+Al terminar esta unidad, cada equipo de trabajo debería poseer:
 
 **1. Problema de clasificación claramente definido**
 
@@ -1158,7 +1158,7 @@ Tenemos cuatro clases y utilizamos 5-fold cross-validation.
 
 ### Caso 3
 
-Una dupla utiliza el test set dentro de la validación cruzada y luego reporta nuevamente su resultado como evaluación final.
+un equipo de trabajo utiliza el test set dentro de la validación cruzada y luego reporta nuevamente su resultado como evaluación final.
 
 **Pregunta:** ¿Qué problema presenta esta metodología?
 
@@ -1188,7 +1188,7 @@ Una transformación convierte una imagen perfectamente reconocible en otra defor
 
 ---
 
-# 41. Síntesis de la Semana 8
+# 41. Síntesis conceptual
 
 Al finalizar esta sesión deben quedar instaladas ocho ideas fundamentales:
 
@@ -1200,28 +1200,4 @@ Al finalizar esta sesión deben quedar instaladas ocho ideas fundamentales:
 6. **El aumento de datos busca incrementar la diversidad efectiva y puede contribuir a reducir overfitting y mejorar generalización.**
 7. **Las transformaciones deben seleccionarse según el problema: una operación válida para un dataset puede cambiar completamente la clase en otro.**
 8. **Al cerrar la Unidad 2 debemos disponer de un dataset limpio, etiquetado, dividido, documentado y preparado para entrenar la CNN.**
-
-### Hacia la Semana 9
-
-Con esta sesión cerramos la **Unidad 2: Recolección y preparación de datos**.
-
-La progresión ha sido:
-
-**Semana 5:** ¿Qué datos necesitamos?
-
-**Semana 6:** ¿Cómo los limpiamos, etiquetamos, transformamos y dividimos?
-
-**Semana 7:** ¿Cómo aseguramos que el modelo generalice y no simplemente memorice?
-
-**Semana 8:** ¿Cómo validamos de manera más robusta y aumentamos la diversidad de los datos?
-
-Hasta este momento tenemos:
-
-**Problema definido + Dataset preparado**
-
-La siguiente etapa comienza con una nueva pregunta:
-
-**¿Cómo utilizamos estos datos para construir una solución de Deep Learning con mayor capacidad de representación?**
-
-La **Semana 9** iniciará la Unidad 3: **Deep Learning**, abordando redes neuronales profundas, arquitectura, capas, función de pérdida, optimización y proceso de entrenamiento.
 
