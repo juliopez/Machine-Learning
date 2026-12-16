@@ -1142,7 +1142,7 @@ El dataset queda entonces preparado para el entrenamiento posterior de la CNN.
 
 ---
 
-# 40. Preguntas para discusión en clase
+# 40. Preguntas para reflexión y análisis
 
 ### Caso 1
 
