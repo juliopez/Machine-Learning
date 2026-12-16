@@ -2,6 +2,7 @@
 
 [![Material educativo: CC BY 4.0](https://img.shields.io/badge/Material%20educativo-CC%20BY%204.0-lightgrey)](LICENSE)
 [![Código: MIT](https://img.shields.io/badge/C%C3%B3digo-MIT-blue)](LICENSE-MIT)
+![Status](https://img.shields.io/badge/status-active-green)
 
 **Fundamentos, experimentación y aplicaciones**
 
@@ -45,8 +46,16 @@ La ruta es flexible: puedes comenzar por el tema que corresponda a tus conocimie
 
 Se recomienda familiaridad básica con Python para las actividades prácticas. Algunos notebooks requieren conexión a Internet, acceso a datos o recursos de cómputo adicionales.
 
+## Cómo citar este material
+
+Si utilizas este material en investigación, docencia o desarrollo académico, por favor cita:
+
+López-Núñez, J. (2026). *Machine Learning: Fundamentos, experimentación y aplicaciones* [Recurso educativo abierto]. GitHub. https://github.com/juliopez/Machine-Learning
+
 ## Autoría y licencias
 
-Julio López Núñez.
+**Dr. Julio López Núñez**  
+GitHub: [@juliopez](https://github.com/juliopez)  
+Blog académico: [juliopezblog.wordpress.com](https://juliopezblog.wordpress.com/)
 
 El material educativo propio se distribuye bajo [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) y el código propio bajo [MIT](LICENSE-MIT). Los recursos de terceros conservan sus condiciones originales. Consulta [las condiciones de licencia](LICENSE) y [las notas de alcance](LICENCIAS.md).
