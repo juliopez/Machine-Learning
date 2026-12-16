@@ -16,7 +16,7 @@ Al finalizar la sesión, el estudiante debería ser capaz de:
 * Explicar qué es la poda o *pruning*.
 * Diferenciar poda de pesos y poda estructurada.
 * Analizar el compromiso entre precisión y eficiencia.
-* Diseñar una estrategia inicial de optimización para el modelo del proyecto integrador.
+* Diseñar una estrategia inicial de optimización para el modelo del proyecto práctico.
 
 ---
 
@@ -1754,7 +1754,7 @@ Un modelo posee 70% de sparsity, pero la velocidad no cambia.
 
 ### Caso 6
 
-Una dupla aplica pruning y quantization simultáneamente y obtiene una mejora.
+un equipo de trabajo aplica pruning y quantization simultáneamente y obtiene una mejora.
 
 **Pregunta:** ¿Puede determinar qué técnica generó la mayor parte de la mejora?
 
@@ -1766,7 +1766,7 @@ Un clasificador será utilizado en un smartphone.
 
 ---
 
-# 60. Síntesis de la Semana 14
+# 60. Síntesis conceptual
 
 Al finalizar esta sesión deben quedar instaladas diez ideas fundamentales:
 
@@ -1780,32 +1780,4 @@ Al finalizar esta sesión deben quedar instaladas diez ideas fundamentales:
 8. **Cuantificación y poda pueden combinarse, pero cada cambio debe ser evaluado objetivamente.**
 9. **Toda optimización requiere comparar un modelo original con una versión optimizada utilizando una baseline.**
 10. **La solución final debe buscar un modelo suficientemente preciso, pero también suficientemente eficiente para el contexto donde será implementado.**
-
-### Hacia la Semana 15
-
-Hasta ahora tenemos:
-
-**Problema**
-
-↓
-
-**Dataset**
-
-↓
-
-**CNN**
-
-↓
-
-**Modelo entrenado**
-
-↓
-
-**Modelo optimizado**
-
-La siguiente pregunta será:
-
-**¿Cómo trasladamos este modelo desde el entorno donde fue entrenado hacia otros lenguajes, frameworks o plataformas de ejecución?**
-
-La **Semana 15** abordará **interoperabilidad y ONNX**, estudiando cómo convertir y transportar modelos para facilitar su integración posterior en aplicaciones y distintos entornos de producción.
 
