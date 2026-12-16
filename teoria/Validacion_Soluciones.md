@@ -1,26 +1,14 @@
 # Validación técnica de soluciones de Machine Learning
 
-## 1. Propósito de la sesión
+## 1. Propósito
 
-Al finalizar la sesión, el estudiante debería ser capaz de:
-
-* Presentar una solución funcional de clasificación de imágenes.
-* Explicar la arquitectura general del producto.
-* Identificar el modelo final utilizado.
-* Justificar las decisiones de optimización.
-* Demostrar la ejecución de inferencia sobre imágenes nuevas.
-* Explicar el entorno de despliegue seleccionado.
-* Evidenciar la integración entre aplicación y modelo.
-* Interpretar clase predicha y nivel de confianza.
-* Mostrar resultados de pruebas funcionales.
-* Explicar limitaciones, riesgos y posibles mejoras.
-* Relacionar las etapas técnicas de un proyecto práctico.
+Validar una solución de clasificación de imágenes de extremo a extremo: arquitectura, datos, entrenamiento, métricas, optimización, inferencia, integración, despliegue, pruebas y limitaciones.
 
 ---
 
-# 2. Cierre del proyecto práctico
+# 2. Ciclo técnico de la solución
 
-en el desarrollo de la solución el proyecto avanzó progresivamente a través de cuatro etapas:
+El desarrollo de una solución puede organizarse en cuatro etapas:
 
 **Problema + prototipo inicial**
 
@@ -56,13 +44,13 @@ El resultado esperado es una solución completa:
 
 **Aplicación muestra nivel de confianza**
 
-Esta sesión verifica que el proyecto funcione de extremo a extremo. 
+La validación técnica verifica que el proyecto funcione de extremo a extremo. 
 
 ---
 
 # 3. Producto mínimo esperado
 
-cada equipo de trabajo deberá presentar una aplicación capaz de realizar, como mínimo, el siguiente flujo:
+Una aplicación funcional debe realizar, como mínimo, el siguiente flujo:
 
 **1. Recibir una imagen**
 
@@ -102,7 +90,7 @@ El producto debe funcionar con una imagen que no forme parte del conjunto utiliz
 
 Una interfaz funcional constituye solamente una parte del producto.
 
-el equipo de trabajo también debe demostrar comprensión técnica de:
+La validación técnica también debe considerar:
 
 * problema;
 * dataset;
@@ -114,19 +102,19 @@ el equipo de trabajo también debe demostrar comprensión técnica de:
 * integración;
 * despliegue.
 
-Por tanto, la sesión no debería convertirse únicamente en:
+Una prueba aislada no es suficiente:
 
 > “subimos una imagen y el sistema respondió”.
 
-La presentación debe explicar:
+La documentación técnica debe explicar:
 
 **cómo se llegó técnicamente a ese resultado.**
 
 ---
 
-# 5. Estructura sugerida de la presentación
+# 5. Estructura de la documentación técnica
 
-La presentación puede organizarse siguiendo el mismo ciclo del proyecto:
+La documentación puede organizarse siguiendo el mismo ciclo del proyecto:
 
 ### 1. Problema
 
@@ -172,7 +160,7 @@ La presentación puede organizarse siguiendo el mismo ciclo del proyecto:
 
 # 6. Componente 1: definición del problema
 
-el equipo de trabajo debe recordar brevemente:
+Conviene identificar:
 
 **¿Qué necesidad motivó el proyecto?**
 
@@ -207,7 +195,7 @@ Conceptualmente:
 
 # 7. Componente 2: dataset
 
-La presentación debe resumir el dataset definitivo.
+La documentación debe resumir el dataset definitivo.
 
 Por ejemplo:
 
@@ -242,7 +230,7 @@ Debe indicarse:
 
 # 8. Componente 3: arquitectura final
 
-el equipo de trabajo debe indicar cuál fue el modelo seleccionado.
+El equipo de trabajo debe indicar cuál fue el modelo seleccionado.
 
 Por ejemplo:
 
@@ -283,7 +271,7 @@ Debe ser capaz de responder:
 
 # 9. Modelo desde cero o preentrenado
 
-el equipo de trabajo debe indicar si utilizó:
+El equipo de trabajo debe indicar si utilizó:
 
 ### CNN desde cero
 
@@ -336,7 +324,7 @@ También pueden incorporarse curvas de:
 * accuracy;
 * loss.
 
-el equipo de trabajo debe ser capaz de explicar si observó:
+El equipo de trabajo debe ser capaz de explicar si observó:
 
 * overfitting;
 * underfitting;
@@ -376,7 +364,7 @@ La matriz de confusión permite analizar qué categorías presentan mayores difi
 | Cartón          |        4 |      1 |     93 |     2 |
 | Metal           |        2 |      8 |      1 |    89 |
 
-el equipo de trabajo debería observar, por ejemplo:
+El equipo de trabajo debería observar, por ejemplo:
 
 > El principal error aparece entre vidrio y metal.
 
@@ -428,7 +416,7 @@ contra la cual evaluaremos la optimización.
 
 # 15. Componente 6: optimización
 
-el equipo de trabajo deberá explicar qué técnica aplicó.
+El equipo de trabajo deberá explicar qué técnica aplicó.
 
 Por ejemplo:
 
@@ -476,7 +464,7 @@ Interpretación:
 
 **Latencia:** mejora importante
 
-el equipo de trabajo deberá justificar si el compromiso obtenido es aceptable.
+El equipo de trabajo deberá justificar si el compromiso obtenido es aceptable.
 
 ---
 
@@ -528,7 +516,7 @@ Esto evidencia que la funcionalidad se conserva.
 
 # 19. Contrato del modelo
 
-La presentación debería indicar claramente:
+La documentación debería indicar claramente:
 
 ### Entrada
 
@@ -565,7 +553,7 @@ Esto demuestra control sobre la integración.
 
 # 20. Componente 8: arquitectura de la aplicación
 
-el equipo de trabajo debería mostrar un diagrama sencillo:
+El equipo de trabajo debería mostrar un diagrama sencillo:
 
 **Usuario**
 
@@ -619,7 +607,7 @@ Modelo
 
 # 21. Entorno de despliegue
 
-el equipo de trabajo debe indicar:
+El equipo de trabajo debe indicar:
 
 **LOCAL**
 
@@ -629,7 +617,7 @@ o:
 
 según la alternativa seleccionada.
 
-El descriptor permite ambas opciones. 
+Ambas opciones son técnicamente válidas según los requisitos.
 
 La decisión debe justificarse.
 
@@ -641,7 +629,7 @@ Por ejemplo:
 
 # 22. Si se utiliza cloud
 
-La presentación debería indicar conceptualmente:
+La documentación debería indicar conceptualmente:
 
 **Cliente**
 
@@ -694,13 +682,13 @@ Por ejemplo:
 streamlit run app.py
 ```
 
-El evaluador debe poder observar que la solución realmente funciona fuera del notebook de entrenamiento.
+Una prueba de integración debe comprobar que la solución realmente funciona fuera del notebook de entrenamiento.
 
 ---
 
-# 24. Componente 9: demostración en vivo
+# 24. Componente 9: prueba funcional
 
-La parte central será una demostración.
+Una prueba funcional verifica la inferencia real.
 
 El flujo debería ser:
 
@@ -804,7 +792,7 @@ Por ejemplo:
 
 en un clasificador de residuos.
 
-el equipo de trabajo debe reconocer que:
+El equipo de trabajo debe reconocer que:
 
 **el modelo puede igualmente forzar una clasificación.**
 
@@ -814,7 +802,7 @@ Esto constituye una limitación importante de un clasificador cerrado.
 
 # 29. Limitaciones del sistema
 
-La presentación debe incluir explícitamente limitaciones.
+La documentación debe incluir explícitamente limitaciones.
 
 Por ejemplo:
 
@@ -826,15 +814,13 @@ Por ejemplo:
 * necesidad de conexión a Internet;
 * hardware limitado.
 
-Reconocer limitaciones no debilita la presentación.
-
-Demuestra comprensión técnica.
+Reconocer limitaciones facilita una evaluación técnica realista.
 
 ---
 
 # 30. Riesgos de generalización
 
-el equipo de trabajo debería preguntarse:
+El equipo de trabajo debería preguntarse:
 
 **¿Qué ocurrirá si las imágenes reales cambian respecto del dataset?**
 
@@ -881,7 +867,7 @@ Aprobar
 Desplegar
 ```
 
-Esto responde al contenido de integración continua del descriptor. 
+Esto facilita la integración continua.
 
 ---
 
@@ -923,7 +909,7 @@ Esta propuesta demuestra cómo mantener la calidad del producto.
 
 # 33. Versionado
 
-el equipo de trabajo debería mostrar una lógica clara de versiones.
+El equipo de trabajo debería mostrar una lógica clara de versiones.
 
 Por ejemplo:
 
@@ -975,7 +961,7 @@ Esta estrategia se denomina:
 
 # 35. Documentación del producto
 
-La entrega debería permitir que otra persona comprenda:
+La documentación debería permitir que otra persona comprenda:
 
 * qué hace el sistema;
 * qué necesita;
@@ -1027,7 +1013,7 @@ requirements.txt
 
 # 37. Reproducibilidad del producto
 
-Una solución académica sólida debería poder ejecutarse nuevamente.
+Una solución reproducible debería poder ejecutarse nuevamente.
 
 No debería depender de:
 
@@ -1046,7 +1032,7 @@ no constituye una evidencia suficiente de implementación.
 
 # 38. Prueba en un entorno limpio
 
-Idealmente, antes de presentar:
+Para comprobar la independencia del entorno:
 
 **cerrar notebook**
 
@@ -1066,7 +1052,7 @@ Si funciona:
 
 **la solución posee mayor independencia del entorno de desarrollo.**
 
-Esta es una prueba muy útil antes de la evaluación.
+Esta prueba es útil antes del despliegue.
 
 ---
 
@@ -1189,37 +1175,15 @@ Este ejemplo resume el tipo de solución esperada.
 
 ---
 
-# 42. Presentación técnica versus relato cronológico
+# 42. Registro de decisiones técnicas
 
-No es necesario contar cada detalle ocurrido.
-
-Conviene presentar:
-
-**decisiones**
-
-**resultados**
-
-**evidencia**
-
-**producto**
-
-Por ejemplo:
-
-No:
-
-> “Primero probamos esto, después pasó esto, después pensamos...”
-
-Mejor:
-
-> “Se evaluaron tres arquitecturas. MobileNetV2 Fine-Tuned fue seleccionada porque presentó 90,2% de accuracy y menor tamaño que las alternativas.”
-
-La presentación final debería ser concisa y técnica.
+Documentar decisiones, resultados y evidencia permite reproducir y justificar la selección de modelos.
 
 ---
 
 # 43. Justificar decisiones
 
-el equipo de trabajo debería estar preparada para responder:
+El equipo de trabajo debería estar preparado para responder:
 
 **¿Por qué esas clases?**
 
@@ -1235,7 +1199,7 @@ el equipo de trabajo debería estar preparada para responder:
 
 **¿Por qué ese umbral de confianza?**
 
-La capacidad de justificar decisiones constituye una evidencia de aprendizaje superior a simplemente mostrar código.
+Justificar decisiones permite evaluar la adecuación técnica de la solución.
 
 ---
 
@@ -1249,7 +1213,7 @@ No debería utilizar:
 * capturas preparadas;
 * predicciones precalculadas.
 
-El flujo debe ser ejecutado durante la presentación.
+El flujo debe ser ejecutado durante la prueba funcional.
 
 Conceptualmente:
 
@@ -1257,7 +1221,7 @@ Conceptualmente:
 
 ---
 
-# 45. ¿Qué ocurre si el modelo falla durante la presentación?
+# 45. ¿Qué ocurre si el modelo falla durante la prueba funcional?
 
 Una predicción incorrecta no significa automáticamente que todo el proyecto sea incorrecto.
 
@@ -1297,7 +1261,7 @@ Esto muestra una evaluación más realista del sistema.
 
 # 47. Reflexión final
 
-el equipo de trabajo debería responder:
+El equipo de trabajo debería responder:
 
 **¿Qué haríamos si este producto debiera utilizarse realmente?**
 
@@ -1314,7 +1278,7 @@ Por ejemplo:
 
 Esto permite distinguir:
 
-**prototipo académico**
+**prototipo funcional**
 
 de:
 
@@ -1322,9 +1286,9 @@ de:
 
 ---
 
-# 48. Proyecto académico versus producción real
+# 48. Prototipo versus producción real
 
-Nuestro producto final demuestra:
+Un prototipo funcional puede demostrar:
 
 **viabilidad técnica**
 
@@ -1339,7 +1303,7 @@ pero un sistema real podría necesitar además:
 * disponibilidad;
 * soporte.
 
-Por tanto, la evaluación final representa:
+Por tanto, el resultado puede ser:
 
 **un prototipo funcional implementado**
 
@@ -1349,9 +1313,9 @@ y no necesariamente:
 
 ---
 
-# 49. Lista de verificación antes de presentar
+# 49. Lista de verificación antes del despliegue
 
-el equipo de trabajo debería comprobar:
+El equipo de trabajo debería comprobar:
 
 * aplicación inicia;
 * modelo carga;
@@ -1364,13 +1328,13 @@ el equipo de trabajo debería comprobar:
 * documentación está disponible;
 * las pruebas fueron ejecutadas.
 
-Esto reduce fallos evitables durante la evaluación.
+Esto reduce fallos evitables durante la operación.
 
 ---
 
 # 50. Evidencias técnicas recomendadas
 
-La presentación debería contener al menos evidencia de:
+El registro técnico debería contener evidencia de:
 
 ### Dataset
 
@@ -1404,7 +1368,7 @@ Así se evidencia el recorrido completo.
 
 ---
 
-# 51. Preguntas para discusión/evaluación
+# 51. Casos de análisis técnico
 
 ### Caso 1
 
@@ -1428,7 +1392,7 @@ El modelo optimizado es más pequeño pero pierde 15 puntos de accuracy.
 
 La solución fue implementada localmente.
 
-**Pregunta:** ¿Esto incumple el descriptor por no utilizar cloud?
+**Pregunta:** ¿En qué condiciones resulta adecuado un despliegue local?
 
 ### Caso 5
 
@@ -1452,16 +1416,16 @@ El modelo falla con fotografías tomadas en condiciones distintas al dataset.
 
 El equipo puede demostrar técnicamente todas las etapas, pero no justificar por qué seleccionó su modelo final.
 
-**Pregunta:** ¿Qué componente del aprendizaje falta evidenciar?
+**Pregunta:** ¿Qué decisión técnica falta justificar?
 
 ---
 
 # 52. Síntesis conceptual
 
-Al finalizar esta sesión deben quedar consolidadas diez ideas fundamentales:
+Principios fundamentales de validación:
 
 1. **El proyecto práctico culmina en una solución funcional de clasificación de imágenes mediante Deep Learning.**
-2. **Las cuatro evaluaciones representan etapas acumulativas de un mismo proyecto: problema, datos, modelo e implementación.**
+2. **El ciclo de desarrollo integra problema, datos, modelo e implementación.**
 3. **El producto final debe ejecutar inferencia real sobre imágenes nuevas.**
 4. **La aplicación debe reproducir correctamente el preprocesamiento utilizado durante entrenamiento.**
 5. **El modelo final debe estar respaldado por evidencia de entrenamiento, validación y evaluación.**
