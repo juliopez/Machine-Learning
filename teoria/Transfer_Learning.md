@@ -1301,7 +1301,7 @@ Cuando utilizamos modelos preentrenados debemos considerar también:
 
 No todo modelo disponible puede utilizarse libremente en cualquier contexto.
 
-Dentro de un proyecto académico también resulta conveniente documentar:
+Dentro de un prototipo también resulta conveniente documentar:
 
 **qué modelo se utilizó y de dónde proviene.**
 
@@ -1464,11 +1464,11 @@ Si nuestra aplicación necesita responder rápidamente en un dispositivo limitad
 
 Esto anticipa una idea central:
 
-**el mejor modelo académico no siempre es el mejor modelo para producción.**
+**el modelo con mejores métricas experimentales no siempre es el mejor modelo para producción.**
 
 ---
 
-# 53. Preguntas para discusión en clase
+# 53. Preguntas para reflexión y análisis
 
 ### Caso 1
 
