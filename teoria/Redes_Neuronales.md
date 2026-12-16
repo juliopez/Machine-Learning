@@ -15,7 +15,7 @@ Al finalizar la sesión, el estudiante debería ser capaz de:
 * Explicar conceptualmente el proceso de *backpropagation*.
 * Reconocer la función del optimizador en el ajuste de los parámetros.
 * Identificar las principales etapas necesarias para entrenar una red neuronal.
-* Relacionar estos conceptos con el primer prototipo del proyecto integrador.
+* Relacionar estos conceptos con el primer prototipo del proyecto práctico.
 
 ---
 
@@ -53,7 +53,7 @@ Este proceso se repite numerosas veces hasta obtener un modelo capaz de realizar
 
 # 3. De Machine Learning a redes neuronales
 
-Durante las semanas anteriores establecimos el flujo general del aprendizaje supervisado:
+En los fundamentos previos establecimos el flujo general del aprendizaje supervisado:
 
 **Datos etiquetados → Entrenamiento → Modelo → Predicción**
 
@@ -267,7 +267,7 @@ La predicción correspondería a:
 
 **cartón — 80%**
 
-Esto se relaciona directamente con el producto final que desarrollaremos durante el semestre.
+Esto se relaciona directamente con el producto final que desarrollaremos en la práctica.
 
 ---
 
@@ -742,7 +742,7 @@ modelo.compile(
 )
 ```
 
-Aquí aparecen conceptos estudiados durante esta semana:
+Aquí aparecen conceptos estudiados en este tema:
 
 **optimizer="adam"**
 
@@ -778,7 +778,7 @@ El framework realiza automáticamente gran parte de estas operaciones.
 
 # 26. ¿Por qué una red neuronal básica antes de una CNN?
 
-Nuestro proyecto integrador terminará utilizando una **Red Neuronal Convolucional (CNN)**.
+Nuestro proyecto práctico terminará utilizando una **Red Neuronal Convolucional (CNN)**.
 
 Sin embargo, durante esta primera unidad trabajaremos inicialmente con una red neuronal básica.
 
@@ -893,7 +893,7 @@ Un usuario carga una fotografía en una aplicación que utiliza un modelo previa
 
 ---
 
-# 29. Síntesis de la Semana 4
+# 29. Síntesis conceptual
 
 Al finalizar esta sesión deben quedar instaladas ocho ideas fundamentales:
 
@@ -905,24 +905,4 @@ Al finalizar esta sesión deben quedar instaladas ocho ideas fundamentales:
 6. **Backpropagation permite determinar cómo deben modificarse los parámetros para reducir la pérdida.**
 7. **El optimizador utiliza esta información para actualizar los parámetros durante múltiples lotes y épocas.**
 8. **La red neuronal básica constituye una primera aproximación; posteriormente utilizaremos una CNN específicamente diseñada para trabajar con imágenes.**
-
-### Hacia la Semana 5
-
-Con esta sesión cerramos conceptualmente la **Unidad 1: Introducción al Machine Learning**.
-
-La secuencia desarrollada ha sido:
-
-**Semana 1:** ¿Qué es Machine Learning?
-
-**Semana 2:** ¿De qué maneras puede aprender una máquina?
-
-**Semana 3:** ¿Cómo se construye y entrena una solución supervisada?
-
-**Semana 4:** ¿Cómo aprende una red neuronal?
-
-La siguiente etapa del proyecto cambia el foco desde el modelo hacia su materia prima:
-
-**¿Qué datos necesitamos y cómo debemos prepararlos para que un modelo pueda aprender correctamente?**
-
-La **Semana 5** iniciará la Unidad 2: **Recolección y preparación de datos**, abordando tipos de datos, características, etiquetas y requerimientos de un dataset según el problema.
 
