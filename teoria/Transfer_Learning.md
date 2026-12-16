@@ -15,13 +15,13 @@ Al finalizar la sesión, el estudiante debería ser capaz de:
 * Diferenciar Transfer Learning con capas congeladas de Fine-Tuning.
 * Identificar cuándo estas estrategias resultan apropiadas.
 * Utilizar conceptualmente un modelo preentrenado mediante Keras.
-* Relacionar estas estrategias con la selección del modelo definitivo del proyecto integrador.
+* Relacionar estas estrategias con la selección del modelo definitivo del proyecto práctico.
 
 ---
 
 # 2. ¿Es necesario entrenar siempre desde cero?
 
-Durante la Semana 10 construimos una CNN conceptualmente desde cero.
+En el tema «Redes convolucionales» construimos una CNN conceptualmente desde cero.
 
 El flujo era:
 
@@ -511,7 +511,7 @@ Conceptualmente:
 
 # 17. ¿Por qué Global Average Pooling?
 
-Durante la Semana 10 vimos dos alternativas:
+En el tema «Redes convolucionales» vimos dos alternativas:
 
 **Flatten**
 
@@ -1035,7 +1035,7 @@ EfficientNet utiliza una estrategia que busca equilibrar:
 
 Su objetivo general es obtener buen desempeño utilizando recursos de manera eficiente.
 
-No es necesario estudiar toda su arquitectura interna en esta asignatura.
+Para esta introducción no es necesario estudiar toda su arquitectura interna.
 
 Lo relevante es comprender que:
 
@@ -1338,7 +1338,7 @@ Por tanto:
 
 # 49. Producto al finalizar la Unidad 3
 
-Al cerrar la UA3, cada dupla debería disponer de:
+Al finalizar la selección del modelo, cada equipo de trabajo debería disponer de:
 
 **Dataset definitivo**
 
@@ -1414,7 +1414,7 @@ Además observamos:
 
 **menos confusión entre vidrio y metal.**
 
-La dupla podría justificar la selección:
+el equipo de trabajo podría justificar la selección:
 
 > El modelo fine-tuned fue seleccionado porque presentó mejor desempeño general, redujo errores entre las clases más problemáticas y mantuvo un tamaño compatible con la futura implementación.
 
@@ -1472,7 +1472,7 @@ Esto anticipa una idea central:
 
 ### Caso 1
 
-Una dupla posee solamente 1.200 imágenes para entrenar una CNN profunda.
+un equipo de trabajo posee solamente 1.200 imágenes para entrenar una CNN profunda.
 
 **Pregunta:** ¿Qué estrategia podría permitir aprovechar conocimiento previamente aprendido?
 
@@ -1527,13 +1527,13 @@ Dos modelos obtienen 91% y 90% de accuracy, pero el segundo es veinte veces más
 
 ### Caso 8
 
-Una dupla utiliza un modelo preentrenado pero no documenta su origen ni configuración.
+un equipo de trabajo utiliza un modelo preentrenado pero no documenta su origen ni configuración.
 
 **Pregunta:** ¿Qué problema presenta esto desde el punto de vista de reproducibilidad?
 
 ---
 
-# 54. Síntesis de la Semana 13
+# 54. Síntesis conceptual
 
 Al finalizar esta sesión deben quedar instaladas diez ideas fundamentales:
 
@@ -1547,30 +1547,4 @@ Al finalizar esta sesión deben quedar instaladas diez ideas fundamentales:
 8. **La utilidad del modelo preentrenado depende también de la similitud entre el dominio original y el nuevo problema.**
 9. **La selección del modelo definitivo debe considerar rendimiento, generalización, tamaño y costo computacional, no únicamente accuracy.**
 10. **El modelo seleccionado al cerrar UA3 se convertirá en el núcleo que será optimizado e implementado durante UA4.**
-
-### Hacia la Semana 14
-
-Con esta sesión cerramos la **Unidad 3: Deep Learning**.
-
-La progresión fue:
-
-**Semana 9:** fundamentos de Deep Learning.
-
-**Semana 10:** CNN para clasificación de imágenes.
-
-**Semana 11:** LSTM para información secuencial.
-
-**Semana 12:** Autoencoders y GAN.
-
-**Semana 13:** Transfer Learning y Fine-Tuning.
-
-Al finalizar esta etapa disponemos de:
-
-**Problema definido → Dataset preparado → CNN entrenada → Modelo definitivo**
-
-La siguiente pregunta cambia nuevamente el foco:
-
-**¿Cómo hacemos que ese modelo sea más pequeño, rápido y eficiente para utilizarlo fuera del entorno de entrenamiento?**
-
-La **Semana 14** iniciará la Unidad 4: **Implementación de modelos Deep Learning**, abordando **velocidad de inferencia, optimización de recursos, cuantificación y poda de redes**.
 
