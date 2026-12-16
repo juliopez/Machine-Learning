@@ -52,3 +52,5 @@ Actualizar este registro después de cada bloque con evidencia de commits y limi
 
 ## Auditoría inicial etapa 7
 - Catálogo: 59 entradas, seis categorías, cero rutas duplicadas por categoría. Verificada existencia de 19 documentos teóricos, 10 notebooks (JSON con cells), cuatro HTML de simuladores, README del proyecto, cinco diccionarios/guías de datos y tres CSV catalogados. No equivale a prueba HTTP ni ejecución. Pendientes PDF, archivos internos de datasets de imágenes, auditoría global de enlaces, navegador, limpieza física y demás condiciones anteriores. Sin despliegue.
+
+- Etapa 7: auditadas fuentes de celdas de los diez notebooks con patrón de referencias académicas; dos encabezados residuales en NB08 corregidos junto con lenguaje de evidencia académica. Celdas de código completas idénticas antes/después de esta intervención. Pendiente auditoría de salidas/metadatos y rutas, PDF y navegador.
