@@ -1583,7 +1583,7 @@ Esto hace que los modelos generativos sean más difíciles de evaluar que un cla
 
 ---
 
-# 56. Preguntas para discusión en clase
+# 56. Preguntas para reflexión y análisis
 
 ### Caso 1
 
