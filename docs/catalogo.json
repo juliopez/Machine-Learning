@@ -76,6 +76,11 @@
       "description": "Comprender por qué un modelo de Deep Learning debe ser optimizado antes de su implementación, analizando el impacto que tienen su tamaño, cantidad de parámetros, consumo de memoria y velocidad de inferencia sobre una solución real."
     },
     {
+      "path": "teoria/Interoperabilidad_ONNX.md",
+      "title": "Interoperabilidad de modelos y ONNX",
+      "description": "Exportación desde Keras, contrato de inferencia, compatibilidad de operadores y validación estructural y predictiva con ONNX Runtime."
+    },
+    {
       "path": "teoria/Integracion_Aplicaciones.md",
       "title": "Integración del modelo con una aplicación",
       "description": "Comprender cómo integrar un modelo de Deep Learning previamente entrenado y optimizado dentro de una aplicación funcional, construyendo el flujo completo desde la carga de una imagen hasta la presentación de la clase predicha y su nivel de confianza."
