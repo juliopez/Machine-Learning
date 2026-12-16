@@ -1257,7 +1257,7 @@ pero:
 
 Eso indica que debemos controlar nuevamente el overfitting.
 
-Las técnicas estudiadas en UA2 continúan siendo relevantes.
+Las técnicas de preparación y validación de datos continúan siendo relevantes.
 
 ---
 
@@ -1546,5 +1546,5 @@ Al finalizar esta sesión deben quedar instaladas diez ideas fundamentales:
 7. **Transfer Learning y Fine-Tuning pueden ser especialmente útiles cuando existen pocos datos o recursos limitados.**
 8. **La utilidad del modelo preentrenado depende también de la similitud entre el dominio original y el nuevo problema.**
 9. **La selección del modelo definitivo debe considerar rendimiento, generalización, tamaño y costo computacional, no únicamente accuracy.**
-10. **El modelo seleccionado al cerrar UA3 se convertirá en el núcleo que será optimizado e implementado durante UA4.**
+10. **El modelo seleccionado puede optimizarse e integrarse en una aplicación.**
 
