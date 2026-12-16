@@ -330,25 +330,5 @@
       "path": "proyectos/clasificador-imagenes/README.md",
       "description": "Aplicación Streamlit con inferencia ONNX Runtime para clasificar imágenes en tres categorías."
     }
-  ],
-  "notebooksComplementarios": [
-    {
-      "title": "Redes neuronales desde cero",
-      "path": "notebooks/historicos/NN_From_Scratch.ipynb",
-      "description": "Compara una red totalmente conectada implementada con NumPy, TensorFlow y PyTorch.",
-      "note": "Recurso externo en inglés; atribución y licencia pendientes."
-    },
-    {
-      "title": "Implementación básica de una red neuronal",
-      "path": "notebooks/historicos/[LAB 1] Introducción redes neuronales.ipynb",
-      "description": "Implementación desde cero, función de pérdida, generación de datos y entrenamiento.",
-      "note": "Procedencia pendiente."
-    },
-    {
-      "title": "Clasificación de abandono bancario",
-      "path": "notebooks/historicos/artificial_neural_network.ipynb",
-      "description": "Preprocesamiento, codificación categórica, escalado, ANN y matriz de confusión.",
-      "note": "Procedencia y disponibilidad del dataset pendientes."
-    }
   ]
 }
