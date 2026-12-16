@@ -1406,7 +1406,7 @@ Este proceso conecta la preparación de datos, el entrenamiento, la optimizació
 
 ---
 
-# 44. Preguntas para discusión en clase
+# 44. Preguntas para reflexión y análisis
 
 ### Caso 1
 
