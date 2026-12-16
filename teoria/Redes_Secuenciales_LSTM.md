@@ -1324,7 +1324,7 @@ Los tres son problemas de Machine Learning, pero la naturaleza de la entrada cam
 
 ---
 
-# 47. Preguntas para discusión en clase
+# 47. Preguntas para reflexión y análisis
 
 ### Caso 1
 
