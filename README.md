@@ -1,5 +1,8 @@
 # Machine Learning
 
+[![Material educativo: CC BY 4.0](https://img.shields.io/badge/Material%20educativo-CC%20BY%204.0-lightgrey)](LICENSE)
+[![Código: MIT](https://img.shields.io/badge/C%C3%B3digo-MIT-blue)](LICENSE-MIT)
+
 **Fundamentos, experimentación y aplicaciones**
 
 Julio López Núñez
