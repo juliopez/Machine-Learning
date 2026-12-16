@@ -36,3 +36,7 @@ Actualizar este registro después de cada bloque con evidencia de commits y limi
 ## Avance 5.6
 - Dataset ciudadano y diccionario: creadas rutas sin año, CSV con blob Git idéntico, diccionario solo con título actualizado. Actualizados NB02, datasets/README.md, docs/catalogo.json y docs/recursos.html (último commit 6e821a56a157f0c033c0e85982e81d42de0800e6). Pendiente búsqueda global de referencias y eliminación de originales con año en 5.7; no marcar renombrado completo hasta entonces.
 - Simuladores: retirado año visible de CNN y redes neuronales en originales y copias web, y etiquetas v1.9 de ML Visual Lab. Scripts idénticos antes/después (último commit f88805b53bbf0bd72bb8bc7ea51a7f114673503c). Pendiente retirar vistas de inventario/validación de la navegación docente sin romper JS, comprobar otras referencias y licencias, y pruebas de navegador.
+
+## Avance 5.7
+- Actividad Tarea_01 integrada en datasets/README.md, sin límite temporal y con enlace al CSV correcto (commit c85ae1b174ff8261111594bc5f5764d625adac46). El directorio ejercicios queda candidato a eliminación tras retirar enlaces del portal.
+- Syllabus original inspeccionado: planificación, ponderaciones, entregas y requisitos académicos; sustituido conceptualmente por README permanente. Retirada física pendiente de verificar cobertura técnica y enlaces, especialmente ONNX y documentación original. No se han eliminado archivos en este bloque.
