@@ -167,6 +167,12 @@
       "path": "datasets/dataset_cnn/",
       "documentation": "datasets/dataset_cnn/README.md",
       "description": "Construir y evaluar una primera red neuronal convolucional (CNN)."
+    },
+    {
+      "title": "Subconjunto CIFAR-10",
+      "path": "datasets/NB06_CIFAR10/",
+      "documentation": "datasets/NB06_CIFAR10/README.md",
+      "description": "20 imágenes RGB de 32 × 32, dos por categoría, para contrastar predicciones de MobileNetV2 con etiquetas CIFAR-10."
     }
   ],
   "presentaciones": [
@@ -277,28 +283,40 @@
       "path": "presentaciones/Semana_18.pdf",
       "description": "Material visual sobre producto final y cierre del proyecto.",
       "basis": "Índice original; contenido PDF pendiente de comprobación"
+    },
+    {
+      "title": "Material complementario",
+      "path": "presentaciones/Semana_13b.pdf",
+      "description": "Descripción pendiente de inspección del PDF.",
+      "basis": "Archivo identificado en índice original"
+    },
+    {
+      "title": "Material complementario",
+      "path": "presentaciones/Semana_15b.pdf",
+      "description": "Descripción pendiente de inspección del PDF.",
+      "basis": "Archivo identificado en índice original"
     }
   ],
   "simuladores": [
     {
       "title": "Redes neuronales",
       "path": "simuladores/Simulador_Redes_Neuronales.html",
-      "description": "Exploración interactiva de redes neuronales."
+      "description": "Explora capas, neuronas, activaciones, parámetros e hiperparámetros; configura arquitecturas y consulta código de ejemplo."
     },
     {
       "title": "Redes convolucionales",
       "path": "simuladores/Simulador_CNN.html",
-      "description": "Exploración visual de redes convolucionales."
+      "description": "Experimenta con convoluciones, filtros, pooling y dimensiones de tensores; genera arquitecturas Keras."
     },
     {
       "title": "Optimización y generalización CNN",
       "path": "simuladores/Simulador_Laboratorio_Optimizacion_CNN.html",
-      "description": "Laboratorio interactivo de optimización y generalización."
+      "description": "Diagnostica resultados de CNN, modifica variables y contrasta hipótesis de optimización con evidencia y código Keras."
     },
     {
       "title": "ML Visual Lab",
       "path": "ml-visual-lab/index.html",
-      "description": "Laboratorio visual interactivo de Machine Learning."
+      "description": "Explora paradigmas de aprendizaje, atlas de algoritmos, animaciones matemáticas y comparaciones para fundamentar la selección de modelos."
     }
   ],
   "proyectos": [
@@ -306,6 +324,26 @@
       "title": "Clasificador de piedra, papel o tijera",
       "path": "proyectos/clasificador-imagenes/README.md",
       "description": "Aplicación Streamlit con inferencia ONNX Runtime para clasificar imágenes en tres categorías."
+    }
+  ],
+  "notebooksComplementarios": [
+    {
+      "title": "Redes neuronales desde cero",
+      "path": "notebooks/historicos/NN_From_Scratch.ipynb",
+      "description": "Compara una red totalmente conectada implementada con NumPy, TensorFlow y PyTorch.",
+      "note": "Recurso externo en inglés; atribución y licencia pendientes."
+    },
+    {
+      "title": "Implementación básica de una red neuronal",
+      "path": "notebooks/historicos/[LAB 1] Introducción redes neuronales.ipynb",
+      "description": "Implementación desde cero, función de pérdida, generación de datos y entrenamiento.",
+      "note": "Procedencia pendiente."
+    },
+    {
+      "title": "Clasificación de abandono bancario",
+      "path": "notebooks/historicos/artificial_neural_network.ipynb",
+      "description": "Preprocesamiento, codificación categórica, escalado, ANN y matriz de confusión.",
+      "note": "Procedencia y disponibilidad del dataset pendientes."
     }
   ]
 }
