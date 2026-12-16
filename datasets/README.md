@@ -12,6 +12,7 @@ Algunos datasets contienen **datos sintéticos** o inconsistencias intencionales
 | [Encuesta de participación y opinión ciudadana (datos ficticios)](02_Encuesta_Participacion_Opinion_Ciudadana.csv) | [Diccionario de datos](02_Diccionario_Datos_Encuesta_Participacion_Opinion_Ciudadana.md) | Explorar variables numéricas y categóricas, distribuciones y preparación de datos. |
 | [Preferencia política sintética](03_Preferencia_Politica_Sintetica.csv) | [Diccionario de datos](03_Diccionario_Datos_Preferencia_Politica.md) | Practicar clasificación multiclase con datos completamente artificiales. |
 | [Imágenes de piedra, papel o tijeras](dataset_cnn/) | [Descripción y guía de carga](dataset_cnn/README.md) | Construir y evaluar una primera red neuronal convolucional (CNN). |
+| [Subconjunto CIFAR-10](NB06_CIFAR10/) | [Guía](NB06_CIFAR10/README.md) | 20 imágenes RGB de 32 × 32 para contrastar predicciones de MobileNetV2 con etiquetas CIFAR-10. |
 
 ## Cómo utilizar estos recursos
 
