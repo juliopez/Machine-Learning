@@ -1210,7 +1210,7 @@ Han adquirido una enorme importancia en:
 * visión;
 * tareas multimodales.
 
-Sin embargo, el descriptor de esta asignatura establece específicamente **LSTM** dentro de los contenidos mínimos de Deep Learning. 
+Las redes **LSTM** son una arquitectura relevante para el aprendizaje de dependencias secuenciales. 
 
 Por ello, esta sesión se concentra en comprender:
 
