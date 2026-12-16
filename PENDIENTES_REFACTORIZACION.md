@@ -11,7 +11,7 @@ Este registro es de trabajo, no material docente. Consultarlo antes de cada inte
 - [x] 5.3: comparación de 13 notebooks (78 pares), actualización de nueve principales, equivalencia estática de código salvo rutas Drive.
 
 ## Pendientes obligatorios
-- [ ] Etapa 3 / 5.4: inspeccionar contenido real de los 20 PDF, incluidos 13b y 15b; describirlos específicamente, detectar duplicaciones, retirar referencias académicas visibles y renombrar temáticamente. No certificar sin inspección.
+- [ ] Etapa 3 / 5.4: revisión y renombrado de PDF a cargo de Julio por instrucción expresa; mantener archivos y enlaces actuales. Excepción aprobada para continuar el resto de la depuración; no certificar contenido PDF.
 - [ ] Revisar coherencia editorial y redundancia semántica de teoría, enlaces cruzados y posible ausencia de material específico de interoperabilidad/ONNX; comprobar contra originales antes de eliminar documentación.
 - [ ] 5.3 / 5.6: renombrar CSV y diccionario de participación ciudadana con año en nombre, actualizar NB02, catálogo, índices y enlaces; preservar procedencia y fechas reales de los datos cuando sean necesarias.
 - [ ] Verificar rutas Drive MachineLearning en NB03–NB08, instrucciones, comentarios, salidas y metadatos; comprobar continuidad de archivos entre notebooks. No alterar algoritmos; comparar código con main normalizando únicamente cambios autorizados de rutas.
@@ -62,3 +62,5 @@ Actualizar este registro después de cada bloque con evidencia de commits y limi
 - Limpieza física: búsqueda de rutas antiguas en 39 archivos principales (19 teoría, 10 notebooks, 10 índices/portal/proyecto), sin coincidencias del patrón. Eliminados CSV y diccionario con sufijo 2026 tras cotejo de identidad CSV y equivalencia textual normalizada del diccionario. LICENCIAS.md enlaza procedencia al commit histórico 49ce460d334e56bb55996b3507f8149661da8613; registros temporales se retiran solo si blob histórico coincide. Pendiente equivalencia exhaustiva de documentación original, PDF y pruebas. Sin despliegue.
 
 - Limpieza física documentación: revisadas todas las líneas no coincidentes de 18 originales frente a 17 destinos, incluidas transiciones, cambios académicos, numeración y reformulación de validación técnica; Semana 14/15 comparten contenido técnico, syllabus y README-curso idénticos por blob. Retirados 18 documentos semanales y tres índices/planificaciones (21 archivos), conservados en historial. Último commit de eliminación indicado en historial. Pendiente comprobar árbol y enlaces restantes, PDF, licencias y pruebas. Comparación textual no certifica equivalencia semántica absoluta. Sin despliegue.
+
+- Julio asume edición de presentaciones PDF; no modificar binarios ni nombres actuales. ML Visual Lab: retirado enlace Documentación y vista de navegación; secciones de trazabilidad y validación conservadas ocultas para evitar romper referencias JS. Pendiente prueba de navegador. Sin despliegue.
