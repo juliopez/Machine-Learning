@@ -14,6 +14,13 @@ details{border:1px solid var(--border);border-radius:13px;margin:19px 0 28px;bac
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important}}
 </style></head>
 <body>
+<a id="volver-simuladores" href="../simuladores.html" style="display:inline-block;padding:10px 16px;background:#fff;color:#075985;border:1px solid #94a3b8;border-radius:6px;margin:8px;font:16px system-ui">← Volver a simuladores</a>
+<script>
+  // Una descarga individual abre el catálogo público. La copia completa de docs también funciona sin conexión.
+  if (location.protocol === 'file:' && !location.pathname.includes('/docs/simuladores/')) {
+    document.getElementById('volver-simuladores').href = 'https://juliopez.github.io/Machine-Learning/simuladores.html';
+  }
+</script>
 <svg aria-hidden="true" width="0" height="0" style="position:absolute"><defs>
 <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v3m0 14v3M2 12h3m14 0h3M5 5l2 2m10 10 2 2M5 19l2-2M17 7l2-2"/></symbol>
 <symbol id="i-door" viewBox="0 0 24 24"><path d="M3 21h18M6 20V4l10-2v19M16 5h3v15M12 12v2"/></symbol>
