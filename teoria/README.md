@@ -28,6 +28,7 @@ Ruta temática de aprendizaje, desde los fundamentos hasta la operación de mode
 ## Optimización e implementación
 
 - [Optimizacion Modelos](Optimizacion_Modelos.md)
+- [Interoperabilidad de modelos y ONNX](Interoperabilidad_ONNX.md)
 - [Integracion Aplicaciones](Integracion_Aplicaciones.md)
 - [Despliegue MLOps](Despliegue_MLOps.md)
 - [Validacion Soluciones](Validacion_Soluciones.md)
