@@ -1,4 +1,4 @@
-# Semana 12 — Autoencoders y Redes Generativas Adversarias (GAN)
+# Autoencoders y Redes Generativas Adversarias (GAN)
 
 ## 1. Propósito de la sesión
 
@@ -896,7 +896,7 @@ La utilidad dependerá de:
 
 # 30. Data Augmentation versus GAN
 
-Durante la Semana 8 estudiamos:
+En el tema «Validación y aumento de datos» estudiamos:
 
 **Data augmentation**
 
@@ -1034,7 +1034,7 @@ Por tanto:
 
 **los datos sintéticos heredan las limitaciones de los datos utilizados para entrenarlos.**
 
-Esto conecta directamente con los conceptos de calidad y representatividad estudiados en UA2.
+Esto conecta directamente con los conceptos de calidad y representatividad de la preparación de datos.
 
 ---
 
@@ -1102,7 +1102,7 @@ Conceptualmente:
 
 **Real / Falsa**
 
-Por tanto, conocimientos adquiridos durante la Semana 10 son directamente útiles para comprender el discriminador.
+Por tanto, conocimientos adquiridos En el tema «Redes convolucionales» son directamente útiles para comprender el discriminador.
 
 ---
 
@@ -1289,7 +1289,7 @@ Son funciones distintas dentro del pipeline.
 
 ---
 
-# 44. ¿Utilizaremos GAN en el proyecto integrador?
+# 44. ¿Utilizaremos GAN en el proyecto práctico?
 
 No será obligatorio incorporar una GAN al proyecto.
 
@@ -1302,7 +1302,7 @@ Incorporar una GAN completa aumentaría considerablemente:
 * recursos;
 * dificultad de evaluación.
 
-Por tanto, en el proyecto integrador las GAN deben comprenderse principalmente como una **arquitectura complementaria posible**, no como un requisito de la solución final.
+Por tanto, en el proyecto práctico las GAN deben comprenderse principalmente como una **arquitectura complementaria posible**, no como un requisito de la solución final.
 
 ---
 
@@ -1583,7 +1583,7 @@ Esto hace que los modelos generativos sean más difíciles de evaluar que un cla
 
 ---
 
-# 56. Preguntas para discusión en clase
+# 56. Preguntas para reflexión y análisis
 
 ### Caso 1
 
@@ -1611,7 +1611,7 @@ Una red recibe imágenes reales y sintéticas e intenta determinar cuáles son v
 
 ### Caso 5
 
-Una dupla duplica imágenes rotándolas algunos grados.
+un equipo de trabajo duplica imágenes rotándolas algunos grados.
 
 Otra utiliza una GAN para producir muestras sintéticas.
 
@@ -1625,13 +1625,13 @@ Una GAN genera 2.000 fotografías, pero todas son muy similares.
 
 ### Caso 7
 
-Queremos desarrollar exclusivamente el clasificador de imágenes requerido por el proyecto integrador.
+Queremos desarrollar exclusivamente el clasificador de imágenes requerido por el proyecto práctico.
 
 **Pregunta:** ¿Es necesario reemplazar nuestra CNN por una GAN?
 
 ---
 
-# 57. Síntesis de la Semana 12
+# 57. Síntesis conceptual
 
 Al finalizar esta sesión deben quedar instaladas diez ideas fundamentales:
 
@@ -1644,23 +1644,5 @@ Al finalizar esta sesión deben quedar instaladas diez ideas fundamentales:
 7. **El aprendizaje adversarial permite que ambas redes mejoren mediante objetivos contrapuestos.**
 8. **Data augmentation transforma observaciones existentes, mientras que una GAN puede generar nuevas muestras sintéticas.**
 9. **CNN, LSTM, Autoencoder y GAN responden a objetivos y estructuras diferentes; ninguna arquitectura es universalmente superior.**
-10. **El proyecto integrador continuará utilizando CNN como núcleo, mientras Autoencoders y GAN amplían el panorama de soluciones disponibles en Deep Learning.**
-
-### Hacia la Semana 13
-
-Durante la Unidad 3 hemos recorrido:
-
-**Semana 9:** fundamentos de Deep Learning.
-
-**Semana 10:** CNN para clasificación de imágenes.
-
-**Semana 11:** LSTM para datos secuenciales.
-
-**Semana 12:** Autoencoders para aprender representaciones y GAN para generar datos.
-
-Nos queda ahora una pregunta especialmente relevante para el proyecto:
-
-**¿Es necesario entrenar siempre una CNN completamente desde cero?**
-
-La **Semana 13** abordará **Transfer Learning y Fine-Tuning**, utilizando modelos previamente entrenados como punto de partida para resolver nuevos problemas de clasificación de imágenes.
+10. **El proyecto práctico continuará utilizando CNN como núcleo, mientras Autoencoders y GAN amplían el panorama de soluciones disponibles en Deep Learning.**
 

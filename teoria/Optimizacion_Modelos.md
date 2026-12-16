@@ -1,4 +1,4 @@
-# Semana 14 — Optimización de modelos: cuantificación y poda de redes
+# Optimización de modelos: cuantificación y poda de redes
 
 ## 1. Propósito de la sesión
 
@@ -16,7 +16,7 @@ Al finalizar la sesión, el estudiante debería ser capaz de:
 * Explicar qué es la poda o *pruning*.
 * Diferenciar poda de pesos y poda estructurada.
 * Analizar el compromiso entre precisión y eficiencia.
-* Diseñar una estrategia inicial de optimización para el modelo del proyecto integrador.
+* Diseñar una estrategia inicial de optimización para el modelo del proyecto práctico.
 
 ---
 
@@ -147,7 +147,7 @@ La palabra clave es:
 
 # 5. Accuracy no es suficiente
 
-Durante UA3 evaluamos principalmente:
+Durante la selección del modelo se evalúa principalmente:
 
 * accuracy;
 * pérdida;
@@ -664,7 +664,7 @@ La respuesta depende del contexto.
 
 Por ejemplo:
 
-### Clasificador académico de productos
+### Clasificador experimental de productos
 
 Una caída de:
 
@@ -1254,7 +1254,7 @@ Supongamos dos modelos:
 * menos parámetros;
 * pensada para dispositivos limitados.
 
-La selección de arquitectura realizada en UA3 ya constituye una primera decisión de optimización.
+La selección de arquitectura durante la selección del modelo ya constituye una primera decisión de optimización.
 
 Es más fácil implementar eficientemente un modelo razonablemente pequeño que intentar reducir radicalmente uno excesivamente grande.
 
@@ -1427,7 +1427,31 @@ Por ello, optimizar un modelo también significa utilizar los recursos de manera
 
 ---
 
-# 49. Propuesta de flujo para el proyecto
+# 49. ¿Qué optimizaremos en el proyecto?
+
+El primer paso será establecer una baseline:
+
+**Accuracy**
+
+**Tamaño**
+
+**Tiempo de inferencia**
+
+Posteriormente deberá analizar alguna estrategia de optimización, por ejemplo:
+
+**cuantificación**
+
+y/o:
+
+**poda**
+
+según corresponda.
+
+El descriptor exige que la implementación considere explícitamente velocidad y optimización de recursos. 
+
+---
+
+# 50. Propuesta de flujo para el proyecto
 
 Una secuencia coherente sería:
 
@@ -1465,9 +1489,9 @@ Este proceso transforma la optimización en una evaluación objetiva y no solame
 
 ---
 
-# 50. Ejemplo conductor: clasificador de residuos
+# 51. Ejemplo conductor: clasificador de residuos
 
-Supongamos que el modelo final de UA3 tiene:
+Supongamos que el modelo seleccionado tiene:
 
 ```text
 Accuracy test: 92,1%
@@ -1511,7 +1535,7 @@ La pregunta correcta es:
 
 ---
 
-# 51. Poda en el ejemplo conductor
+# 52. Poda en el ejemplo conductor
 
 Supongamos ahora:
 
@@ -1543,7 +1567,7 @@ Por eso debemos experimentar.
 
 ---
 
-# 52. Seleccionar con evidencia
+# 53. Seleccionar con evidencia
 
 Una decisión técnica debería expresarse de manera similar a:
 
@@ -1557,7 +1581,7 @@ La primera afirmación está respaldada por datos del propio experimento.
 
 ---
 
-# 53. Optimización no debe modificar el problema
+# 54. Optimización no debe modificar el problema
 
 Después de optimizar, el flujo funcional continúa siendo:
 
@@ -1587,7 +1611,7 @@ Cambia principalmente:
 
 ---
 
-# 54. Verificación funcional
+# 55. Verificación funcional
 
 Después de la optimización debemos comprobar también que:
 
@@ -1607,7 +1631,7 @@ son necesarias.
 
 ---
 
-# 55. Modelo original como respaldo
+# 56. Modelo original como respaldo
 
 Es recomendable mantener:
 
@@ -1634,7 +1658,7 @@ La trazabilidad utilizada durante el tratamiento de datos también debe aplicars
 
 ---
 
-# 56. Versionado de modelos
+# 57. Versionado de modelos
 
 Podríamos utilizar nombres como:
 
@@ -1656,7 +1680,7 @@ Esto facilita reproducibilidad y selección.
 
 ---
 
-# 57. ¿Qué no debemos hacer?
+# 58. ¿Qué no debemos hacer?
 
 Algunas malas prácticas serían:
 
@@ -1686,7 +1710,7 @@ Perdemos capacidad de comparación.
 
 ---
 
-# 58. Preguntas para discusión en clase
+# 59. Preguntas para reflexión y análisis
 
 ### Caso 1
 
@@ -1730,7 +1754,7 @@ Un modelo posee 70% de sparsity, pero la velocidad no cambia.
 
 ### Caso 6
 
-Una dupla aplica pruning y quantization simultáneamente y obtiene una mejora.
+un equipo de trabajo aplica pruning y quantization simultáneamente y obtiene una mejora.
 
 **Pregunta:** ¿Puede determinar qué técnica generó la mayor parte de la mejora?
 
@@ -1742,7 +1766,7 @@ Un clasificador será utilizado en un smartphone.
 
 ---
 
-# 59. Síntesis de la Semana 14
+# 60. Síntesis conceptual
 
 Al finalizar esta sesión deben quedar instaladas diez ideas fundamentales:
 
@@ -1756,32 +1780,4 @@ Al finalizar esta sesión deben quedar instaladas diez ideas fundamentales:
 8. **Cuantificación y poda pueden combinarse, pero cada cambio debe ser evaluado objetivamente.**
 9. **Toda optimización requiere comparar un modelo original con una versión optimizada utilizando una baseline.**
 10. **La solución final debe buscar un modelo suficientemente preciso, pero también suficientemente eficiente para el contexto donde será implementado.**
-
-### Hacia la Semana 15
-
-Hasta ahora tenemos:
-
-**Problema**
-
-↓
-
-**Dataset**
-
-↓
-
-**CNN**
-
-↓
-
-**Modelo entrenado**
-
-↓
-
-**Modelo optimizado**
-
-La siguiente pregunta será:
-
-**¿Cómo trasladamos este modelo desde el entorno donde fue entrenado hacia otros lenguajes, frameworks o plataformas de ejecución?**
-
-La **Semana 15** abordará **interoperabilidad y ONNX**, estudiando cómo convertir y transportar modelos para facilitar su integración posterior en aplicaciones y distintos entornos de producción.
 

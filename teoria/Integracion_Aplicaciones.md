@@ -1,4 +1,4 @@
-# Semana 16 — Integración del modelo con una aplicación
+# Integración del modelo con una aplicación
 
 ## 1. Propósito de la sesión
 
@@ -17,13 +17,13 @@ Al finalizar la sesión, el estudiante debería ser capaz de:
 * Incorporar un nivel de confianza en la salida.
 * Manejar entradas inválidas y errores básicos.
 * Comprender la importancia de separar lógica de interfaz, preprocesamiento e inferencia.
-* Relacionar este flujo con el producto final del proyecto integrador.
+* Relacionar este flujo con el producto final del proyecto práctico.
 
 ---
 
 # 2. El modelo no es el producto final
 
-Hasta la Semana 15 hemos construido:
+Hasta la Interoperabilidad y ONNX hemos construido:
 
 **Problema**
 
@@ -157,7 +157,7 @@ El producto final puede representarse como:
 
 **9. Aplicación muestra resultado**
 
-Este flujo constituye la funcionalidad central del proyecto integrador.
+Este flujo constituye la funcionalidad central del proyecto práctico.
 
 ---
 
@@ -621,7 +621,7 @@ La selección debería basarse en:
 * importancia del error;
 * contexto del proyecto.
 
-En nuestro caso académico podemos utilizar un umbral simple y justificarlo.
+En este ejemplo podemos utilizar un umbral simple y justificarlo.
 
 Lo importante es comprender que:
 
@@ -1240,7 +1240,7 @@ Esto prepara la lógica de integración continua que veremos posteriormente.
 
 # 42. Contrato del modelo
 
-Recordemos el contrato definido en Semana 15.
+Recordemos el contrato definido en Interoperabilidad y ONNX.
 
 Por ejemplo:
 
@@ -1329,7 +1329,7 @@ La primera es más sencilla para nuestro producto mínimo.
 
 La segunda facilita arquitecturas distribuidas y despliegues cloud.
 
-Será retomada en la Semana 17.
+Será retomada En el tema «Despliegue».
 
 ---
 
@@ -1353,7 +1353,7 @@ Desventajas:
 * utiliza recursos del dispositivo;
 * actualización manual.
 
-Esta alternativa puede ser perfectamente válida para el proyecto integrador.
+Esta alternativa puede ser perfectamente válida para el proyecto práctico.
 
 ---
 
@@ -1417,7 +1417,7 @@ Esto introduce aspectos como:
 * seguridad;
 * consentimiento.
 
-Aunque nuestro proyecto sea académico, estas decisiones forman parte del diseño profesional de una solución.
+Incluso en un prototipo, estas decisiones forman parte del diseño profesional de una solución.
 
 ---
 
@@ -1480,7 +1480,7 @@ Sin embargo, registrar información también exige considerar privacidad y prop�
 Podríamos registrar:
 
 ```text
-2026-10-14 15:22
+AAAA-MM-DD HH:MM
 modelo_v3
 predicción: vidrio
 confianza: 0.92
@@ -1505,7 +1505,7 @@ Una interfaz con:
 * usuarios;
 * administración;
 
-puede resultar interesante, pero no constituye el objetivo principal de la asignatura.
+puede resultar interesante, pero no constituye el objetivo principal de este ejemplo.
 
 La prioridad sigue siendo:
 
@@ -1515,7 +1515,7 @@ Por tanto, una aplicación sencilla pero técnicamente correcta puede ser mejor 
 
 ---
 
-# 52. Aplicación al proyecto integrador
+# 52. Aplicación al proyecto práctico
 
 La etapa actual toma el modelo generado anteriormente:
 
@@ -1717,7 +1717,7 @@ Esto aporta una evidencia clara de validación funcional.
 
 ---
 
-# 58. Preguntas para discusión en clase
+# 58. Preguntas para reflexión y análisis
 
 ### Caso 1
 
@@ -1773,7 +1773,7 @@ Una fotografía no pertenece a ninguna de las clases conocidas, pero el modelo i
 
 ---
 
-# 59. Síntesis de la Semana 16
+# 59. Síntesis conceptual
 
 Al finalizar esta sesión deben quedar instaladas diez ideas fundamentales:
 
@@ -1786,20 +1786,5 @@ Al finalizar esta sesión deben quedar instaladas diez ideas fundamentales:
 7. **Separar interfaz, preprocesamiento e inferencia mejora la mantenibilidad de la aplicación.**
 8. **El modelo debería cargarse una vez y reutilizarse para múltiples inferencias, evitando costos innecesarios.**
 9. **La solución debe probarse de extremo a extremo, incluyendo entradas válidas, inválidas y condiciones diferentes a las del dataset original.**
-10. **El producto final del proyecto integrador debe permitir que un usuario cargue una imagen y obtenga una clasificación funcional mediante la CNN desarrollada durante el curso.**
+10. **El producto final del proyecto práctico debe permitir que un usuario cargue una imagen y obtenga una clasificación funcional mediante la CNN desarrollada durante el curso.**
 
-### Hacia la Semana 17
-
-En la Unidad 4 hemos avanzado desde:
-
-**Semana 14:** optimizar el modelo.
-
-**Semana 15:** convertirlo en un componente interoperable.
-
-**Semana 16:** integrarlo dentro de una aplicación.
-
-Ahora queda resolver:
-
-**¿Dónde ejecutaremos esta solución y cómo mantenemos el modelo cuando comienza a utilizarse en un entorno real?**
-
-La **Semana 17** abordará **despliegue local y cloud, servicios cloud de Machine Learning, Edge Computing e integración continua**, preparando directamente la presentación del producto final.

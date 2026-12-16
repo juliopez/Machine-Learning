@@ -1,5 +1,5 @@
 # Diccionario de datos
-## Encuesta Nacional de Participación y Opinión Ciudadana 2026
+## Encuesta Nacional de Participación y Opinión Ciudadana
 
 ### Descripción general
 

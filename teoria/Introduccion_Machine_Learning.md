@@ -1,4 +1,4 @@
-# Semana 1 — Introducción al Machine Learning
+# Introducción al Machine Learning
 
 ## 1. Propósito de la sesión
 
@@ -191,7 +191,7 @@ Un dataset puede contener diferentes tipos de información:
 * imágenes;
 * video.
 
-Para nuestro proyecto integrador, el dato fundamental será la **imagen digital**.
+Para nuestro proyecto práctico, el dato fundamental será la **imagen digital**.
 
 Cada imagen deberá estar asociada con información que permita conocer qué representa.
 
@@ -206,7 +206,7 @@ Por ejemplo:
 
 La columna **clase** representa aquello que posteriormente queremos que el modelo sea capaz de predecir.
 
-Durante las próximas semanas estudiaremos cómo obtener, organizar, etiquetar y preparar correctamente estos datos.
+en los contenidos relacionados estudiaremos cómo obtener, organizar, etiquetar y preparar correctamente estos datos.
 
 ---
 
@@ -240,7 +240,7 @@ En este caso:
 * la imagen constituye la entrada;
 * **gato** constituye la etiqueta o clase esperada.
 
-La existencia de ejemplos previamente etiquetados será fundamental para el tipo de aprendizaje que utilizaremos en el proyecto integrador.
+La existencia de ejemplos previamente etiquetados será fundamental para el tipo de aprendizaje que utilizaremos en el proyecto práctico.
 
 ---
 
@@ -260,7 +260,7 @@ Ejemplos:
 * producto A / producto B / producto C;
 * residuo plástico / vidrio / cartón.
 
-El proyecto integrador de la asignatura pertenece principalmente a esta categoría.
+El proyecto práctico de clasificación de imágenes pertenece principalmente a esta categoría.
 
 ### Regresión
 
@@ -321,7 +321,7 @@ Determinar qué píxeles pertenecen a determinados objetos o regiones.
 
 Identificar determinados patrones visuales dentro de las imágenes.
 
-Nuestro proyecto integrador se concentrará específicamente en **clasificación de imágenes**.
+Nuestro proyecto práctico se concentrará específicamente en **clasificación de imágenes**.
 
 ---
 
@@ -381,7 +381,7 @@ Modificar datos, parámetros o arquitectura.
 
 Incorporar el modelo entrenado dentro de una aplicación o servicio.
 
-Este flujo anticipa prácticamente toda la estructura de la asignatura.
+Este flujo anticipa prácticamente toda la ruta de aprendizaje.
 
 ---
 
@@ -397,7 +397,7 @@ Python se ha convertido en uno de los lenguajes más utilizados para Machine Lea
 
 ---
 
-# 14. El proyecto integrador
+# 14. El proyecto práctico
 
 El proyecto recorrerá cuatro grandes etapas:
 
@@ -456,11 +456,11 @@ El flujo podría ser:
 
 Este ejemplo permite observar que el modelo no recibe una regla explícita que describa exactamente cómo luce cada material. Aprende patrones a partir de los ejemplos proporcionados.
 
-Esta misma lógica podrá aplicarse a distintos problemas seleccionados por las duplas.
+Esta misma lógica podrá aplicarse a distintos problemas seleccionados por los equipos de trabajo.
 
 ---
 
-# 16. Preguntas para discusión en clase
+# 16. Preguntas para reflexión y análisis
 
 Para conectar los conceptos con problemas reales considere:
 
@@ -478,7 +478,7 @@ Para conectar los conceptos con problemas reales considere:
 
 ---
 
-# 17. Síntesis de la Semana 1
+# 17. Síntesis conceptual
 
 Al finalizar esta primera sesión deben quedar instaladas seis ideas fundamentales:
 
@@ -487,17 +487,5 @@ Al finalizar esta primera sesión deben quedar instaladas seis ideas fundamental
 3. **Entrenar y utilizar un modelo son procesos diferentes:** primero se aprende a partir de ejemplos y posteriormente se realiza inferencia sobre datos nuevos.
 4. **El objetivo no es memorizar los datos de entrenamiento, sino aprender patrones que permitan trabajar con información nueva.**
 5. **Clasificación, regresión, agrupamiento y detección de anomalías representan diferentes problemas abordables mediante Machine Learning.**
-6. **Durante el semestre aplicaremos estos conceptos desarrollando progresivamente un clasificador de imágenes cuyo núcleo final será una CNN.**
-
-### Hacia la Semana 2
-
-La primera semana responde principalmente a la pregunta:
-
-**¿Qué es Machine Learning y qué tipos de problemas puede resolver?**
-
-La siguiente deberá responder:
-
-**¿De qué maneras puede aprender una máquina?**
-
-Esto permitirá introducir formalmente tres paradigmas: **aprendizaje supervisado, aprendizaje no supervisado y aprendizaje por refuerzo**. 
+6. **en la práctica aplicaremos estos conceptos desarrollando progresivamente un clasificador de imágenes cuyo núcleo final será una CNN.**
 

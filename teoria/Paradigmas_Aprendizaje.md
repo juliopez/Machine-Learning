@@ -1,4 +1,4 @@
-# Semana 2 — Tipos de aprendizaje automático
+# Tipos de aprendizaje automático
 
 ## 1. Propósito de la sesión
 
@@ -13,13 +13,13 @@ Al finalizar la sesión, el estudiante debería ser capaz de:
 * Reconocer el agrupamiento como una aplicación característica del aprendizaje no supervisado.
 * Comprender los conceptos básicos de agente, entorno, acción y recompensa en aprendizaje por refuerzo.
 * Asociar diferentes problemas reales con el paradigma de aprendizaje automático más apropiado.
-* Identificar la clasificación de imágenes del proyecto integrador como un problema de aprendizaje supervisado.
+* Identificar la clasificación de imágenes del proyecto práctico como un problema de aprendizaje supervisado.
 
 ---
 
 # 2. ¿De qué maneras puede aprender una máquina?
 
-Durante la Semana 1 establecimos que Machine Learning permite construir modelos capaces de aprender patrones a partir de datos.
+En el tema «Introducción al Machine Learning» establecimos que Machine Learning permite construir modelos capaces de aprender patrones a partir de datos.
 
 Sin embargo, **no todos los modelos aprenden de la misma manera**.
 
@@ -31,7 +31,7 @@ La estrategia utilizada dependerá fundamentalmente de:
 * si existe interacción con un entorno;
 * qué tipo de problema queremos resolver.
 
-El descriptor de la asignatura distingue tres grandes tipos de aprendizaje:
+Se distinguen tres grandes tipos de aprendizaje:
 
 **Aprendizaje supervisado**
 **Aprendizaje no supervisado**
@@ -114,7 +114,7 @@ En clasificación de imágenes:
 
 **Imagen → Modelo → Clase**
 
-Para nuestro proyecto integrador:
+Para nuestro proyecto práctico:
 
 **Imagen → CNN → categoría de la imagen**
 
@@ -159,7 +159,7 @@ Ejemplo:
 
 **Imagen → plástico / vidrio / cartón / metal**
 
-Nuestro proyecto integrador puede corresponder a clasificación binaria o multiclase dependiendo del problema seleccionado por cada dupla.
+Nuestro proyecto práctico puede corresponder a clasificación binaria o multiclase dependiendo del problema seleccionado por cada equipo de trabajo.
 
 ---
 
@@ -223,7 +223,7 @@ El proceso general sería:
 
 Este problema corresponde a **aprendizaje supervisado de clasificación multiclase**.
 
-Esta misma estructura conceptual será utilizada en el proyecto integrador.
+Esta misma estructura conceptual será utilizada en el proyecto práctico.
 
 ---
 
@@ -487,9 +487,9 @@ Sin embargo, estas preguntas constituyen una primera aproximación. Existen prob
 
 ---
 
-# 17. El proyecto integrador: ¿qué tipo de aprendizaje utilizaremos?
+# 17. El proyecto práctico: ¿qué tipo de aprendizaje utilizaremos?
 
-El proyecto integrador de Machine Learning 2026 consiste en desarrollar una solución de **clasificación de imágenes mediante Deep Learning**.
+El proyecto práctico de clasificación de imágenes consiste en desarrollar una solución de **clasificación de imágenes mediante Deep Learning**.
 
 Para entrenar nuestro modelo necesitaremos imágenes acompañadas de la categoría correcta.
 
@@ -538,7 +538,7 @@ Esto permite ubicar desde ahora nuestro proyecto dentro del mapa general de Mach
 
 ---
 
-# 18. Casos para discusión en clase
+# 18. Casos para reflexión y análisis
 
 Para cada situación, determine qué paradigma de aprendizaje parece más apropiado y justifique su decisión.
 
@@ -574,7 +574,7 @@ Una inmobiliaria dispone de características y precios históricos de viviendas 
 
 ---
 
-# 19. Síntesis de la Semana 2
+# 19. Síntesis conceptual
 
 Al finalizar esta sesión deben quedar instaladas seis ideas fundamentales:
 
@@ -583,19 +583,5 @@ Al finalizar esta sesión deben quedar instaladas seis ideas fundamentales:
 3. **El aprendizaje no supervisado trabaja sin una respuesta objetivo previamente definida y busca descubrir patrones o estructuras presentes en los datos.**
 4. **El aprendizaje por refuerzo se basa en la interacción entre un agente y un entorno mediante acciones y recompensas.**
 5. **Clasificación y clustering no son equivalentes: en clasificación conocemos previamente las clases; en clustering buscamos descubrir agrupaciones.**
-6. **Nuestro proyecto integrador corresponde a un problema de aprendizaje supervisado de clasificación de imágenes.**
-
-### Hacia la Semana 3
-
-Hasta ahora hemos respondido dos preguntas:
-
-**Semana 1:** ¿Qué es Machine Learning y qué tipos de problemas puede resolver?
-
-**Semana 2:** ¿De qué maneras puede aprender una máquina?
-
-La Semana 3 avanzará hacia una nueva pregunta:
-
-**¿Cómo se construye y entrena una solución de aprendizaje supervisado?**
-
-Para ello estudiaremos con mayor profundidad **datos de entrada, características, etiquetas, entrenamiento y predicción**, además del flujo general que permite pasar desde un conjunto de datos hasta un modelo capaz de realizar predicciones.
+6. **Nuestro proyecto práctico corresponde a un problema de aprendizaje supervisado de clasificación de imágenes.**
 

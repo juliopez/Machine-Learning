@@ -1,4 +1,4 @@
-# Semana 6 — Preparación y etiquetado de datos
+# Preparación y etiquetado de datos
 
 ## 1. Propósito de la sesión
 
@@ -15,13 +15,13 @@ Al finalizar la sesión, el estudiante debería ser capaz de:
 * Diferenciar datos originales de datos transformados.
 * Comprender por qué es necesario separar los datos antes del entrenamiento.
 * Identificar conjuntos de entrenamiento, validación y prueba.
-* Relacionar estas tareas con la construcción del dataset definitivo del proyecto integrador.
+* Relacionar estas tareas con la construcción del dataset definitivo del proyecto práctico.
 
 ---
 
 # 2. Desde datos disponibles hacia datos utilizables
 
-Durante la Semana 5 establecimos que disponer de muchas imágenes no significa necesariamente disponer de un buen dataset.
+En el tema «Datos para Machine Learning» establecimos que disponer de muchas imágenes no significa necesariamente disponer de un buen dataset.
 
 Un conjunto de imágenes puede contener:
 
@@ -382,7 +382,7 @@ Por ejemplo:
 2. determinar su categoría;
 3. moverla a la carpeta correspondiente.
 
-Este método puede ser suficiente para un proyecto académico.
+Este método puede ser suficiente para un prototipo.
 
 Sin embargo, requiere:
 
@@ -734,7 +734,7 @@ pero:
 
 **tomamos decisiones utilizando validation**
 
-Esta distinción será especialmente importante durante la Semana 7.
+Esta distinción será especialmente importante En el tema «Generalización y overfitting».
 
 ---
 
@@ -1058,11 +1058,11 @@ División:
 
 ---
 
-# 37. Aplicación al proyecto integrador
+# 37. Aplicación al proyecto práctico
 
 La segunda etapa del proyecto consiste precisamente en construir el **dataset definitivo**.
 
-Cada dupla tendrá que demostrar que su conjunto de datos no es simplemente una colección de archivos.
+cada equipo de trabajo tendrá que demostrar que su conjunto de datos no es simplemente una colección de archivos.
 
 Deberá existir una lógica documentada de:
 
@@ -1134,11 +1134,11 @@ Es un **dataset estructurado para un proceso de Machine Learning**.
 
 ---
 
-# 39. Preguntas para discusión en clase
+# 39. Preguntas para reflexión y análisis
 
 ### Caso 1
 
-Una dupla posee imágenes de cinco clases, pero utiliza los nombres:
+un equipo de trabajo posee imágenes de cinco clases, pero utiliza los nombres:
 
 ```text
 perro
@@ -1169,7 +1169,7 @@ Una fotografía de plástico fue etiquetada accidentalmente como vidrio.
 
 ### Caso 5
 
-Una dupla modifica todas las imágenes originales sin conservar copia.
+un equipo de trabajo modifica todas las imágenes originales sin conservar copia.
 
 **Pregunta:** ¿Qué problema puede generar esto para la trazabilidad del proyecto?
 
@@ -1181,7 +1181,7 @@ Un dataset contiene cuatro clases equilibradas, pero después de dividirlo una c
 
 ---
 
-# 40. Síntesis de la Semana 6
+# 40. Síntesis conceptual
 
 Al finalizar esta sesión deben quedar instaladas ocho ideas fundamentales:
 
@@ -1193,18 +1193,4 @@ Al finalizar esta sesión deben quedar instaladas ocho ideas fundamentales:
 6. **Los datos deben separarse en entrenamiento, validación y prueba porque cada conjunto cumple una función diferente.**
 7. **Debemos evitar fugas de datos y mantener una distribución razonable de las clases entre los conjuntos.**
 8. **El dataset final debe ser reproducible y documentado, porque constituirá el insumo directo para el entrenamiento posterior de la CNN.**
-
-### Hacia la Semana 7
-
-Hasta ahora hemos respondido:
-
-**Semana 5:** ¿Qué datos necesitamos y cómo evaluamos si son adecuados?
-
-**Semana 6:** ¿Cómo limpiamos, organizamos, etiquetamos y dividimos esos datos?
-
-La siguiente pregunta será:
-
-**¿Cómo sabemos si nuestro modelo realmente aprendió y no simplemente memorizó los datos de entrenamiento?**
-
-La **Semana 7** abordará **generalización y overfitting**, profundizando en la relación entre entrenamiento, validación y prueba y en los problemas que aparecen cuando un modelo se ajusta excesivamente a sus datos de entrenamiento.
 

@@ -1,4 +1,4 @@
-# Semana 3 — Aprendizaje supervisado y entrenamiento
+# Aprendizaje supervisado y entrenamiento
 
 ## 1. Propósito de la sesión
 
@@ -14,13 +14,13 @@ Al finalizar la sesión, el estudiante debería ser capaz de:
 * Comprender el papel de los parámetros de un modelo.
 * Reconocer la necesidad de evaluar el desempeño del modelo.
 * Describir el flujo general de construcción de una solución de aprendizaje supervisado.
-* Relacionar este proceso con el proyecto integrador de clasificación de imágenes.
+* Relacionar este proceso con el proyecto práctico de clasificación de imágenes.
 
 ---
 
 # 2. Recordando el aprendizaje supervisado
 
-Durante la Semana 2 establecimos que el **aprendizaje supervisado** utiliza ejemplos para los cuales conocemos previamente el resultado correcto.
+En el tema «Tipos de aprendizaje automático» establecimos que el **aprendizaje supervisado** utiliza ejemplos para los cuales conocemos previamente el resultado correcto.
 
 Disponemos de:
 
@@ -87,7 +87,7 @@ Podemos representar el proceso general como:
 
 **Datos + Etiquetas → Entrenamiento → Modelo → Evaluación → Predicción**
 
-Cada uno de estos elementos será desarrollado progresivamente durante la asignatura.
+Cada uno de estos elementos será desarrollado progresivamente en esta ruta de aprendizaje.
 
 ---
 
@@ -314,7 +314,7 @@ Podemos representar conceptualmente:
 ↓
 **Modelo entrenado**
 
-Esta idea será fundamental durante la Semana 4, cuando estudiaremos con mayor profundidad el funcionamiento de las redes neuronales.
+Esta idea será fundamental En el tema «Redes neuronales», cuando estudiaremos con mayor profundidad el funcionamiento de las redes neuronales.
 
 ---
 
@@ -372,7 +372,7 @@ Finalmente:
 
 Sin embargo, obtener un error pequeño sobre los mismos datos utilizados durante el entrenamiento **no garantiza que el modelo funcione correctamente con datos nuevos**.
 
-Aquí reaparece una idea introducida durante la Semana 1:
+Aquí reaparece una idea introducida En el tema «Introducción al Machine Learning»:
 
 **generalización**.
 
@@ -507,7 +507,7 @@ Más adelante incorporaremos también el **conjunto de validación** y estudiare
 
 # 17. Flujo general de una solución de aprendizaje supervisado
 
-Podemos ahora desarrollar con mayor detalle el flujo presentado durante la Semana 1.
+Podemos ahora desarrollar con mayor detalle el flujo presentado En el tema «Introducción al Machine Learning».
 
 ### 1. Definir el problema
 
@@ -604,11 +604,11 @@ Posteriormente implementaremos estas etapas utilizando herramientas específicas
 
 ---
 
-# 19. Aplicación al proyecto integrador
+# 19. Aplicación al proyecto práctico
 
-Nuestro proyecto integrador seguirá exactamente esta lógica.
+Nuestro proyecto práctico seguirá exactamente esta lógica.
 
-Supongamos que una dupla decide construir un clasificador de cuatro tipos de residuos.
+Supongamos que un equipo de trabajo decide construir un clasificador de cuatro tipos de residuos.
 
 ### Entrada
 
@@ -623,7 +623,7 @@ Fotografías de residuos.
 
 ### Modelo inicial
 
-Durante las primeras semanas se construirá una primera aproximación mediante una red neuronal básica.
+como punto de partida se construirá una primera aproximación mediante una red neuronal básica.
 
 ### Modelo definitivo
 
@@ -649,7 +649,7 @@ Finalmente:
 ↓
 **“Vidrio — 91%”**
 
-Por tanto, las etapas estudiadas durante esta semana constituyen el **flujo técnico que acompañará todo el proyecto integrador**.
+Por tanto, las etapas estudiadas en este tema constituyen el **flujo técnico que acompañará todo el proyecto práctico**.
 
 ---
 
@@ -690,7 +690,7 @@ Así, una necesidad inicialmente expresada en lenguaje cotidiano puede transform
 
 ---
 
-# 21. Preguntas para discusión en clase
+# 21. Preguntas para reflexión y análisis
 
 ### Caso 1
 
@@ -718,13 +718,13 @@ Un modelo ya fue entrenado y posteriormente se incorpora dentro de una aplicaci�
 
 ### Caso 5
 
-Una dupla quiere desarrollar un clasificador de especies de árboles, pero dispone de imágenes sin ninguna identificación de especie.
+un equipo de trabajo quiere desarrollar un clasificador de especies de árboles, pero dispone de imágenes sin ninguna identificación de especie.
 
 **Pregunta:** ¿Qué problema presenta esta situación para desarrollar una solución supervisada?
 
 ---
 
-# 22. Síntesis de la Semana 3
+# 22. Síntesis conceptual
 
 Al finalizar esta sesión deben quedar instaladas siete ideas fundamentales:
 
@@ -734,21 +734,5 @@ Al finalizar esta sesión deben quedar instaladas siete ideas fundamentales:
 4. **El modelo genera predicciones que pueden compararse con los resultados conocidos para determinar su error.**
 5. **Entrenamiento e inferencia son procesos diferentes: durante el primero se aprenden parámetros; durante el segundo se utiliza el modelo ya entrenado.**
 6. **Un modelo debe ser evaluado con datos que permitan determinar su capacidad para trabajar con observaciones nuevas.**
-7. **El flujo problema → datos → entrenamiento → evaluación → modelo → inferencia constituye la base técnica del proyecto integrador.**
-
-### Hacia la Semana 4
-
-Hasta ahora hemos avanzado desde lo general hacia el proceso de construcción:
-
-**Semana 1:** ¿Qué es Machine Learning?
-
-**Semana 2:** ¿De qué maneras puede aprender una máquina?
-
-**Semana 3:** ¿Cómo se construye y entrena una solución supervisada?
-
-La Semana 4 responderá:
-
-**¿Cómo aprende una red neuronal?**
-
-Para ello abordaremos **neurona artificial, capas, pesos, funciones de activación, entrenamiento y backpropagation**, preparando además la primera aproximación práctica del proyecto integrador.
+7. **El flujo problema → datos → entrenamiento → evaluación → modelo → inferencia constituye la base técnica del proyecto práctico.**
 

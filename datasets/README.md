@@ -9,9 +9,10 @@ Algunos datasets contienen **datos sintéticos** o inconsistencias intencionales
 | Dataset | Documentación | Uso sugerido |
 |---|---|---|
 | [Clientes de retail — limpieza de datos](01_clientes_retail_video_limpieza.csv) | [Diccionario de datos](01_Diccionaro_Datos_clientes_retail_video_limpieza.md) | Detectar valores faltantes, duplicados, categorías inconsistentes y valores atípicos. |
-| [Encuesta de participación y opinión ciudadana (datos ficticios)](02_Encuesta_Participacion_Opinion_Ciudadana_2026.csv) | [Diccionario de datos](02_Diccionario_Datos_Encuesta_Participacion_Opinion_Ciudadana_2026.md) | Explorar variables numéricas y categóricas, distribuciones y preparación de datos. |
+| [Encuesta de participación y opinión ciudadana (datos ficticios)](02_Encuesta_Participacion_Opinion_Ciudadana.csv) | [Diccionario de datos](02_Diccionario_Datos_Encuesta_Participacion_Opinion_Ciudadana.md) | Explorar variables numéricas y categóricas, distribuciones y preparación de datos. |
 | [Preferencia política sintética](03_Preferencia_Politica_Sintetica.csv) | [Diccionario de datos](03_Diccionario_Datos_Preferencia_Politica.md) | Practicar clasificación multiclase con datos completamente artificiales. |
 | [Imágenes de piedra, papel o tijeras](dataset_cnn/) | [Descripción y guía de carga](dataset_cnn/README.md) | Construir y evaluar una primera red neuronal convolucional (CNN). |
+| [Subconjunto CIFAR-10](NB06_CIFAR10/) | [Guía](NB06_CIFAR10/README.md) | 20 imágenes RGB de 32 × 32 para contrastar predicciones de MobileNetV2 con etiquetas CIFAR-10. |
 
 ## Cómo utilizar estos recursos
 
@@ -20,6 +21,12 @@ Algunos datasets contienen **datos sintéticos** o inconsistencias intencionales
 3. **Inspecciona los datos:** revisa formatos, valores faltantes, distribuciones, etiquetas y posibles inconsistencias.
 4. **Prepara el conjunto:** documenta las transformaciones y separa entrenamiento, validación y prueba cuando corresponda.
 5. **Experimenta e interpreta:** aplica tus métodos y justifica los resultados con evidencia.
+
+## Actividad práctica: diagnóstico de calidad de datos
+
+Analiza el [dataset de clientes de retail](01_clientes_retail_video_limpieza.csv) e identifica los problemas de calidad y preparación que deben resolverse antes de utilizarlo en Machine Learning.
+
+Para cada problema, describe qué encontraste, cómo lo detectaste, qué tratamiento propones y, cuando sea posible, implementa la solución en Python.
 
 ## Consideraciones importantes
 
