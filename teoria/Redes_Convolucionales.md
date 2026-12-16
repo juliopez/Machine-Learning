@@ -1005,7 +1005,7 @@ El aprendizaje es:
 
 o dirigido por los datos.
 
-Por esta razón, la calidad del dataset construido durante UA2 resulta fundamental.
+Por esta razón, la calidad del dataset preparado para el entrenamiento resulta fundamental.
 
 ---
 
@@ -1118,7 +1118,7 @@ Con pocos datos puede aparecer rápidamente:
 
 **Validation accuracy → 70%**
 
-Por ello siguen siendo importantes las estrategias estudiadas durante UA2:
+Por ello siguen siendo importantes las estrategias de preparación y validación de datos:
 
 * data augmentation;
 * dropout;
@@ -1547,7 +1547,7 @@ Por tanto:
 
 # 49. Aplicación al proyecto práctico
 
-A partir de esta semana comienza directamente la construcción del **núcleo técnico del proyecto práctico**.
+La arquitectura CNN constituye el **núcleo técnico del proyecto práctico**.
 
 cada equipo de trabajo utilizará:
 
