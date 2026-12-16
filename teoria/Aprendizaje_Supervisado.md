@@ -690,7 +690,7 @@ Así, una necesidad inicialmente expresada en lenguaje cotidiano puede transform
 
 ---
 
-# 21. Preguntas para discusión en clase
+# 21. Preguntas para reflexión y análisis
 
 ### Caso 1
 
