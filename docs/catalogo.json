@@ -152,8 +152,8 @@
     },
     {
       "title": "Encuesta de participación y opinión ciudadana (datos ficticios)",
-      "path": "datasets/02_Encuesta_Participacion_Opinion_Ciudadana_2026.csv",
-      "documentation": "datasets/02_Diccionario_Datos_Encuesta_Participacion_Opinion_Ciudadana_2026.md",
+      "path": "datasets/02_Encuesta_Participacion_Opinion_Ciudadana.csv",
+      "documentation": "datasets/02_Diccionario_Datos_Encuesta_Participacion_Opinion_Ciudadana.md",
       "description": "Explorar variables numéricas y categóricas, distribuciones y preparación de datos."
     },
     {
