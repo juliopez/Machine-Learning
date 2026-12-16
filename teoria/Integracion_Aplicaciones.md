@@ -621,7 +621,7 @@ La selección debería basarse en:
 * importancia del error;
 * contexto del proyecto.
 
-En nuestro caso académico podemos utilizar un umbral simple y justificarlo.
+En este ejemplo podemos utilizar un umbral simple y justificarlo.
 
 Lo importante es comprender que:
 
@@ -1417,7 +1417,7 @@ Esto introduce aspectos como:
 * seguridad;
 * consentimiento.
 
-Aunque nuestro proyecto sea académico, estas decisiones forman parte del diseño profesional de una solución.
+Incluso en un prototipo, estas decisiones forman parte del diseño profesional de una solución.
 
 ---
 
@@ -1717,7 +1717,7 @@ Esto aporta una evidencia clara de validación funcional.
 
 ---
 
-# 58. Preguntas para discusión en clase
+# 58. Preguntas para reflexión y análisis
 
 ### Caso 1
 
