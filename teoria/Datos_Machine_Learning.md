@@ -15,7 +15,7 @@ Al finalizar la sesión, el estudiante debería ser capaz de:
 * Comprender el concepto de distribución de datos.
 * Identificar problemas básicos como datos faltantes, duplicados, errores y desbalance entre clases.
 * Comprender el ciclo general de los datos dentro de un proyecto de Machine Learning.
-* Relacionar estos conceptos con la construcción del dataset del proyecto integrador.
+* Relacionar estos conceptos con la construcción del dataset del proyecto práctico.
 
 ---
 
@@ -128,7 +128,7 @@ Una fotografía de un automóvil, por ejemplo, no contiene columnas denominadas:
 
 La información se encuentra contenida en los valores de sus píxeles.
 
-Nuestro proyecto integrador trabajará principalmente con **datos no estructurados: imágenes**.
+Nuestro proyecto práctico trabajará principalmente con **datos no estructurados: imágenes**.
 
 ---
 
@@ -927,7 +927,7 @@ Machine Learning requiere combinar **análisis automático y revisión crítica 
 
 ---
 
-# 28. Datos adecuados para nuestro proyecto integrador
+# 28. Datos adecuados para nuestro proyecto práctico
 
 Nuestro proyecto necesitará un dataset que cumpla al menos con condiciones básicas.
 
@@ -1075,7 +1075,7 @@ Una imagen de una botella de vidrio está almacenada dentro de la carpeta corres
 
 ### Caso 5
 
-Una dupla quiere desarrollar un clasificador de cuatro especies de plantas.
+un equipo de trabajo quiere desarrollar un clasificador de cuatro especies de plantas.
 
 **Pregunta:** ¿Qué aspectos debería considerar antes de comenzar a recolectar imágenes?
 
@@ -1087,27 +1087,15 @@ Todas las imágenes de una clase se tomaron durante el día y las de otra clase 
 
 ---
 
-# 32. Síntesis de la Semana 5
+# 32. Síntesis conceptual
 
 Al finalizar esta sesión deben quedar instaladas ocho ideas fundamentales:
 
 1. **Los datos constituyen la materia prima del aprendizaje automático y su calidad condiciona directamente el modelo que podemos construir.**
-2. **Un dataset puede contener datos estructurados o no estructurados; nuestro proyecto integrador trabaja principalmente con imágenes.**
+2. **Un dataset puede contener datos estructurados o no estructurados; nuestro proyecto práctico trabaja principalmente con imágenes.**
 3. **Los datos deben seleccionarse a partir del problema que queremos resolver y no únicamente en función de su disponibilidad.**
 4. **En aprendizaje supervisado necesitamos entradas y etiquetas confiables.**
 5. **Cantidad, calidad, diversidad y representatividad son dimensiones diferentes y todas deben considerarse al evaluar un dataset.**
 6. **El desbalance, duplicados, errores de etiquetado e inconsistencias pueden perjudicar el entrenamiento y la evaluación.**
 7. **Los datos atraviesan un ciclo que incluye recolección, inspección, limpieza, etiquetado, transformación, división, entrenamiento y mantenimiento.**
-
-### Hacia la Semana 6
-
-La Semana 5 respondió principalmente:
-
-**¿Qué datos necesitamos y cómo sabemos si son adecuados?**
-
-La siguiente sesión avanzará hacia una tarea práctica:
-
-**¿Cómo transformamos un conjunto de imágenes disponibles en un dataset preparado para Machine Learning?**
-
-La **Semana 6** abordará **preparación y etiquetado de datos**, incluyendo limpieza, organización, transformación, etiquetado y división inicial de conjuntos de imágenes.
 
