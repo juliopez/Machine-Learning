@@ -26,3 +26,7 @@ Este registro es de trabajo, no material docente. Consultarlo antes de cada inte
 
 ## Regla de continuidad
 Actualizar este registro después de cada bloque con evidencia de commits y limitaciones. Una auditoría no equivale a una corrección ni una prueba estática a una ejecución. No marcar pendientes como completos sin evidencia.
+
+## Incidencia de revisión PDF
+- 5.4 sigue abierta: descarga directa de Semana_01.pdf desde raw.githubusercontent.com falló por resolución DNS en el entorno de ejecución. No se inspeccionó ni modificó ningún PDF. Alternativa: proporcionar ZIP de presentaciones o extracción local verificable. Se permite avanzar en tareas independientes sin cerrar 5.4.
+- Revisión inicial del README de proyectos/clasificador-imagenes: ya describe una aplicación técnica, sin rúbricas ni año académico; falta revisar los demás recursos relacionados antes de cerrar 5.5.
