@@ -382,7 +382,7 @@ Por ejemplo:
 2. determinar su categoría;
 3. moverla a la carpeta correspondiente.
 
-Este método puede ser suficiente para un proyecto académico.
+Este método puede ser suficiente para un prototipo.
 
 Sin embargo, requiere:
 
@@ -1134,7 +1134,7 @@ Es un **dataset estructurado para un proceso de Machine Learning**.
 
 ---
 
-# 39. Preguntas para discusión en clase
+# 39. Preguntas para reflexión y análisis
 
 ### Caso 1
 
