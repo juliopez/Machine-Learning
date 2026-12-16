@@ -34,3 +34,27 @@ Los contenidos avanzan progresivamente desde los fundamentos de Machine Learning
 **Fundamentos → Redes neuronales → Datos → CNN → Transfer Learning → Optimización → ONNX → Streamlit → GitHub → Streamlit Community Cloud**
 
 Las presentaciones deben utilizarse en conjunto con los **notebooks prácticos**, actividades y evaluaciones disponibles en las demás secciones del curso.
+
+
+## Acceso a las presentaciones
+
+- [Semana 01](Semana_01.pdf)
+- [Semana 02](Semana_02.pdf)
+- [Semana 03](Semana_03.pdf)
+- [Semana 04](Semana_04.pdf)
+- [Semana 05](Semana_05.pdf)
+- [Semana 06](Semana_06.pdf)
+- [Semana 07](Semana_07.pdf)
+- [Semana 08](Semana_08.pdf)
+- [Semana 09](Semana_09.pdf)
+- [Semana 10](Semana_10.pdf)
+- [Semana 11](Semana_11.pdf)
+- [Semana 12](Semana_12.pdf)
+- [Semana 13](Semana_13.pdf) · [Complemento](Semana_13b.pdf)
+- [Semana 14](Semana_14.pdf)
+- [Semana 15](Semana_15.pdf) · [Complemento](Semana_15b.pdf)
+- [Semana 16](Semana_16.pdf)
+- [Semana 17](Semana_17.pdf)
+- [Semana 18](Semana_18.pdf)
+
+[Volver al repositorio](../README.md)
