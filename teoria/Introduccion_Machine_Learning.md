@@ -460,7 +460,7 @@ Esta misma lógica podrá aplicarse a distintos problemas seleccionados por los 
 
 ---
 
-# 16. Preguntas para discusión en clase
+# 16. Preguntas para reflexión y análisis
 
 Para conectar los conceptos con problemas reales considere:
 
