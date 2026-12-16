@@ -538,7 +538,7 @@ Esto permite ubicar desde ahora nuestro proyecto dentro del mapa general de Mach
 
 ---
 
-# 18. Casos para discusión en clase
+# 18. Casos para reflexión y análisis
 
 Para cada situación, determine qué paradigma de aprendizaje parece más apropiado y justifique su decisión.
 
