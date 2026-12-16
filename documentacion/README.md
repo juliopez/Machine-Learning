@@ -1,6 +1,6 @@
 # Documentación docente
 
-Planificación histórica de 2026, base para la edición 2027.
+Planificación y sesiones de aprendizaje.
 
 - [Syllabus 2026](SYLLABUS_2026.md)
 - [Descripción original del curso](README-curso-2026.md)
