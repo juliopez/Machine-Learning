@@ -853,7 +853,7 @@ Durante el entrenamiento, si la etiqueta correcta fuera **cartón**, la red util
 
 ---
 
-# 28. Preguntas para discusión en clase
+# 28. Preguntas para reflexión y análisis
 
 ### Caso 1
 
