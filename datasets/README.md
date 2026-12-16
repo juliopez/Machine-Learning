@@ -30,8 +30,8 @@ Algunos datasets contienen **datos sintéticos** o inconsistencias intencionales
 
 ## Más recursos
 
-- [Notebooks y ruta de aprendizaje](../03_Notebooks/README.md)
-- [Recursos de evaluación de modelos](../04_Recursos/README.md)
-- [Portal educativo](https://juliopez.github.io/Taller-Fundamentos-Data-Science-Python/)
+- [Notebooks y ruta de aprendizaje](../notebooks/README.md)
+- [Recursos de evaluación de modelos](../teoria/README.md)
+- [Portal educativo](../README.md)
 
 **Este catálogo es un punto de partida flexible:** puedes utilizar los datasets por separado o combinarlos con las actividades de los notebooks según tus intereses y conocimientos.
