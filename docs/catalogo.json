@@ -309,6 +309,11 @@
       "description": "Explora capas, neuronas, activaciones, parámetros e hiperparámetros; configura arquitecturas y consulta código de ejemplo."
     },
     {
+      "title": "La próxima palabra",
+      "path": "simuladores/La-proxima-palabra.html",
+      "description": "Cambia la frase, observa cómo cambia la bolsa y saca un papelito. ¿Qué palabra salió?"
+    },
+    {
       "title": "Redes convolucionales",
       "path": "simuladores/Simulador_CNN.html",
       "description": "Experimenta con convoluciones, filtros, pooling y dimensiones de tensores; genera arquitecturas Keras."
