@@ -1047,7 +1047,7 @@ Es una de las partes centrales de cualquier proyecto de Machine Learning.
 
 ---
 
-# 31. Preguntas para discusión en clase
+# 31. Preguntas para reflexión y análisis
 
 ### Caso 1
 
