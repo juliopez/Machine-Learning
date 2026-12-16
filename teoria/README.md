@@ -1,31 +1,33 @@
-# Recursos complementarios para Machine Learning y Deep Learning
+# Teoría de Machine Learning
 
-Esta carpeta reúne materiales de consulta para **comprender, evaluar e interpretar modelos de Machine Learning y redes neuronales**. Son recursos educativos abiertos: puedes utilizarlos a tu propio ritmo, sin estar inscrito en un curso ni seguir un calendario académico.
+Ruta temática de aprendizaje, desde los fundamentos hasta la operación de modelos.
 
-## Contenidos disponibles
+## Fundamentos
 
-| Recurso | ¿Para qué sirve? |
-|---|---|
-| [Guía de métricas de evaluación](Metricas_Evaluacion_Modelos_Machine_Learning.md) | Explica **Accuracy, Precision, Recall, F1-score, AUC-ROC, Loss, MAE, MSE, RMSE y R²**, además de *baseline*, curvas de aprendizaje y criterios para interpretar resultados de clasificación y regresión. |
-| [Ilustración de overfitting](overfitting.png) | Ayuda a reconocer señales de **sobreajuste** al comparar el comportamiento del modelo en entrenamiento y validación. |
-| [Ilustración de underfitting](underfitting.png) | Ayuda a identificar el **subajuste**, cuando un modelo todavía no consigue aprender adecuadamente los patrones de los datos. |
+- [Introduccion Machine Learning](Introduccion_Machine_Learning.md)
+- [Paradigmas Aprendizaje](Paradigmas_Aprendizaje.md)
+- [Aprendizaje Supervisado](Aprendizaje_Supervisado.md)
 
-Las dos imágenes se encuentran incorporadas y explicadas en la [guía de métricas](Metricas_Evaluacion_Modelos_Machine_Learning.md); no es necesario consultarlas de forma aislada.
+## Datos y evaluación de modelos
 
-## Cómo estudiar con estos recursos
+- [Datos Machine Learning](Datos_Machine_Learning.md)
+- [Preparacion Etiquetado](Preparacion_Etiquetado.md)
+- [Generalizacion Overfitting](Generalizacion_Overfitting.md)
+- [Validacion Aumento Datos](Validacion_Aumento_Datos.md)
+- [Metricas Evaluacion Modelos Machine Learning](Metricas_Evaluacion_Modelos_Machine_Learning.md)
 
-1. **Antes de evaluar un modelo:** revisa qué representa cada métrica y por qué su elección depende del problema.
-2. **Durante el entrenamiento:** compara las curvas de entrenamiento y validación para reconocer señales de aprendizaje, sobreajuste o subajuste.
-3. **Al interpretar los resultados:** contrasta el desempeño con un *baseline*, analiza las diferencias entre clases cuando corresponda y evita considerar una única cifra como prueba suficiente de calidad.
-4. **Al experimentar:** formula una hipótesis, modifica de manera controlada el modelo o sus datos y documenta qué cambió en las métricas.
+## Redes neuronales y Deep Learning
 
-> **Idea central:** evaluar un modelo no consiste en alcanzar un número arbitrario, sino en **interpretar evidencias y justificar decisiones** en relación con los datos, el problema y los errores relevantes.
+- [Redes Neuronales](Redes_Neuronales.md)
+- [Fundamentos Deep Learning](Fundamentos_Deep_Learning.md)
+- [Redes Convolucionales](Redes_Convolucionales.md)
+- [Redes Secuenciales LSTM](Redes_Secuenciales_LSTM.md)
+- [Autoencoders GAN](Autoencoders_GAN.md)
+- [Transfer Learning](Transfer_Learning.md)
 
-## Continuar aprendiendo
+## Optimización e implementación
 
-- [Ruta de notebooks prácticos](../notebooks/README.md): actividades ejecutables en Google Colab, desde exploración de datos hasta redes neuronales y despliegue.
-- [Datasets](../datasets/): conjuntos de datos y archivos utilizados en las prácticas.
-- [Simuladores interactivos](../simuladores/): recursos visuales para explorar conceptos de redes neuronales y CNN.
-- [Portal de recursos educativos abiertos](../README.md): acceso general al material disponible.
-
-Puedes volver a esta carpeta cada vez que necesites interpretar los resultados de un experimento: **no es una etapa obligatoria de una secuencia fija, sino un material de apoyo transversal**.
+- [Optimizacion Modelos](Optimizacion_Modelos.md)
+- [Integracion Aplicaciones](Integracion_Aplicaciones.md)
+- [Despliegue MLOps](Despliegue_MLOps.md)
+- [Validacion Soluciones](Validacion_Soluciones.md)
