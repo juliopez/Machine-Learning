@@ -1814,7 +1814,7 @@ aprobación
 
 Esto reduce decisiones improvisadas.
 
-La misma lógica de experimentación reproducible estudiada en UA3 se extiende ahora al despliegue.
+La misma lógica de experimentación reproducible aplicada durante el entrenamiento se extiende ahora al despliegue.
 
 ---
 
