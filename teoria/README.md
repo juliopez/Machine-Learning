@@ -1,34 +1,27 @@
 # Teoría de Machine Learning
 
-Ruta temática de aprendizaje, desde los fundamentos hasta la operación de modelos.
+Fundamentos, datos, modelos y aplicaciones.
 
-## Fundamentos
+| Recurso | Contenido |
+|---|---|
+| [Introducción al Machine Learning](Introduccion_Machine_Learning.md) | Introducir al estudiante en los fundamentos del Machine Learning, comprendiendo su relación con la Inteligencia Artificial y el Deep Learning, sus principales características y los tipos de problemas que pueden ser abordados mediante modelos capaces de aprender patrones a partir de datos. |
+| [Tipos de aprendizaje automático](Paradigmas_Aprendizaje.md) | Comprender las principales formas mediante las cuales un sistema de Machine Learning puede aprender a partir de datos o de su interacción con un entorno, diferenciando el aprendizaje supervisado, el aprendizaje no supervisado y el aprendizaje por refuerzo. |
+| [Aprendizaje supervisado y entrenamiento](Aprendizaje_Supervisado.md) | Comprender cómo se construye una solución basada en aprendizaje supervisado, identificando los elementos que intervienen desde la representación de los datos hasta el entrenamiento y posterior utilización del modelo para realizar predicciones sobre datos nuevos. |
+| [Datos para Machine Learning](Datos_Machine_Learning.md) | Comprender qué características debe poseer un conjunto de datos para ser utilizado en un proyecto de Machine Learning, identificando los tipos de datos involucrados, las variables relevantes, las etiquetas y los principales requerimientos que debe cumplir un dataset antes de iniciar el entrenamiento de un modelo. |
+| [Preparación y etiquetado de datos](Preparacion_Etiquetado.md) | Comprender y aplicar las principales tareas necesarias para transformar un conjunto de imágenes disponibles en un dataset preparado para Machine Learning, considerando limpieza, organización, etiquetado, transformación y división inicial de los datos. |
+| [Generalización y Overfitting](Generalizacion_Overfitting.md) | Comprender la capacidad de un modelo de Machine Learning para generalizar correctamente frente a datos nuevos, identificando el fenómeno de overfitting, sus principales causas, señales y consecuencias, así como la función de los conjuntos de entrenamiento, validación y prueba dentro del proceso de evaluación. |
+| [Validación de modelos y aumento de datos](Validacion_Aumento_Datos.md) | Comprender y aplicar estrategias que permitan evaluar de manera más robusta un modelo de Machine Learning y mejorar la diversidad efectiva del conjunto de entrenamiento mediante validación cruzada y data augmentation. |
+| [Métricas para la Evaluación de Modelos de Machine Learning](Metricas_Evaluacion_Modelos_Machine_Learning.md) | Este documento presenta una guía breve para seleccionar, comprender e interpretar métricas de evaluación utilizadas en problemas de clasificación y regresión. |
+| [Introducción a Redes Neuronales](Redes_Neuronales.md) | Comprender los fundamentos de una red neuronal artificial, identificando sus principales componentes y explicando conceptualmente cómo una red aprende mediante el ajuste de pesos y sesgos durante el entrenamiento y el proceso de backpropagation. |
+| [Fundamentos de Deep Learning](Fundamentos_Deep_Learning.md) | Comprender los fundamentos del Deep Learning, reconociendo sus diferencias respecto de una red neuronal básica y analizando cómo la profundidad, la arquitectura, las capas, la función de pérdida y el proceso de optimización permiten construir modelos capaces de aprender representaciones complejas a partir de los datos. |
+| [Redes Neuronales Convolucionales (CNN)](Redes_Convolucionales.md) | Comprender el funcionamiento de las Redes Neuronales Convolucionales (CNN) y su aplicación en clasificación de imágenes, identificando el papel que cumplen las convoluciones, los filtros, los mapas de características, las capas de pooling y las capas finales de clasificación. |
+| [Redes para datos secuenciales: LSTM](Redes_Secuenciales_LSTM.md) | Comprender el funcionamiento general de las redes neuronales para datos secuenciales, con especial énfasis en las redes LSTM (Long Short-Term Memory), identificando por qué determinados problemas requieren considerar el orden y el contexto de los datos. |
+| [Autoencoders y Redes Generativas Adversarias (GAN)](Autoencoders_GAN.md) | Comprender dos arquitecturas relevantes de Deep Learning orientadas a objetivos diferentes de la clasificación tradicional: los Autoencoders, utilizados para aprender representaciones comprimidas de los datos, y las Redes Generativas Adversarias (GAN), utilizadas para generar nuevos ejemplos a partir de patrones aprendidos. |
+| [Transfer Learning y Fine-Tuning](Transfer_Learning.md) | Comprender cómo reutilizar modelos de Deep Learning previamente entrenados para resolver nuevos problemas de clasificación de imágenes, aplicando los conceptos de Transfer Learning y Fine-Tuning como estrategias para reducir el tiempo de entrenamiento, aprovechar representaciones visuales ya aprendidas y mejorar el desempeño cuando se dispone de conjuntos de datos limitados. |
+| [Optimización de modelos: cuantificación y poda de redes](Optimizacion_Modelos.md) | Comprender por qué un modelo de Deep Learning debe ser optimizado antes de su implementación, analizando el impacto que tienen su tamaño, cantidad de parámetros, consumo de memoria y velocidad de inferencia sobre una solución real. |
+| [Interoperabilidad de modelos y ONNX](Interoperabilidad_ONNX.md) | Exportación desde Keras, contrato de inferencia, compatibilidad de operadores y validación estructural y predictiva con ONNX Runtime. |
+| [Integración del modelo con una aplicación](Integracion_Aplicaciones.md) | Comprender cómo integrar un modelo de Deep Learning previamente entrenado y optimizado dentro de una aplicación funcional, construyendo el flujo completo desde la carga de una imagen hasta la presentación de la clase predicha y su nivel de confianza. |
+| [Despliegue local y cloud, Edge Computing e Integración Continua](Despliegue_MLOps.md) | Comprender las principales alternativas para desplegar y operar un modelo de Deep Learning en un entorno real, diferenciando implementación local, servicios cloud y Edge Computing, e introduciendo además el concepto de integración continua aplicado al ciclo de vida de modelos de Machine Learning. |
+| [Validación técnica de soluciones de Machine Learning](Validacion_Soluciones.md) | Revisión técnica de una solución completa: arquitectura, métricas, optimización, contrato de inferencia, pruebas, reproducibilidad y operación. |
 
-- [Introduccion Machine Learning](Introduccion_Machine_Learning.md)
-- [Paradigmas Aprendizaje](Paradigmas_Aprendizaje.md)
-- [Aprendizaje Supervisado](Aprendizaje_Supervisado.md)
-
-## Datos y evaluación de modelos
-
-- [Datos Machine Learning](Datos_Machine_Learning.md)
-- [Preparacion Etiquetado](Preparacion_Etiquetado.md)
-- [Generalizacion Overfitting](Generalizacion_Overfitting.md)
-- [Validacion Aumento Datos](Validacion_Aumento_Datos.md)
-- [Metricas Evaluacion Modelos Machine Learning](Metricas_Evaluacion_Modelos_Machine_Learning.md)
-
-## Redes neuronales y Deep Learning
-
-- [Redes Neuronales](Redes_Neuronales.md)
-- [Fundamentos Deep Learning](Fundamentos_Deep_Learning.md)
-- [Redes Convolucionales](Redes_Convolucionales.md)
-- [Redes Secuenciales LSTM](Redes_Secuenciales_LSTM.md)
-- [Autoencoders GAN](Autoencoders_GAN.md)
-- [Transfer Learning](Transfer_Learning.md)
-
-## Optimización e implementación
-
-- [Optimizacion Modelos](Optimizacion_Modelos.md)
-- [Interoperabilidad de modelos y ONNX](Interoperabilidad_ONNX.md)
-- [Integracion Aplicaciones](Integracion_Aplicaciones.md)
-- [Despliegue MLOps](Despliegue_MLOps.md)
-- [Validacion Soluciones](Validacion_Soluciones.md)
+[Volver al repositorio](../README.md)
