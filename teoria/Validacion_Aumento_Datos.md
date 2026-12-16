@@ -1046,7 +1046,7 @@ Estas respuestas forman parte de la justificación técnica del dataset.
 
 ---
 
-# 38. Producto esperado al cerrar la UA2
+# 38. Resultados esperados de la preparación y validación de datos
 
 Al terminar esta unidad, cada equipo de trabajo debería poseer:
 
