@@ -15,13 +15,13 @@ Al finalizar la sesión, el estudiante debería ser capaz de:
 * Reconocer la función de la pérdida y del optimizador dentro del entrenamiento.
 * Comprender el papel de los hiperparámetros.
 * Identificar las principales etapas necesarias para entrenar una solución Deep Learning.
-* Relacionar estos conceptos con la futura construcción de la CNN del proyecto integrador.
+* Relacionar estos conceptos con la futura construcción de la CNN del proyecto práctico.
 
 ---
 
 # 2. Desde las redes neuronales hacia Deep Learning
 
-Durante la Semana 4 estudiamos los componentes fundamentales de una red neuronal:
+En el tema «Redes neuronales» estudiamos los componentes fundamentales de una red neuronal:
 
 * entradas;
 * pesos;
@@ -243,7 +243,7 @@ No existe una única arquitectura adecuada para cualquier tipo de información.
 
 Distintas estructuras han sido diseñadas para distintos problemas.
 
-El descriptor de la asignatura considera especialmente: 
+Entre las arquitecturas relevantes se encuentran: 
 
 ### CNN
 
@@ -261,9 +261,9 @@ Permiten aprender representaciones comprimidas de los datos.
 
 Utilizan redes que compiten durante el entrenamiento para generar nuevas muestras.
 
-Durante las próximas semanas conoceremos estas arquitecturas.
+en los contenidos relacionados conoceremos estas arquitecturas.
 
-Nuestro proyecto integrador tendrá como núcleo:
+Nuestro proyecto práctico tendrá como núcleo:
 
 **CNN → clasificación de imágenes**
 
@@ -396,7 +396,7 @@ Principalmente:
 * pesos;
 * sesgos.
 
-El proceso sigue la misma lógica aprendida en la Semana 4:
+El proceso sigue la misma lógica aprendida En el tema «Redes neuronales»:
 
 **Forward propagation**
 
@@ -681,7 +681,7 @@ la red tendrá múltiples oportunidades para ajustar sus parámetros.
 
 Pero entrenar durante más épocas no garantiza mejorar continuamente.
 
-Como vimos en la Semana 7, puede aparecer:
+Como vimos En el tema «Generalización y overfitting», puede aparecer:
 
 **overfitting**.
 
@@ -929,7 +929,7 @@ modelo = keras.Sequential([
 ])
 ```
 
-Las capas específicas de nuestro clasificador serán desarrolladas durante la Semana 10.
+Las capas específicas de nuestro clasificador serán desarrolladas En el tema «Redes convolucionales».
 
 ---
 
@@ -1175,15 +1175,15 @@ Por ello:
 
 **Imagen → CNN → características visuales → clasificación**
 
-Será el modelo central del proyecto integrador.
+Será el modelo central del proyecto práctico.
 
-La Semana 10 estará dedicada específicamente a comprender su funcionamiento.
+La Redes convolucionales estará dedicada específicamente a comprender su funcionamiento.
 
 ---
 
-# 39. Aplicación al proyecto integrador
+# 39. Aplicación al proyecto práctico
 
-Al comenzar la Unidad 3, cada dupla debería poseer:
+Al comenzar la Unidad 3, cada equipo de trabajo debería poseer:
 
 **Problema definido**
 
@@ -1464,7 +1464,7 @@ El modelo definitivo se entrenó correctamente, pero no fue guardado.
 
 ---
 
-# 45. Síntesis de la Semana 9
+# 45. Síntesis conceptual
 
 Al finalizar esta sesión deben quedar instaladas nueve ideas fundamentales:
 
@@ -1477,20 +1477,4 @@ Al finalizar esta sesión deben quedar instaladas nueve ideas fundamentales:
 7. **El desarrollo de un modelo requiere experimentar, evaluar y comparar configuraciones de manera controlada.**
 8. **La Unidad 3 transformará el dataset preparado durante UA2 en el modelo Deep Learning definitivo del proyecto.**
 9. **Para clasificación de imágenes utilizaremos principalmente una CNN, debido a su capacidad para aprender representaciones espaciales y visuales.**
-
-### Hacia la Semana 10
-
-Hasta este momento disponemos de:
-
-**Problema → Dataset → Fundamentos de Deep Learning**
-
-Ahora debemos responder:
-
-**¿Cómo puede una red aprender automáticamente bordes, texturas, formas y patrones visuales presentes en una imagen?**
-
-La **Semana 10** abordará el núcleo técnico del proyecto integrador:
-
-**Redes Neuronales Convolucionales (CNN)**
-
-incluyendo **convolución, filtros, mapas de características, pooling y clasificación de imágenes**.
 
