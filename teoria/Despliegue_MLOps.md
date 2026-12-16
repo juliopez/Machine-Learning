@@ -18,13 +18,13 @@ Al finalizar la sesión, el estudiante debería ser capaz de:
 * Explicar el concepto de integración continua.
 * Comprender el versionado de código y modelos.
 * Identificar un flujo básico de actualización y validación de modelos.
-* Diseñar una estrategia de despliegue apropiada para el proyecto integrador.
+* Diseñar una estrategia de despliegue apropiada para el proyecto práctico.
 
 ---
 
 # 2. ¿Qué significa desplegar un modelo?
 
-Durante las semanas anteriores construimos:
+En los fundamentos previos construimos:
 
 **Modelo entrenado**
 
@@ -579,7 +579,7 @@ Un modelo muy grande puede requerir:
 
 Esto incrementa costos.
 
-Aquí se conecta directamente la Semana 14:
+Aquí se conecta directamente la Optimización de modelos:
 
 **modelo optimizado → menor consumo → potencial menor costo**
 
@@ -725,7 +725,7 @@ y:
 
 **poda**
 
-estudiadas en Semana 14.
+estudiadas en Optimización de modelos.
 
 ---
 
@@ -791,7 +791,7 @@ Esto permite aprovechar ventajas de ambos mundos.
 
 # 28. ¿Dónde desplegar nuestro proyecto?
 
-Para el proyecto integrador podemos considerar principalmente:
+Para el proyecto práctico podemos considerar principalmente:
 
 ### Opción A
 
@@ -811,13 +811,13 @@ interfaz web + servicio de inferencia.
 
 El descriptor permite explícitamente implementar **en la nube o en modo local**. 
 
-Por tanto, no es obligatorio que todas las duplas utilicen cloud.
+Por tanto, no es obligatorio que todas los equipos de trabajo utilicen cloud.
 
 ---
 
 # 29. Criterios para elegir
 
-La dupla debería justificar la alternativa seleccionada considerando:
+el equipo de trabajo debería justificar la alternativa seleccionada considerando:
 
 * disponibilidad de Internet;
 * privacidad;
@@ -1229,7 +1229,7 @@ La prueba debería detectar:
 
 **cambio incompatible.**
 
-Esto relaciona CI con el contrato definido en Semana 15.
+Esto relaciona CI con el contrato definido en Interoperabilidad y ONNX.
 
 ---
 
@@ -1361,7 +1361,7 @@ Tamaño máximo:
 
 Esto reduce riesgos y evita cargas innecesarias.
 
-La validación estudiada en Semana 16 sigue siendo necesaria incluso cuando el modelo se despliega en cloud.
+La validación estudiada en Integración de aplicaciones sigue siendo necesaria incluso cuando el modelo se despliega en cloud.
 
 ---
 
@@ -1524,9 +1524,9 @@ Por tanto:
 
 ---
 
-# 54. Estrategia para el proyecto integrador
+# 54. Estrategia para el proyecto práctico
 
-Cada dupla debería poder definir:
+cada equipo de trabajo debería poder definir:
 
 ### Entorno
 
@@ -1900,7 +1900,7 @@ Un modelo desplegado comienza a recibir imágenes muy diferentes a las observada
 
 ---
 
-# 66. Síntesis de la Semana 17
+# 66. Síntesis conceptual
 
 Al finalizar esta sesión deben quedar instaladas diez ideas fundamentales:
 
@@ -1914,16 +1914,4 @@ Al finalizar esta sesión deben quedar instaladas diez ideas fundamentales:
 8. **Código, modelo, dependencias y contrato de entrada/salida deben versionarse y probarse.**
 9. **Un modelo desplegado requiere monitoreo y puede necesitar actualización cuando cambian los datos o las condiciones de uso.**
 10. **La decisión de implementación debe equilibrar precisión, velocidad, recursos, privacidad, conectividad, costos y mantenibilidad.**
-
-### Hacia la Semana 18
-
-Con esta sesión se completan los principales contenidos técnicos de la asignatura:
-
-**Semana 14:** optimización.
-
-**Semana 15:** interoperabilidad mediante ONNX.
-
-**Semana 16:** integración con una aplicación.
-
-**Semana 17:** despliegue, cloud, Edge e integración continua.
 
