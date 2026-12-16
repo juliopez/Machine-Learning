@@ -87,7 +87,7 @@ modelo.compile(
     loss='sparse_categorical_crossentropy',
     metrics=['accuracy']
 )</pre><p><strong>Arquitectura:</strong> 784 entradas → 128 unidades con ReLU → 4 salidas con Softmax.</p><p><strong>Entrenamiento:</strong> loss mide el error; Adam guía la actualización de parámetros; accuracy permite observar el porcentaje de aciertos.</p></section>
-</main><footer>Machine Learning 2026 · Recurso pedagógico interactivo</footer>
+</main><footer>Machine Learning · Recurso pedagógico interactivo</footer>
 <script>
 const data={
 'Modelo':[['Sequential','Capas encadenadas linealmente, una tras otra.','Cuando el flujo es simple y no requiere ramificaciones.','Sequential([Dense(128, activation="relu"), Dense(4, activation="softmax")])','La opción más simple para arquitecturas lineales.'],['Functional API','Construye el modelo conectando explícitamente entradas, capas y salidas.','Múltiples entradas/salidas, ramificaciones o conexiones no lineales.','x = Input(shape=(784,))\nh = Dense(128, activation="relu")(x)\ny = Dense(4, activation="softmax")(h)\nmodelo = Model(x, y)','Aporta flexibilidad estructural; no es mejor por sí misma.']],
