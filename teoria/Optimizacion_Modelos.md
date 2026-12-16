@@ -147,7 +147,7 @@ La palabra clave es:
 
 # 5. Accuracy no es suficiente
 
-Durante UA3 evaluamos principalmente:
+Durante la selección del modelo se evalúa principalmente:
 
 * accuracy;
 * pérdida;
@@ -1254,7 +1254,7 @@ Supongamos dos modelos:
 * menos parámetros;
 * pensada para dispositivos limitados.
 
-La selección de arquitectura realizada en UA3 ya constituye una primera decisión de optimización.
+La selección de arquitectura durante la selección del modelo ya constituye una primera decisión de optimización.
 
 Es más fácil implementar eficientemente un modelo razonablemente pequeño que intentar reducir radicalmente uno excesivamente grande.
 
@@ -1491,7 +1491,7 @@ Este proceso transforma la optimización en una evaluación objetiva y no solame
 
 # 51. Ejemplo conductor: clasificador de residuos
 
-Supongamos que el modelo final de UA3 tiene:
+Supongamos que el modelo seleccionado tiene:
 
 ```text
 Accuracy test: 92,1%
