@@ -1,0 +1,311 @@
+{
+  "teoria": [
+    {
+      "path": "teoria/Introduccion_Machine_Learning.md",
+      "title": "Introducción al Machine Learning",
+      "description": "Introducir al estudiante en los fundamentos del Machine Learning, comprendiendo su relación con la Inteligencia Artificial y el Deep Learning, sus principales características y los tipos de problemas que pueden ser abordados mediante modelos capaces de aprender patrones a partir de datos."
+    },
+    {
+      "path": "teoria/Paradigmas_Aprendizaje.md",
+      "title": "Tipos de aprendizaje automático",
+      "description": "Comprender las principales formas mediante las cuales un sistema de Machine Learning puede aprender a partir de datos o de su interacción con un entorno, diferenciando el aprendizaje supervisado, el aprendizaje no supervisado y el aprendizaje por refuerzo."
+    },
+    {
+      "path": "teoria/Aprendizaje_Supervisado.md",
+      "title": "Aprendizaje supervisado y entrenamiento",
+      "description": "Comprender cómo se construye una solución basada en aprendizaje supervisado, identificando los elementos que intervienen desde la representación de los datos hasta el entrenamiento y posterior utilización del modelo para realizar predicciones sobre datos nuevos."
+    },
+    {
+      "path": "teoria/Datos_Machine_Learning.md",
+      "title": "Datos para Machine Learning",
+      "description": "Comprender qué características debe poseer un conjunto de datos para ser utilizado en un proyecto de Machine Learning, identificando los tipos de datos involucrados, las variables relevantes, las etiquetas y los principales requerimientos que debe cumplir un dataset antes de iniciar el entrenamiento de un modelo."
+    },
+    {
+      "path": "teoria/Preparacion_Etiquetado.md",
+      "title": "Preparación y etiquetado de datos",
+      "description": "Comprender y aplicar las principales tareas necesarias para transformar un conjunto de imágenes disponibles en un dataset preparado para Machine Learning, considerando limpieza, organización, etiquetado, transformación y división inicial de los datos."
+    },
+    {
+      "path": "teoria/Generalizacion_Overfitting.md",
+      "title": "Generalización y Overfitting",
+      "description": "Comprender la capacidad de un modelo de Machine Learning para generalizar correctamente frente a datos nuevos, identificando el fenómeno de overfitting, sus principales causas, señales y consecuencias, así como la función de los conjuntos de entrenamiento, validación y prueba dentro del proceso de evaluación."
+    },
+    {
+      "path": "teoria/Validacion_Aumento_Datos.md",
+      "title": "Validación de modelos y aumento de datos",
+      "description": "Comprender y aplicar estrategias que permitan evaluar de manera más robusta un modelo de Machine Learning y mejorar la diversidad efectiva del conjunto de entrenamiento mediante validación cruzada y data augmentation."
+    },
+    {
+      "path": "teoria/Metricas_Evaluacion_Modelos_Machine_Learning.md",
+      "title": "Métricas para la Evaluación de Modelos de Machine Learning",
+      "description": "Este documento presenta una guía breve para seleccionar, comprender e interpretar métricas de evaluación utilizadas en problemas de clasificación y regresión."
+    },
+    {
+      "path": "teoria/Redes_Neuronales.md",
+      "title": "Introducción a Redes Neuronales",
+      "description": "Comprender los fundamentos de una red neuronal artificial, identificando sus principales componentes y explicando conceptualmente cómo una red aprende mediante el ajuste de pesos y sesgos durante el entrenamiento y el proceso de backpropagation."
+    },
+    {
+      "path": "teoria/Fundamentos_Deep_Learning.md",
+      "title": "Fundamentos de Deep Learning",
+      "description": "Comprender los fundamentos del Deep Learning, reconociendo sus diferencias respecto de una red neuronal básica y analizando cómo la profundidad, la arquitectura, las capas, la función de pérdida y el proceso de optimización permiten construir modelos capaces de aprender representaciones complejas a partir de los datos."
+    },
+    {
+      "path": "teoria/Redes_Convolucionales.md",
+      "title": "Redes Neuronales Convolucionales (CNN)",
+      "description": "Comprender el funcionamiento de las Redes Neuronales Convolucionales (CNN) y su aplicación en clasificación de imágenes, identificando el papel que cumplen las convoluciones, los filtros, los mapas de características, las capas de pooling y las capas finales de clasificación."
+    },
+    {
+      "path": "teoria/Redes_Secuenciales_LSTM.md",
+      "title": "Redes para datos secuenciales: LSTM",
+      "description": "Comprender el funcionamiento general de las redes neuronales para datos secuenciales, con especial énfasis en las redes LSTM (Long Short-Term Memory), identificando por qué determinados problemas requieren considerar el orden y el contexto de los datos."
+    },
+    {
+      "path": "teoria/Autoencoders_GAN.md",
+      "title": "Autoencoders y Redes Generativas Adversarias (GAN)",
+      "description": "Comprender dos arquitecturas relevantes de Deep Learning orientadas a objetivos diferentes de la clasificación tradicional: los Autoencoders, utilizados para aprender representaciones comprimidas de los datos, y las Redes Generativas Adversarias (GAN), utilizadas para generar nuevos ejemplos a partir de patrones aprendidos."
+    },
+    {
+      "path": "teoria/Transfer_Learning.md",
+      "title": "Transfer Learning y Fine-Tuning",
+      "description": "Comprender cómo reutilizar modelos de Deep Learning previamente entrenados para resolver nuevos problemas de clasificación de imágenes, aplicando los conceptos de Transfer Learning y Fine-Tuning como estrategias para reducir el tiempo de entrenamiento, aprovechar representaciones visuales ya aprendidas y mejorar el desempeño cuando se dispone de conjuntos de datos limitados."
+    },
+    {
+      "path": "teoria/Optimizacion_Modelos.md",
+      "title": "Optimización de modelos: cuantificación y poda de redes",
+      "description": "Comprender por qué un modelo de Deep Learning debe ser optimizado antes de su implementación, analizando el impacto que tienen su tamaño, cantidad de parámetros, consumo de memoria y velocidad de inferencia sobre una solución real."
+    },
+    {
+      "path": "teoria/Integracion_Aplicaciones.md",
+      "title": "Integración del modelo con una aplicación",
+      "description": "Comprender cómo integrar un modelo de Deep Learning previamente entrenado y optimizado dentro de una aplicación funcional, construyendo el flujo completo desde la carga de una imagen hasta la presentación de la clase predicha y su nivel de confianza."
+    },
+    {
+      "path": "teoria/Despliegue_MLOps.md",
+      "title": "Despliegue local y cloud, Edge Computing e Integración Continua",
+      "description": "Comprender las principales alternativas para desplegar y operar un modelo de Deep Learning en un entorno real, diferenciando implementación local, servicios cloud y Edge Computing, e introduciendo además el concepto de integración continua aplicado al ciclo de vida de modelos de Machine Learning."
+    },
+    {
+      "path": "teoria/Validacion_Soluciones.md",
+      "title": "Validación técnica de soluciones de Machine Learning",
+      "description": "Revisión técnica de una solución completa: arquitectura, métricas, optimización, contrato de inferencia, pruebas, reproducibilidad y operación."
+    }
+  ],
+  "notebooks": [
+    {
+      "title": "NB00 — Nivelación de datos y Machine Learning",
+      "description": "Revisar conceptos fundamentales de datos y preparación para abordar los modelos de aprendizaje automático.",
+      "path": "notebooks/NB00_Nivelacion_Datos_Machine_Learning.ipynb"
+    },
+    {
+      "title": "NB00 — Exploración automática de datos",
+      "description": "Explorar perfiles, distribuciones y características de datasets con herramientas de análisis exploratorio.",
+      "path": "notebooks/NB00_EDA_Automatico_ydata_profiling.ipynb"
+    },
+    {
+      "title": "NB01 — Introducción a redes neuronales",
+      "description": "Comprender y experimentar con redes neuronales multicapa (MLP).",
+      "path": "notebooks/NB01_Introduccion_Redes_Neuronales.ipynb"
+    },
+    {
+      "title": "NB02 — Clasificación multiclase guiada",
+      "description": "Aplicar preparación de datos, entrenamiento e interpretación de un modelo de clasificación.",
+      "path": "notebooks/NB02_Ejercicio_Guiado_Clasificacion_Multiclase.ipynb"
+    },
+    {
+      "title": "NB03 — Preparación y gestión de imágenes",
+      "description": "Inspeccionar la calidad de las imágenes, revisar clases, preparar particiones y construir un pipeline de datos.",
+      "path": "notebooks/NB03_Preparacion_Gestion_Dataset_Imagenes.ipynb"
+    },
+    {
+      "title": "NB04 — Primera CNN: práctica guiada",
+      "description": "Construir y evaluar una CNN sencilla con imágenes de piedra, papel o tijeras.",
+      "path": "notebooks/NB04_Introduccion_Practica_CNN.ipynb"
+    },
+    {
+      "title": "NB05 — CNN con imágenes propias",
+      "description": "Adaptar el procedimiento a un dataset elegido por quien aprende y comparar arquitecturas.",
+      "path": "notebooks/NB05_Construccion_Entrenamiento_CNN.ipynb"
+    },
+    {
+      "title": "NB06 — Transfer Learning y Fine-Tuning",
+      "description": "Reutilizar modelos preentrenados, ajustar capas y evaluar el comportamiento de la CNN.",
+      "path": "notebooks/NB06_Transfer_Learning_Fine_Tuning_Evaluacion_CNN.ipynb"
+    },
+    {
+      "title": "NB07 — Optimización e interoperabilidad",
+      "description": "Explorar técnicas de optimización y exportación del modelo para su uso en otros entornos.",
+      "path": "notebooks/NB07_Optimizacion_Interoperabilidad_ONNX.ipynb"
+    },
+    {
+      "title": "NB08 — Aplicación y despliegue",
+      "description": "Integrar el modelo en una aplicación y abordar su publicación y uso.",
+      "path": "notebooks/NB08_Aplicacion_Despliegue_Modelo.ipynb"
+    }
+  ],
+  "datasets": [
+    {
+      "title": "Clientes de retail — limpieza de datos",
+      "path": "datasets/01_clientes_retail_video_limpieza.csv",
+      "documentation": "datasets/01_Diccionaro_Datos_clientes_retail_video_limpieza.md",
+      "description": "Detectar valores faltantes, duplicados, categorías inconsistentes y valores atípicos."
+    },
+    {
+      "title": "Encuesta de participación y opinión ciudadana (datos ficticios)",
+      "path": "datasets/02_Encuesta_Participacion_Opinion_Ciudadana_2026.csv",
+      "documentation": "datasets/02_Diccionario_Datos_Encuesta_Participacion_Opinion_Ciudadana_2026.md",
+      "description": "Explorar variables numéricas y categóricas, distribuciones y preparación de datos."
+    },
+    {
+      "title": "Preferencia política sintética",
+      "path": "datasets/03_Preferencia_Politica_Sintetica.csv",
+      "documentation": "datasets/03_Diccionario_Datos_Preferencia_Politica.md",
+      "description": "Practicar clasificación multiclase con datos completamente artificiales."
+    },
+    {
+      "title": "Imágenes de piedra, papel o tijeras",
+      "path": "datasets/dataset_cnn/",
+      "documentation": "datasets/dataset_cnn/README.md",
+      "description": "Construir y evaluar una primera red neuronal convolucional (CNN)."
+    }
+  ],
+  "presentaciones": [
+    {
+      "title": "Introducción al Machine Learning",
+      "path": "presentaciones/Semana_01.pdf",
+      "description": "Material visual sobre introducción al machine learning.",
+      "basis": "Índice original; contenido PDF pendiente de comprobación"
+    },
+    {
+      "title": "Aprendizaje supervisado y no supervisado",
+      "path": "presentaciones/Semana_02.pdf",
+      "description": "Material visual sobre aprendizaje supervisado y no supervisado.",
+      "basis": "Índice original; contenido PDF pendiente de comprobación"
+    },
+    {
+      "title": "Redes neuronales: fundamentos",
+      "path": "presentaciones/Semana_03.pdf",
+      "description": "Material visual sobre redes neuronales: fundamentos.",
+      "basis": "Índice original; contenido PDF pendiente de comprobación"
+    },
+    {
+      "title": "Entrenamiento de redes neuronales",
+      "path": "presentaciones/Semana_04.pdf",
+      "description": "Material visual sobre entrenamiento de redes neuronales.",
+      "basis": "Índice original; contenido PDF pendiente de comprobación"
+    },
+    {
+      "title": "Datos para clasificación de imágenes",
+      "path": "presentaciones/Semana_05.pdf",
+      "description": "Material visual sobre datos para clasificación de imágenes.",
+      "basis": "Índice original; contenido PDF pendiente de comprobación"
+    },
+    {
+      "title": "Preparación y transformación de datos",
+      "path": "presentaciones/Semana_06.pdf",
+      "description": "Material visual sobre preparación y transformación de datos.",
+      "basis": "Índice original; contenido PDF pendiente de comprobación"
+    },
+    {
+      "title": "Validación y generalización",
+      "path": "presentaciones/Semana_07.pdf",
+      "description": "Material visual sobre validación y generalización.",
+      "basis": "Índice original; contenido PDF pendiente de comprobación"
+    },
+    {
+      "title": "Data Augmentation",
+      "path": "presentaciones/Semana_08.pdf",
+      "description": "Material visual sobre data augmentation.",
+      "basis": "Índice original; contenido PDF pendiente de comprobación"
+    },
+    {
+      "title": "Introducción a Deep Learning y CNN",
+      "path": "presentaciones/Semana_09.pdf",
+      "description": "Material visual sobre introducción a deep learning y cnn.",
+      "basis": "Índice original; contenido PDF pendiente de comprobación"
+    },
+    {
+      "title": "Arquitecturas CNN",
+      "path": "presentaciones/Semana_10.pdf",
+      "description": "Material visual sobre arquitecturas cnn.",
+      "basis": "Índice original; contenido PDF pendiente de comprobación"
+    },
+    {
+      "title": "LSTM, Autoencoders y GAN",
+      "path": "presentaciones/Semana_11.pdf",
+      "description": "Material visual sobre lstm, autoencoders y gan.",
+      "basis": "Índice original; contenido PDF pendiente de comprobación"
+    },
+    {
+      "title": "Transfer Learning y Fine-Tuning",
+      "path": "presentaciones/Semana_12.pdf",
+      "description": "Material visual sobre transfer learning y fine-tuning.",
+      "basis": "Índice original; contenido PDF pendiente de comprobación"
+    },
+    {
+      "title": "Evaluación y mejora de modelos",
+      "path": "presentaciones/Semana_13.pdf",
+      "description": "Material visual sobre evaluación y mejora de modelos.",
+      "basis": "Índice original; contenido PDF pendiente de comprobación"
+    },
+    {
+      "title": "Optimización de modelos",
+      "path": "presentaciones/Semana_14.pdf",
+      "description": "Material visual sobre optimización de modelos.",
+      "basis": "Índice original; contenido PDF pendiente de comprobación"
+    },
+    {
+      "title": "Interoperabilidad y ONNX",
+      "path": "presentaciones/Semana_15.pdf",
+      "description": "Material visual sobre interoperabilidad y onnx.",
+      "basis": "Índice original; contenido PDF pendiente de comprobación"
+    },
+    {
+      "title": "Implementación de modelos",
+      "path": "presentaciones/Semana_16.pdf",
+      "description": "Material visual sobre implementación de modelos.",
+      "basis": "Índice original; contenido PDF pendiente de comprobación"
+    },
+    {
+      "title": "Despliegue y operación",
+      "path": "presentaciones/Semana_17.pdf",
+      "description": "Material visual sobre despliegue y operación.",
+      "basis": "Índice original; contenido PDF pendiente de comprobación"
+    },
+    {
+      "title": "Producto final y cierre del proyecto",
+      "path": "presentaciones/Semana_18.pdf",
+      "description": "Material visual sobre producto final y cierre del proyecto.",
+      "basis": "Índice original; contenido PDF pendiente de comprobación"
+    }
+  ],
+  "simuladores": [
+    {
+      "title": "Redes neuronales",
+      "path": "simuladores/Simulador_Redes_Neuronales.html",
+      "description": "Exploración interactiva de redes neuronales."
+    },
+    {
+      "title": "Redes convolucionales",
+      "path": "simuladores/Simulador_CNN.html",
+      "description": "Exploración visual de redes convolucionales."
+    },
+    {
+      "title": "Optimización y generalización CNN",
+      "path": "simuladores/Simulador_Laboratorio_Optimizacion_CNN.html",
+      "description": "Laboratorio interactivo de optimización y generalización."
+    },
+    {
+      "title": "ML Visual Lab",
+      "path": "ml-visual-lab/index.html",
+      "description": "Laboratorio visual interactivo de Machine Learning."
+    }
+  ],
+  "proyectos": [
+    {
+      "title": "Clasificador de piedra, papel o tijera",
+      "path": "proyectos/clasificador-imagenes/README.md",
+      "description": "Aplicación Streamlit con inferencia ONNX Runtime para clasificar imágenes en tres categorías."
+    }
+  ]
+}
