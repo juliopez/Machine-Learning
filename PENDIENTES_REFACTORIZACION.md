@@ -1,0 +1,28 @@
+# Control temporal de refactorización
+
+Este registro es de trabajo, no material docente. Consultarlo antes de cada intervención. No fusionar ni desplegar hasta resolver todos los puntos o documentar una excepción aprobada por Julio. Retirar este archivo del árbol publicado al cierre, conservando el historial Git.
+
+## Avance confirmado
+- [x] Etapa 1: inventario inicial.
+- [x] Etapa 2: consolidación temática inicial de teoría.
+- [x] Etapa 4: README permanente.
+- [x] 5.1: auditoría de referencias académicas.
+- [x] 5.2: depuración textual de 18 documentos y comparación exacta de líneas (153 pares); no se detectó duplicación extensa.
+- [x] 5.3: comparación de 13 notebooks (78 pares), actualización de nueve principales, equivalencia estática de código salvo rutas Drive.
+
+## Pendientes obligatorios
+- [ ] Etapa 3 / 5.4: inspeccionar contenido real de los 20 PDF, incluidos 13b y 15b; describirlos específicamente, detectar duplicaciones, retirar referencias académicas visibles y renombrar temáticamente. No certificar sin inspección.
+- [ ] Revisar coherencia editorial y redundancia semántica de teoría, enlaces cruzados y posible ausencia de material específico de interoperabilidad/ONNX; comprobar contra originales antes de eliminar documentación.
+- [ ] 5.3 / 5.6: renombrar CSV y diccionario de participación ciudadana con año en nombre, actualizar NB02, catálogo, índices y enlaces; preservar procedencia y fechas reales de los datos cuando sean necesarias.
+- [ ] Verificar rutas Drive MachineLearning en NB03–NB08, instrucciones, comentarios, salidas y metadatos; comprobar continuidad de archivos entre notebooks. No alterar algoritmos; comparar código con main normalizando únicamente cambios autorizados de rutas.
+- [ ] Resolver procedencia/licencia y pertinencia de los tres notebooks históricos y Churn_Modelling.csv; excluir del catálogo público si no se acredita permiso.
+- [ ] 5.5: reformular proyecto integrador como proyecto práctico CNN/ONNX/Streamlit; retirar rúbricas, entregas, ponderaciones y evaluación académica sin eliminar evaluación técnica.
+- [ ] 5.6: limpiar simuladores y datasets; retirar versiones y estados de construcción visibles del ML Visual Lab, conservar funciones; comprobar licencias de terceros.
+- [ ] 5.7: rescatar actividad útil de ejercicios; retirar directorios documentacion y ejercicios redundantes y syllabus tras verificar equivalencia; retirar documentos temporales de migración/validación del árbol docente, preservando historial y licencias.
+- [ ] Revisar nombres, textos, títulos, salidas de notebooks y PDFs para referencias académicas, años de edición, semanas, entregas y evaluaciones; conservar fechas científicas y procedencia cuando sean necesarias.
+- [ ] Etapa 6: portal de seis categorías (Teoría, Presentaciones, Notebooks, Simuladores, Datasets, Proyectos); ML Visual Lab dentro de Simuladores; enlaces y descripciones visibles antes de abrir recursos. Actualizar catálogo y README de cada categoría.
+- [ ] Etapa 7: comprobar enlaces locales, RAW, Colab, PDF, navegación móvil/escritorio y simuladores; verificar contrato ONNX y documentar pruebas de ejecución no realizadas; comprobar ausencia de enlaces a ramas temporales y archivos retirados.
+- [ ] Etapa 7: revisión final de todos los pendientes, aprobación, integración en main, despliegue Pages y comprobación pública. No desplegar antes.
+
+## Regla de continuidad
+Actualizar este registro después de cada bloque con evidencia de commits y limitaciones. Una auditoría no equivale a una corrección ni una prueba estática a una ejecución. No marcar pendientes como completos sin evidencia.
