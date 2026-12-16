@@ -664,7 +664,7 @@ La respuesta depende del contexto.
 
 Por ejemplo:
 
-### Clasificador académico de productos
+### Clasificador experimental de productos
 
 Una caída de:
 
@@ -1710,7 +1710,7 @@ Perdemos capacidad de comparación.
 
 ---
 
-# 59. Preguntas para discusión en clase
+# 59. Preguntas para reflexión y análisis
 
 ### Caso 1
 
