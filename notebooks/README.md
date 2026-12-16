@@ -14,16 +14,16 @@ Los recursos están organizados para avanzar desde la preparación y exploració
 
 | Recurso | ¿Qué aprenderás? | Abrir en Colab |
 |---|---|---|
-| **NB00 — Nivelación de datos y Machine Learning** | Revisar conceptos fundamentales de datos y preparación para abordar los modelos de aprendizaje automático. | [Abrir notebook](https://colab.research.google.com/github/juliopez/Taller-Fundamentos-Data-Science-Python/blob/main/Machine_Learning_2026/03_Notebooks/NB00_Nivelacion_Datos_Machine_Learning.ipynb) |
-| **NB00 — Exploración automática de datos** | Explorar perfiles, distribuciones y características de datasets con herramientas de análisis exploratorio. | [Abrir notebook](https://colab.research.google.com/github/juliopez/Taller-Fundamentos-Data-Science-Python/blob/main/Machine_Learning_2026/03_Notebooks/NB00_EDA_Automatico_ydata_profiling.ipynb) |
-| **NB01 — Introducción a redes neuronales** | Comprender y experimentar con redes neuronales multicapa (MLP). | [Abrir notebook](https://colab.research.google.com/github/juliopez/Taller-Fundamentos-Data-Science-Python/blob/main/Machine_Learning_2026/03_Notebooks/NB01_Introduccion_Redes_Neuronales.ipynb) |
-| **NB02 — Clasificación multiclase guiada** | Aplicar preparación de datos, entrenamiento e interpretación de un modelo de clasificación. | [Abrir notebook](https://colab.research.google.com/github/juliopez/Taller-Fundamentos-Data-Science-Python/blob/main/Machine_Learning_2026/03_Notebooks/NB02_Ejercicio_Guiado_Clasificacion_Multiclase.ipynb) |
-| **NB03 — Preparación y gestión de imágenes** | Inspeccionar la calidad de las imágenes, revisar clases, preparar particiones y construir un pipeline de datos. | [Abrir notebook](https://colab.research.google.com/github/juliopez/Taller-Fundamentos-Data-Science-Python/blob/main/Machine_Learning_2026/03_Notebooks/NB03_Preparacion_Gestion_Dataset_Imagenes.ipynb) |
-| **NB04 — Primera CNN: práctica guiada** | Construir y evaluar una CNN sencilla con imágenes de piedra, papel o tijeras. | [Abrir notebook](https://colab.research.google.com/github/juliopez/Taller-Fundamentos-Data-Science-Python/blob/main/Machine_Learning_2026/03_Notebooks/NB04_Introduccion_Practica_CNN.ipynb) |
-| **NB05 — CNN con imágenes propias** | Adaptar el procedimiento a un dataset elegido por quien aprende y comparar arquitecturas. | [Abrir notebook](https://colab.research.google.com/github/juliopez/Taller-Fundamentos-Data-Science-Python/blob/main/Machine_Learning_2026/03_Notebooks/NB05_Construccion_Entrenamiento_CNN.ipynb) |
-| **NB06 — Transfer Learning y Fine-Tuning** | Reutilizar modelos preentrenados, ajustar capas y evaluar el comportamiento de la CNN. | [Abrir notebook](https://colab.research.google.com/github/juliopez/Taller-Fundamentos-Data-Science-Python/blob/main/Machine_Learning_2026/03_Notebooks/NB06_Transfer_Learning_Fine_Tuning_Evaluacion_CNN.ipynb) |
-| **NB07 — Optimización e interoperabilidad** | Explorar técnicas de optimización y exportación del modelo para su uso en otros entornos. | [Abrir notebook](https://colab.research.google.com/github/juliopez/Taller-Fundamentos-Data-Science-Python/blob/main/Machine_Learning_2026/03_Notebooks/NB07_Optimizacion_Interoperabilidad_ONNX.ipynb) |
-| **NB08 — Aplicación y despliegue** | Integrar el modelo en una aplicación y abordar su publicación y uso. | [Abrir notebook](https://colab.research.google.com/github/juliopez/Taller-Fundamentos-Data-Science-Python/blob/main/Machine_Learning_2026/03_Notebooks/NB08_Aplicacion_Despliegue_Modelo.ipynb) |
+| **NB00 — Nivelación de datos y Machine Learning** | Revisar conceptos fundamentales de datos y preparación para abordar los modelos de aprendizaje automático. | [Abrir notebook](https://colab.research.google.com/github/juliopez/Machine-Learning/blob/migration/consolidacion-ml-2027/notebooks/NB00_Nivelacion_Datos_Machine_Learning.ipynb) |
+| **NB00 — Exploración automática de datos** | Explorar perfiles, distribuciones y características de datasets con herramientas de análisis exploratorio. | [Abrir notebook](https://colab.research.google.com/github/juliopez/Machine-Learning/blob/migration/consolidacion-ml-2027/notebooks/NB00_EDA_Automatico_ydata_profiling.ipynb) |
+| **NB01 — Introducción a redes neuronales** | Comprender y experimentar con redes neuronales multicapa (MLP). | [Abrir notebook](https://colab.research.google.com/github/juliopez/Machine-Learning/blob/migration/consolidacion-ml-2027/notebooks/NB01_Introduccion_Redes_Neuronales.ipynb) |
+| **NB02 — Clasificación multiclase guiada** | Aplicar preparación de datos, entrenamiento e interpretación de un modelo de clasificación. | [Abrir notebook](https://colab.research.google.com/github/juliopez/Machine-Learning/blob/migration/consolidacion-ml-2027/notebooks/NB02_Ejercicio_Guiado_Clasificacion_Multiclase.ipynb) |
+| **NB03 — Preparación y gestión de imágenes** | Inspeccionar la calidad de las imágenes, revisar clases, preparar particiones y construir un pipeline de datos. | [Abrir notebook](https://colab.research.google.com/github/juliopez/Machine-Learning/blob/migration/consolidacion-ml-2027/notebooks/NB03_Preparacion_Gestion_Dataset_Imagenes.ipynb) |
+| **NB04 — Primera CNN: práctica guiada** | Construir y evaluar una CNN sencilla con imágenes de piedra, papel o tijeras. | [Abrir notebook](https://colab.research.google.com/github/juliopez/Machine-Learning/blob/migration/consolidacion-ml-2027/notebooks/NB04_Introduccion_Practica_CNN.ipynb) |
+| **NB05 — CNN con imágenes propias** | Adaptar el procedimiento a un dataset elegido por quien aprende y comparar arquitecturas. | [Abrir notebook](https://colab.research.google.com/github/juliopez/Machine-Learning/blob/migration/consolidacion-ml-2027/notebooks/NB05_Construccion_Entrenamiento_CNN.ipynb) |
+| **NB06 — Transfer Learning y Fine-Tuning** | Reutilizar modelos preentrenados, ajustar capas y evaluar el comportamiento de la CNN. | [Abrir notebook](https://colab.research.google.com/github/juliopez/Machine-Learning/blob/migration/consolidacion-ml-2027/notebooks/NB06_Transfer_Learning_Fine_Tuning_Evaluacion_CNN.ipynb) |
+| **NB07 — Optimización e interoperabilidad** | Explorar técnicas de optimización y exportación del modelo para su uso en otros entornos. | [Abrir notebook](https://colab.research.google.com/github/juliopez/Machine-Learning/blob/migration/consolidacion-ml-2027/notebooks/NB07_Optimizacion_Interoperabilidad_ONNX.ipynb) |
+| **NB08 — Aplicación y despliegue** | Integrar el modelo en una aplicación y abordar su publicación y uso. | [Abrir notebook](https://colab.research.google.com/github/juliopez/Machine-Learning/blob/migration/consolidacion-ml-2027/notebooks/NB08_Aplicacion_Despliegue_Modelo.ipynb) |
 
 ## Ruta sugerida
 
@@ -57,9 +57,9 @@ Para comenzar puedes utilizar Google Colab desde el navegador, sin instalar Pyth
 
 ## Recursos complementarios
 
-- [Repositorio principal](../../../README.md)
-- [Directorio de datasets](../02_Datasets/)
-- [Simuladores interactivos](../06_Simuladores/)
-- [Portal de recursos educativos](https://juliopez.github.io/Taller-Fundamentos-Data-Science-Python/)
+- [Repositorio principal](../README.md)
+- [Directorio de datasets](../datasets/)
+- [Simuladores interactivos](../simuladores/)
+- [Portal de recursos educativos](../README.md)
 
 **Sugerencia:** utiliza esta colección como un itinerario flexible. El propósito es comprender cada etapa, experimentar y ser capaz de aplicar los procedimientos a nuevos conjuntos de datos.
