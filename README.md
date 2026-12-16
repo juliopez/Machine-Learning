@@ -1,26 +1,49 @@
 # Machine Learning
 
-Recursos educativos para Machine Learning, Deep Learning y MLOps. Material docente y de aprendizaje autónomo.
+**Fundamentos, experimentación y aplicaciones**
 
-## Ruta de aprendizaje
+Julio López Núñez
 
-| Sección | Contenido |
+Repositorio educativo abierto para comprender los fundamentos del aprendizaje automático, experimentar con modelos y desarrollar aplicaciones de Machine Learning y Deep Learning. Los materiales pueden utilizarse de manera autónoma y adaptarse a diferentes contextos de formación.
+
+## Portal educativo
+
+[Acceder al portal de Machine Learning](https://juliopez.github.io/Machine-Learning/)
+
+## Organización de los recursos
+
+| Sección | Qué encontrarás |
 |---|---|
-| [Documentación](documentacion/) | Planificación y sesiones de las 18 semanas |
-| [Presentaciones](presentaciones/) | Material de clase en PDF |
-| [Notebooks](notebooks/) | Prácticas guiadas en Python y Google Colab |
-| [Datasets](datasets/) | Datos de práctica y diccionarios |
-| [Teoría](teoria/) | Fundamentos y evaluación de modelos |
-| [Ejercicios](ejercicios/) | Actividades de aplicación |
-| [Simuladores](simuladores/) | Recursos interactivos |
-| [Clasificador de imágenes](proyectos/clasificador-imagenes/) | Proyecto CNN, ONNX y Streamlit |
-| [ML Visual Lab](docs/ml-visual-lab/) | Laboratorio visual de algoritmos |
+| [Teoría](teoria/) | Fundamentos, paradigmas de aprendizaje, preparación de datos, métricas, redes neuronales, optimización y despliegue. |
+| [Presentaciones](presentaciones/) | Material visual para acompañar el estudio de los conceptos. |
+| [Notebooks](notebooks/) | Experiencias prácticas con Python y Google Colab, desde la exploración de datos hasta la implementación de modelos. |
+| [Simuladores](simuladores/) | Experimentación interactiva con redes neuronales, CNN, optimización y ML Visual Lab. |
+| [Datasets](datasets/) | Conjuntos de datos y documentación para explorar, limpiar y modelar información. |
+| [Proyectos](proyectos/) | Aplicaciones que integran modelos entrenados, inferencia e interfaces de usuario. |
 
-## Procedencia y estado
+## Ruta de aprendizaje sugerida
 
-Material consolidado a partir de los recursos docentes de 2026 para su reutilización docente. Véase [migración](MIGRACION.md) e [inventario de procedencia](MIGRACION_INVENTARIO.tsv). Los repositorios originales se conservan. La validación funcional y las condiciones de reutilización por recurso están pendientes.
+1. **Fundamentos:** comprender los tipos de aprendizaje automático y el funcionamiento del entrenamiento.
+2. **Datos:** explorar, limpiar, etiquetar y preparar conjuntos de datos.
+3. **Modelos:** experimentar con redes neuronales y clasificación.
+4. **Deep Learning:** estudiar CNN, LSTM, Autoencoders, GAN y transferencia de aprendizaje.
+5. **Validación y optimización:** interpretar métricas, generalización, eficiencia y técnicas de compresión.
+6. **Aplicaciones:** integrar modelos, ejecutar inferencia y explorar alternativas de despliegue.
 
+La ruta es flexible: puedes comenzar por el tema que corresponda a tus conocimientos e intereses.
 
-## Licencias
+## Cómo utilizar los recursos
 
-Material docente propio: **CC BY 4.0**. Código propio: **MIT**. Se respetan las licencias preexistentes y los derechos de terceros. Consulta [Licencias y atribución](LICENCIAS.md).
+- Lee los documentos de teoría y consulta las presentaciones correspondientes.
+- Utiliza los simuladores para explorar visualmente los conceptos.
+- Abre los notebooks en Google Colab y guarda una copia para experimentar.
+- Consulta los diccionarios de datos antes de utilizar los datasets.
+- Explora los proyectos para comprender cómo se integra un modelo en una aplicación funcional.
+
+Se recomienda familiaridad básica con Python para las actividades prácticas. Algunos notebooks requieren conexión a Internet, acceso a datos o recursos de cómputo adicionales.
+
+## Autoría y licencias
+
+Julio López Núñez.
+
+El material educativo propio se distribuye bajo [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) y el código propio bajo [MIT](LICENSE-MIT). Los recursos de terceros conservan sus condiciones originales. Consulta [las condiciones de licencia](LICENSE) y [las notas de alcance](LICENCIAS.md).
