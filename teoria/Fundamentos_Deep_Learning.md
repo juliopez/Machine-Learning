@@ -1123,7 +1123,7 @@ La Unidad 4 se ocupará posteriormente de su implementación.
 
 ---
 
-# 37. Arquitecturas que estudiaremos en la UA3
+# 37. Arquitecturas de Deep Learning
 
 Durante esta unidad recorreremos distintas arquitecturas contempladas en el descriptor. 
 
@@ -1276,7 +1276,7 @@ Resultado:
 
 **Vidrio — 89%**
 
-Durante la próxima semana reemplazaremos la idea general de:
+Al estudiar las CNN, podemos ampliar la idea general de:
 
 **“extracción de características”**
 
@@ -1402,7 +1402,7 @@ Podemos sintetizar el desarrollo de una solución mediante:
 
 **12. Implementar**
 
-Este proceso conecta directamente las cuatro unidades de la asignatura.
+Este proceso conecta la preparación de datos, el entrenamiento, la optimización y el despliegue.
 
 ---
 
@@ -1475,6 +1475,6 @@ Al finalizar esta sesión deben quedar instaladas nueve ideas fundamentales:
 5. **Los parámetros se aprenden durante el entrenamiento, mientras que los hiperparámetros controlan la arquitectura y el proceso de aprendizaje.**
 6. **La función de pérdida, backpropagation y el optimizador constituyen elementos centrales del entrenamiento de una red profunda.**
 7. **El desarrollo de un modelo requiere experimentar, evaluar y comparar configuraciones de manera controlada.**
-8. **La Unidad 3 transformará el dataset preparado durante UA2 en el modelo Deep Learning definitivo del proyecto.**
+8. **El entrenamiento transforma un dataset preparado en un modelo de Deep Learning apto para su evaluación.**
 9. **Para clasificación de imágenes utilizaremos principalmente una CNN, debido a su capacidad para aprender representaciones espaciales y visuales.**
 
