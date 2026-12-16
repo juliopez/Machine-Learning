@@ -11,7 +11,6 @@ const root=path.resolve(__dirname,'../..'), url=process.env.ML_URL||'http://127.
     if(file.startsWith(root+path.sep)&&fs.existsSync(file)&&fs.statSync(file).isFile())await r.fulfill({path:file,headers:{'access-control-allow-origin':'*'}});
     else await r.continue();
    });
-   if(process.env.ML_FIXTURE)await p.route('https://cdn.jsdelivr.net/npm/pdfjs-dist@4.10.38/build/*.mjs',r=>r.fulfill({path:path.join(process.env.ML_FIXTURE,new URL(r.request().url()).pathname.split('/').pop()),contentType:'application/javascript',headers:{'access-control-allow-origin':'*'}}));
    p.setDefaultTimeout(8500);
    const main=p.locator('main'), w=setup.width;
    const fit=async()=>assert.equal(await p.evaluate(()=>document.documentElement.scrollWidth),w);

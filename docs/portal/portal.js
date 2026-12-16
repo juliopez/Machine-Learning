@@ -4,7 +4,7 @@ const REPO='https://github.com/juliopez/Machine-Learning';
 const RAW='https://raw.githubusercontent.com/juliopez/Machine-Learning/main/';
 const PROD='https://juliopez.github.io/Machine-Learning/';
 const COLAB='https://colab.research.google.com/github/juliopez/Machine-Learning/blob/main/';
-const PDFJS='https://cdn.jsdelivr.net/npm/pdfjs-dist@4.10.38/build/';
+const PDF_PARTS={modulo:2,worker:6};
 const SECTIONS={
 teoria:['Teoría','Comprende los conceptos y argumentos detrás de cada modelo.','book'],
 presentaciones:['Presentaciones','Apóyate en diapositivas para repasar, enseñar o profundizar.','screen'],
@@ -169,7 +169,20 @@ function reader(e,mode,anchor){
  }else if(isPDF) pdf(area,path,generation);
  else if(isSim){const frame=document.createElement('iframe');frame.className='simframe';frame.title=e.title;frame.src=simulator(path);frame.setAttribute('allow','fullscreen');area.append(frame);}
 }
-let pdfModule;
+let pdfModule,pdfWorkerUrl;
+async function loadPdfModules(){
+ const blobs=await Promise.all(Object.entries(PDF_PARTS).map(async ([name,count])=>{
+  const keys=Array.from({length:count},(_,i)=>name+'-'+i);
+  await Promise.all(keys.map(id=>window.ML_PDF_PARTS?.[id]?Promise.resolve():new Promise((res,rej)=>{
+   const el=document.createElement('script');el.src='portal/pdf/'+id+'.js';el.onload=res;el.onerror=rej;document.head.append(el);
+  })));
+  const bytes=Uint8Array.from(atob(keys.map(k=>window.ML_PDF_PARTS[k]).join('')),c=>c.charCodeAt(0));
+  const raw=await new Response(new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip'))).arrayBuffer();
+  return URL.createObjectURL(new Blob([raw],{type:'application/javascript'}));
+ }));
+ try{const lib=await import(blobs[0]);pdfWorkerUrl=blobs[1];return lib;}
+ finally{URL.revokeObjectURL(blobs[0]);}
+}
 async function pdf(area,path,token){
  const url=RAW+enc(path);
  area.className='pdfbox';
@@ -177,9 +190,9 @@ async function pdf(area,path,token){
  const st=area.querySelector('.pdf-status'),c=area.querySelector('canvas'),back=area.querySelector('#pdf-back'),next=area.querySelector('#pdf-next'),label=area.querySelector('#pdf-page');
  const timer=new Promise((_,reject)=>setTimeout(()=>reject(Error('Tiempo de espera del lector')),12000));
  try{
-  pdfModule=pdfModule||import(PDFJS+'pdf.min.mjs').catch(err=>{pdfModule=null;throw err});
+  pdfModule=pdfModule||loadPdfModules().catch(err=>{pdfModule=null;throw err});
   const lib=await Promise.race([pdfModule,timer]);if(token!==generation)return;
-  lib.GlobalWorkerOptions.workerSrc=PDFJS+'pdf.worker.min.mjs';
+  lib.GlobalWorkerOptions.workerSrc=pdfWorkerUrl;
   const task=lib.getDocument({url,isEvalSupported:false,disableFontFace:false,verbosity:0});pdfTask=task;
   const doc=await Promise.race([task.promise,timer]);if(token!==generation)return;
   let i=1,busy=false;
