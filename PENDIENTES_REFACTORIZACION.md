@@ -32,3 +32,7 @@ Actualizar este registro después de cada bloque con evidencia de commits y limi
 - Revisión inicial del README de proyectos/clasificador-imagenes: ya describe una aplicación técnica, sin rúbricas ni año académico; falta revisar los demás recursos relacionados antes de cerrar 5.5.
 
 - 5.5: revisados app.py, model_contract.json y README del clasificador; sin instrucciones académicas en estos archivos. Reformulada teoría/Validacion_Soluciones.md como guía técnica (commit 9af3c3a8eeb0a809347a0a2433402bfbeb0ae9ee). Pendiente revisión transversal de referencias en otros documentos y PDFs; no se ejecutó inferencia.
+
+## Avance 5.6
+- Dataset ciudadano y diccionario: creadas rutas sin año, CSV con blob Git idéntico, diccionario solo con título actualizado. Actualizados NB02, datasets/README.md, docs/catalogo.json y docs/recursos.html (último commit 6e821a56a157f0c033c0e85982e81d42de0800e6). Pendiente búsqueda global de referencias y eliminación de originales con año en 5.7; no marcar renombrado completo hasta entonces.
+- Simuladores: retirado año visible de CNN y redes neuronales en originales y copias web, y etiquetas v1.9 de ML Visual Lab. Scripts idénticos antes/después (último commit f88805b53bbf0bd72bb8bc7ea51a7f114673503c). Pendiente retirar vistas de inventario/validación de la navegación docente sin romper JS, comprobar otras referencias y licencias, y pruebas de navegador.
