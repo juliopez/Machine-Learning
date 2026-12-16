@@ -1028,7 +1028,7 @@ La interpretación depende del conjunto sobre el que fue calculada la métrica.
 
 ---
 
-# 36. Preguntas para discusión en clase
+# 36. Preguntas para reflexión y análisis
 
 ### Caso 1
 
