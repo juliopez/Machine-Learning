@@ -14,13 +14,13 @@ Al finalizar la sesión, el estudiante debería ser capaz de:
 * Interpretar clase predicha y nivel de confianza.
 * Mostrar resultados de pruebas funcionales.
 * Explicar limitaciones, riesgos y posibles mejoras.
-* Relacionar las cuatro evaluaciones como partes de un único proyecto integrador.
+* Relacionar las etapas técnicas de un proyecto práctico.
 
 ---
 
-# 2. Cierre del proyecto integrador
+# 2. Cierre del proyecto práctico
 
-Durante el semestre el proyecto avanzó progresivamente a través de cuatro etapas:
+en el desarrollo de la solución el proyecto avanzó progresivamente a través de cuatro etapas:
 
 **Problema + prototipo inicial**
 
@@ -62,7 +62,7 @@ Esta sesión verifica que el proyecto funcione de extremo a extremo.
 
 # 3. Producto mínimo esperado
 
-Cada dupla deberá presentar una aplicación capaz de realizar, como mínimo, el siguiente flujo:
+cada equipo de trabajo deberá presentar una aplicación capaz de realizar, como mínimo, el siguiente flujo:
 
 **1. Recibir una imagen**
 
@@ -102,7 +102,7 @@ El producto debe funcionar con una imagen que no forme parte del conjunto utiliz
 
 Una interfaz funcional constituye solamente una parte del producto.
 
-La dupla también debe demostrar comprensión técnica de:
+el equipo de trabajo también debe demostrar comprensión técnica de:
 
 * problema;
 * dataset;
@@ -172,7 +172,7 @@ La presentación puede organizarse siguiendo el mismo ciclo del proyecto:
 
 # 6. Componente 1: definición del problema
 
-La dupla debe recordar brevemente:
+el equipo de trabajo debe recordar brevemente:
 
 **¿Qué necesidad motivó el proyecto?**
 
@@ -242,7 +242,7 @@ Debe indicarse:
 
 # 8. Componente 3: arquitectura final
 
-La dupla debe indicar cuál fue el modelo seleccionado.
+el equipo de trabajo debe indicar cuál fue el modelo seleccionado.
 
 Por ejemplo:
 
@@ -283,7 +283,7 @@ Debe ser capaz de responder:
 
 # 9. Modelo desde cero o preentrenado
 
-La dupla debe indicar si utilizó:
+el equipo de trabajo debe indicar si utilizó:
 
 ### CNN desde cero
 
@@ -336,7 +336,7 @@ También pueden incorporarse curvas de:
 * accuracy;
 * loss.
 
-La dupla debe ser capaz de explicar si observó:
+el equipo de trabajo debe ser capaz de explicar si observó:
 
 * overfitting;
 * underfitting;
@@ -376,7 +376,7 @@ La matriz de confusión permite analizar qué categorías presentan mayores difi
 | Cartón          |        4 |      1 |     93 |     2 |
 | Metal           |        2 |      8 |      1 |    89 |
 
-La dupla debería observar, por ejemplo:
+el equipo de trabajo debería observar, por ejemplo:
 
 > El principal error aparece entre vidrio y metal.
 
@@ -428,7 +428,7 @@ contra la cual evaluaremos la optimización.
 
 # 15. Componente 6: optimización
 
-La dupla deberá explicar qué técnica aplicó.
+el equipo de trabajo deberá explicar qué técnica aplicó.
 
 Por ejemplo:
 
@@ -476,7 +476,7 @@ Interpretación:
 
 **Latencia:** mejora importante
 
-La dupla deberá justificar si el compromiso obtenido es aceptable.
+el equipo de trabajo deberá justificar si el compromiso obtenido es aceptable.
 
 ---
 
@@ -494,7 +494,7 @@ No existe obligación de que toda optimización mejore absolutamente todas las m
 
 # 18. Componente 7: interoperabilidad
 
-Si se utilizó ONNX, la dupla debe explicar:
+Si se utilizó ONNX, el equipo de trabajo debe explicar:
 
 **Modelo original**
 
@@ -565,7 +565,7 @@ Esto demuestra control sobre la integración.
 
 # 20. Componente 8: arquitectura de la aplicación
 
-La dupla debería mostrar un diagrama sencillo:
+el equipo de trabajo debería mostrar un diagrama sencillo:
 
 **Usuario**
 
@@ -619,7 +619,7 @@ Modelo
 
 # 21. Entorno de despliegue
 
-La dupla debe indicar:
+el equipo de trabajo debe indicar:
 
 **LOCAL**
 
@@ -804,7 +804,7 @@ Por ejemplo:
 
 en un clasificador de residuos.
 
-La dupla debe reconocer que:
+el equipo de trabajo debe reconocer que:
 
 **el modelo puede igualmente forzar una clasificación.**
 
@@ -834,7 +834,7 @@ Demuestra comprensión técnica.
 
 # 30. Riesgos de generalización
 
-La dupla debería preguntarse:
+el equipo de trabajo debería preguntarse:
 
 **¿Qué ocurrirá si las imágenes reales cambian respecto del dataset?**
 
@@ -923,7 +923,7 @@ Esta propuesta demuestra cómo mantener la calidad del producto.
 
 # 33. Versionado
 
-La dupla debería mostrar una lógica clara de versiones.
+el equipo de trabajo debería mostrar una lógica clara de versiones.
 
 Por ejemplo:
 
@@ -1219,7 +1219,7 @@ La presentación final debería ser concisa y técnica.
 
 # 43. Justificar decisiones
 
-La dupla debería estar preparada para responder:
+el equipo de trabajo debería estar preparada para responder:
 
 **¿Por qué esas clases?**
 
@@ -1297,7 +1297,7 @@ Esto muestra una evaluación más realista del sistema.
 
 # 47. Reflexión final
 
-La dupla debería responder:
+el equipo de trabajo debería responder:
 
 **¿Qué haríamos si este producto debiera utilizarse realmente?**
 
@@ -1351,7 +1351,7 @@ y no necesariamente:
 
 # 49. Lista de verificación antes de presentar
 
-La dupla debería comprobar:
+el equipo de trabajo debería comprobar:
 
 * aplicación inicia;
 * modelo carga;
@@ -1456,11 +1456,11 @@ El equipo puede demostrar técnicamente todas las etapas, pero no justificar por
 
 ---
 
-# 52. Síntesis de la Semana 18
+# 52. Síntesis conceptual
 
 Al finalizar esta sesión deben quedar consolidadas diez ideas fundamentales:
 
-1. **El proyecto integrador culmina en una solución funcional de clasificación de imágenes mediante Deep Learning.**
+1. **El proyecto práctico culmina en una solución funcional de clasificación de imágenes mediante Deep Learning.**
 2. **Las cuatro evaluaciones representan etapas acumulativas de un mismo proyecto: problema, datos, modelo e implementación.**
 3. **El producto final debe ejecutar inferencia real sobre imágenes nuevas.**
 4. **La aplicación debe reproducir correctamente el preprocesamiento utilizado durante entrenamiento.**
