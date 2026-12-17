@@ -2,49 +2,41 @@
 
 [![Material educativo: CC BY 4.0](https://img.shields.io/badge/Material%20educativo-CC%20BY%204.0-lightgrey)](LICENSE)
 [![Código: MIT](https://img.shields.io/badge/C%C3%B3digo-MIT-blue)](LICENSE-MIT)
-![Status](https://img.shields.io/badge/status-active-green)
 
-**Fundamentos, experimentación y aplicaciones**
+**[Abrir el portal de Machine Learning](https://juliopez.github.io/Machine-Learning/)** · [Buscar recursos](https://juliopez.github.io/Machine-Learning/#explorar)
 
-Julio López Núñez
+Recursos educativos abiertos de Julio López Núñez para aprender Machine Learning, experimentar con redes neuronales y llevar un modelo a una aplicación. Puedes seguir el recorrido completo o consultar un tema puntual.
 
-Repositorio educativo abierto para comprender los fundamentos del aprendizaje automático, experimentar con modelos y desarrollar aplicaciones de Machine Learning y Deep Learning. Los materiales pueden utilizarse de manera autónoma y adaptarse a diferentes contextos de formación.
-
-## Portal educativo
-
-[Acceder al portal de Machine Learning](https://juliopez.github.io/Machine-Learning/)
-
-## Organización de los recursos
+## Explora el portal
 
 | Sección | Qué encontrarás |
 |---|---|
-| [Teoría](teoria/) | Fundamentos, paradigmas de aprendizaje, preparación de datos, métricas, redes neuronales, optimización y despliegue. |
-| [Presentaciones](presentaciones/) | Material visual para acompañar el estudio de los conceptos. |
-| [Notebooks](notebooks/) | Experiencias prácticas con Python y Google Colab, desde la exploración de datos hasta la implementación de modelos. |
-| [Simuladores](simuladores/) | Experimentación interactiva con redes neuronales, CNN, optimización y ML Visual Lab. |
-| [Datasets](datasets/) | Conjuntos de datos y documentación para explorar, limpiar y modelar información. |
-| [Proyectos](proyectos/) | Aplicaciones que integran modelos entrenados, inferencia e interfaces de usuario. |
+| [Teoría](https://juliopez.github.io/Machine-Learning/#teoria) | Fundamentos, preparación de datos, métricas, redes neuronales, optimización y despliegue. |
+| [Presentaciones](https://juliopez.github.io/Machine-Learning/#presentaciones) | Diapositivas en PDF para acompañar el estudio. |
+| [Notebooks](https://juliopez.github.io/Machine-Learning/#notebooks) | Prácticas en Python y Colab: desde nivelación y exploración de datos hasta entrenamiento e inferencia. |
+| [Simuladores](https://juliopez.github.io/Machine-Learning/#simuladores) | Ejemplos interactivos de redes neuronales, CNN y optimización, además de ML Visual Lab y La próxima palabra. |
+| [Datasets](https://juliopez.github.io/Machine-Learning/#datasets) | CSV e imágenes para prácticas de limpieza y clasificación, con documentación cuando está disponible. |
+| [Proyectos](https://juliopez.github.io/Machine-Learning/#proyectos) | Clasificador de piedra, papel o tijera: un ejemplo de aplicación con un modelo ONNX. |
 
-## Ruta de aprendizaje sugerida
+## Por dónde empezar
 
-1. **Fundamentos:** comprender los tipos de aprendizaje automático y el funcionamiento del entrenamiento.
-2. **Datos:** explorar, limpiar, etiquetar y preparar conjuntos de datos.
-3. **Modelos:** experimentar con redes neuronales y clasificación.
-4. **Deep Learning:** estudiar CNN, LSTM, Autoencoders, GAN y transferencia de aprendizaje.
-5. **Validación y optimización:** interpretar métricas, generalización, eficiencia y técnicas de compresión.
-6. **Aplicaciones:** integrar modelos, ejecutar inferencia y explorar alternativas de despliegue.
+1. **Si estás comenzando**, lee la [introducción a Machine Learning](teoria/Introduccion_Machine_Learning.md) y abre el [cuaderno de nivelación](notebooks/NB00_Nivelacion_Datos_Machine_Learning.ipynb).
+2. **Si ya manejas Python**, explora un [simulador](https://juliopez.github.io/Machine-Learning/#simuladores), compara lo que observas con la [teoría](https://juliopez.github.io/Machine-Learning/#teoria) y lleva el ejemplo a un [notebook](https://juliopez.github.io/Machine-Learning/#notebooks).
+3. **Si buscas una aplicación completa**, recorre el [clasificador de imágenes](proyectos/clasificador-imagenes/) para ver cómo se integra un modelo entrenado con una interfaz.
 
-La ruta es flexible: puedes comenzar por el tema que corresponda a tus conocimientos e intereses.
+Para ejecutar un notebook, ábrelo en Colab desde el portal y guarda una copia. Algunos ejercicios necesitan conexión, descargas o cómputo adicional. Antes de reutilizar un dataset, revisa su documentación y sus condiciones de uso.
 
-## Cómo utilizar los recursos
+## Estructura del repositorio
 
-- Lee los documentos de teoría y consulta las presentaciones correspondientes.
-- Utiliza los simuladores para explorar visualmente los conceptos.
-- Abre los notebooks en Google Colab y guarda una copia para experimentar.
-- Consulta los diccionarios de datos antes de utilizar los datasets.
-- Explora los proyectos para comprender cómo se integra un modelo en una aplicación funcional.
-
-Se recomienda familiaridad básica con Python para las actividades prácticas. Algunos notebooks requieren conexión a Internet, acceso a datos o recursos de cómputo adicionales.
+| Carpeta | Contenido |
+|---|---|
+| [`teoria/`](teoria/) | Teoría del repositorio. |
+| [`presentaciones/`](presentaciones/) | Presentaciones del repositorio. |
+| [`notebooks/`](notebooks/) | Notebooks del repositorio. |
+| [`simuladores/`](simuladores/) | Simuladores del repositorio. |
+| [`datasets/`](datasets/) | Datasets del repositorio. |
+| [`proyectos/`](proyectos/) | Proyectos del repositorio. |
+| [`docs/`](docs/) | Portal para GitHub Pages, lectores y ML Visual Lab. |
 
 ## Cómo citar este material
 
