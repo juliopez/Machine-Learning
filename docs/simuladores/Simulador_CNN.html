@@ -28,42 +28,163 @@ canvas{width:100%;max-width:460px;background:#fff;border-radius:14px;border:1px 
 button{background:#2b5fb8;color:white;border:0;padding:10px 14px;border-radius:10px;cursor:pointer;font-weight:600;margin:4px}button.secondary{background:#29385f}
 .footer{color:#8f9ab9;font-size:.88rem;text-align:center;margin-top:28px}
 </style>
-</head>
-<body><a href="../simuladores.html" style="display:inline-block;padding:10px 16px;background:#fff;color:#075985;border:1px solid #94a3b8;border-radius:6px;margin:8px;font:16px system-ui">← Volver a simuladores</a>
-<header>
-<span class="pill">Machine Learning</span><span class="pill">Visión computacional</span><span class="pill">CNN</span>
-<h1>Simulador interactivo de Redes Neuronales Convolucionales</h1>
-<p class="lead">Explora cómo una imagen atraviesa una CNN: convolución, activación, pooling, aplanado y clasificación. El objetivo es comprender <strong>qué cambia en cada etapa</strong> antes de construir una CNN completa en Keras.</p>
-</header>
-<main>
-<section class="card">
-<h2>1. De una red densa a una CNN</h2>
-<table class="compare">
-<tr><th>Red densa que ya conoces</th><th>Red convolucional</th></tr>
-<tr><td><span class="kbd">Dense(32)</span></td><td><span class="kbd">Conv2D(32, 3)</span></td></tr>
-<tr><td>32 neuronas</td><td>32 filtros</td></tr>
-<tr><td>Trabaja con vectores</td><td>Trabaja preservando estructura espacial</td></tr>
-<tr><td>Aprende relaciones globales entre variables</td><td>Aprende patrones locales: bordes, texturas, formas</td></tr>
-<tr><td><span class="kbd">Dense → Dense → Softmax</span></td><td><span class="kbd">Conv → Pool → Conv → Pool → Dense → Softmax</span></td></tr>
-</table>
-<div class="note"><strong>Idea clave:</strong> en una CNN, la parte final con <span class="kbd">Dense</span> y <span class="kbd">Softmax</span> ya te resulta familiar. Lo nuevo es cómo la red transforma la imagen antes de clasificarla.</div>
-</section>
+<style>
+:root{--cyan:#78e3f3;--lime:#d8f683;--amber:#ffb697;--line:#36465c;--muted:#bdcce0;--text:#f4f8ff}
+body{background:#0e141f}main,.mast{max-width:1140px;margin:auto;padding:16px 20px}.mast{display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);font-weight:700}.mast b{background:var(--lime);color:#101921;border-radius:7px;padding:4px 7px;margin-right:5px}a{color:var(--cyan);text-decoration:none}a:hover{text-decoration:underline}h1{font-size:clamp(26px,4vw,40px);letter-spacing:-.04em;line-height:1.12;margin:4px 0 18px}
+.card,#demo,details{background:#162030;border:1px solid var(--line);border-radius:18px;box-shadow:none}#demo{padding:22px 30px;font-variant-numeric:tabular-nums}
+#lesson{container-type:inline-size}#cue,.tag{color:var(--cyan);font:700 14px/1.4 monospace;text-transform:uppercase;letter-spacing:.1em}#lesson h2{margin:6px 0;font-size:clamp(23px,3.1cqw,36px);line-height:1.14;letter-spacing:-.03em}#desc{font-size:clamp(17px,2cqw,23px);margin:0;line-height:1.35;min-height:2.8em;color:#d0dbed}
+#scene{display:grid;grid-template-columns:32% 28% 32%;gap:4%;text-align:center;align-items:start}
+.labtitle{font-size:clamp(16px,2cqw,23px);font-weight:700;margin-bottom:12px}.labtitle small{font-size:.8em;color:var(--muted);font-weight:500}
+.mat{position:relative;display:grid;grid-template-columns:repeat(var(--n),1fr);aspect-ratio:1;width:25cqw;margin:auto;gap:0;background:#101826;border-radius:8px}
+.mat span{display:grid;place-items:center;border:1.5px solid #162030;background:#27364b;color:#d6e1f2;border-radius:5px;font-size:clamp(16px,1.95cqw,26px);font-weight:600}
+.mat span.light{background:#e0ebf6;color:#152337}
+#kernel{width:19cqw;margin:3cqw auto}#kernel span,#response span{font-size:clamp(20px,2.6cqw,30px)}#kernel span.neg{color:var(--amber);background:#452e2a}#kernel span.pos{color:var(--cyan);background:#104352}
+#response span.hit{background:var(--lime);color:#1c2b17}#response span.low{color:#d1ddeb}#response span.empty{color:#a6b9d4;background:#101928}
+#response span.current{outline:3px solid var(--cyan);outline-offset:-4px}
+#lens{position:absolute;width:50%;height:50%;border:4px solid var(--cyan);border-radius:6px;box-shadow:0 0 0 2px #102932, inset 0 0 0 1px #102932;pointer-events:none}
+#source span.leftcol{color:var(--amber);background:#492f28}#source span.rightcol{color:var(--cyan);background:#124655}
+.hint{font-size:clamp(14px,1.65cqw,20px);color:var(--muted);margin:10px 0 0}.peach{color:var(--amber)}.blue{color:var(--cyan)}
+#sumline{margin-top:20px;border:1px solid #35455b;background:#101927;border-radius:14px;display:flex;align-items:center;justify-content:space-around;gap:10px;padding:15px 10px;line-height:1.3}
+#sumline strong{font-size:clamp(20px,2.8cqw,34px);white-space:nowrap}#sumline small{display:block;font-size:clamp(14px,1.6cqw,20px);color:var(--muted)}#sumline b{color:var(--lime)}#sumline>div{text-align:center}
+#timeline{width:100%;accent-color:var(--lime);margin:12px 0 6px;height:23px}#tools,.opts{display:flex;align-items:center;gap:8px;flex-wrap:wrap}button,button.secondary{margin:0;min-height:44px;font:600 16px system-ui;background:#24354a;border:1px solid #44556b;color:var(--text)}button:hover,button[aria-pressed=true],#start{background:var(--lime);color:#101927}button:disabled{color:#99a9bc;background:#1a2636}#time{margin-left:auto;color:var(--muted)}:focus-visible{outline:3px solid #ffc978;outline-offset:3px}
+details{margin:14px 0;padding:0 18px}summary{font-weight:650;cursor:pointer;padding:16px 0}details[open] summary{color:var(--cyan)}#products{font:600 1.12rem/1.9 monospace;color:var(--cyan)}.card{overflow-wrap:anywhere}#explore{margin-top:32px}pre{white-space:pre-wrap;overflow-wrap:anywhere}.grid>*{min-width:0}
+@media(max-width:700px){main,.mast{padding:12px}.mast{font-size:14px}#demo{padding:14px 10px}#cue,.tag{font-size:12px}#scene{grid-template-columns:54% 44%;gap:2%;grid-template-areas:'a b' 'd c';row-gap:16px}#first{grid-area:a}#second{grid-area:b}#third{grid-area:c}#sumline{grid-area:d;margin:0;flex-direction:column;gap:5px;padding:8px 2px;align-self:stretch}#sumline strong{font-size:clamp(16px,5cqw,22px)}#sumline small,.hint{font-size:13px}.mat{width:min(50cqw,224px)}#kernel,#response{width:min(39cqw,170px)}#kernel{margin:min(5.5cqw,27px) auto}.labtitle{margin-bottom:7px;font-size:15px}.hint{margin-top:7px}#lesson h2{min-height:2.3em}#desc{min-height:4.1em;font-size:16px;margin-bottom:8px}#tools{gap:6px}#tools button{padding:5px 9px;font-size:14px}#tools button:not(#start){min-width:40px}#time{font-size:13px}#lens{border-width:3px}.card{padding:12px}.grid{grid-template-columns:1fr}}
+@media(min-width:701px){#sumline{grid-column:1/-1}#scene{row-gap:0}}
+@media(max-width:440px){#again span{display:none}.labtitle small{display:block}.mast b{margin-right:2px}#time{margin:auto}#tools{gap:4px}#tools button{padding:4px 6px}#lesson h2{font-size:21px}}
 
-<section class="card">
-<h2>2. Anatomía de una CNN básica</h2>
-<div class="pipeline" id="pipeline"></div>
-<p class="small">La arquitectura mostrada es deliberadamente simple para aprender. Más capas o más filtros no significan automáticamente un mejor modelo.</p>
-</section>
 
-<section class="card">
-<h2>3. Configura la red y observa las dimensiones</h2>
-<div class="grid controls">
-<div><label>Tamaño de imagen</label><select id="imgSize"><option value="64">64 × 64</option><option value="128">128 × 128</option><option value="224" selected>224 × 224</option></select><label>Número de clases</label><input id="classes" type="range" min="2" max="10" value="4"><div><span id="classesV">4</span> clases</div></div>
-<div><label>Filtros Conv2D bloque 1</label><input id="f1" type="range" min="8" max="64" step="8" value="32"><div><span id="f1v">32</span> filtros</div><label>Kernel bloque 1</label><select id="k1"><option value="3" selected>3 × 3</option><option value="5">5 × 5</option><option value="7">7 × 7</option></select></div>
-<div><label>Filtros Conv2D bloque 2</label><input id="f2" type="range" min="16" max="128" step="16" value="64"><div><span id="f2v">64</span> filtros</div><label>Pooling</label><select id="pool"><option value="2" selected>2 × 2</option><option value="3">3 × 3</option></select></div>
-<div><label>Padding</label><select id="padding"><option value="same" selected>same</option><option value="valid">valid</option></select><label>Neuronas Dense</label><input id="dense" type="range" min="16" max="256" step="16" value="64"><div><span id="denseV">64</span> neuronas</div></div>
+@media(max-width:700px){#lesson h2{margin:4px 0;min-height:1.2em;font-size:clamp(17px,5.6cqw,23px)}#time{display:none}#tools{justify-content:space-between}#desc{font-size:15px;min-height:4.1em}#timeline{margin:6px 0 2px}#scene{row-gap:10px}.tag{display:none}#demo{padding-block:10px}.hint{font-size:12px}}
+@media(min-width:701px){#demo{padding-block:16px}#desc{min-height:2.6em}#timeline{margin-block:7px 3px}}
+#poollab{margin-top:38px}#poollab>h2{font-size:clamp(27px,3vw,36px);margin:5px 0}#poollab>p{margin:10px 0 14px}#poollab button[aria-pressed=true]{background:var(--cyan)}
+#movie{container-type:inline-size;border:1px solid var(--line);background:#162030;border-radius:18px;padding:24px 30px;font-variant-numeric:tabular-nums}
+.tag2{color:var(--cyan);font:700 14px/1.4 monospace;letter-spacing:.09em;text-transform:uppercase}
+#action{font-size:clamp(21px,3.3cqw,39px);letter-spacing:-.035em;margin:6px 0;line-height:1.15}
+#why{font-size:clamp(16px,2.05cqw,24px);color:#dbe5f3;margin:0;min-height:2.9em;line-height:1.35}
+#trip{display:grid;grid-template-columns:repeat(3,1fr);text-align:center;align-items:start;row-gap:22px}
+#trip h3{font-size:clamp(17px,2.35cqw,29px);margin:0 0 13px}#trip small{display:block;font-size:clamp(14px,1.75cqw,21px);color:var(--muted);margin-top:10px}
+.tiles{display:grid;grid-template-columns:repeat(4,1fr);width:25cqw;aspect-ratio:1;margin:auto;position:relative}#maxGrid{grid-template-columns:1fr 1fr;width:18cqw;margin:3.5cqw auto}
+#pooled{display:flex;flex-direction:column}
+.tiles span{display:grid;place-items:center;border:2px solid #162030;background:#27374e;border-radius:8px;font-size:clamp(18px,2.65cqw,32px);font-weight:700;color:#d7e4f5}
+.tiles span.plus{background:#114451;color:#8aedff}.tiles span.minus{color:#ffbb9f;background:#492f2b}.tiles span.blank{background:#101927;color:#8294ae}.tiles span.winner{background:var(--lime);color:#182410}.tiles span.focused{outline:3px solid #ffbc97;outline-offset:-4px}
+.tiles i{position:absolute;box-sizing:border-box;width:50%;height:50%;border:3px solid var(--cyan);border-radius:8px;pointer-events:none}
+#logic{grid-column:1/-1;background:#101927;border-radius:14px;padding:17px;display:flex;align-items:center;justify-content:space-evenly;gap:10px;min-height:85px}
+#operation{font-size:clamp(16px,2.1cqw,24px);color:var(--muted)}#answer{color:var(--lime);font-size:clamp(20px,2.65cqw,32px)}
+#seek2{accent-color:var(--lime);height:30px;margin:8px 0}#play2{background:var(--lime);color:#172031}#clock2{margin-left:auto;color:var(--muted)}
+@media(max-width:700px){#movie{padding:14px 8px}.tag2{font-size:12px}#trip{grid-template-columns:1fr 1fr;row-gap:16px}#maxGrid{width:32cqw;margin:2cqw auto}#trip h3{font-size:16px;margin-bottom:6px}#trip small{font-size:13px;margin-top:5px}.tiles{width:46cqw}.tiles span{font-size:clamp(16px,5cqw,22px);border-width:1px}#logic{grid-column:1;grid-row:2;flex-direction:column;padding:8px 3px;align-self:stretch;justify-content:center}#operation{font-size:15px}#answer{font-size:18px}#why{min-height:4.3em;margin-bottom:8px;font-size:15px}#action{min-height:2.35em}#playbar{justify-content:space-between;gap:3px}#playbar button{padding:6px 9px;font-size:14px;min-width:40px}#clock2,#repeat2 span{display:none}}
+#flatLab{margin:36px 0 18px}#flatLab>h2{margin:5px 0;font-size:clamp(27px,3vw,36px)}
+#shot{container-type:inline-size;font-variant-numeric:tabular-nums;background:#162030;border:1px solid var(--line);border-radius:18px;padding:22px 30px}
+#heading3{font-size:clamp(22px,3.15cqw,36px);letter-spacing:-.035em;margin:5px 0;line-height:1.14}
+#copy3{margin:0;min-height:2.8em;color:#dae5f2;line-height:1.35;font-size:clamp(16px,2cqw,23px)}
+#flow3{display:flex;justify-content:center;align-items:center;gap:6cqw;text-align:center;font-size:clamp(16px,2cqw,24px)}
+#flow3 small{color:var(--muted);font-weight:500}
+#direction{color:var(--cyan);font-size:4cqw}
+#matrix3,#vector3{display:grid;grid-template-columns:repeat(2,1fr);gap:5px;margin:10px auto 0;width:max-content}
+#vector3{grid-template-columns:repeat(4,1fr)}
+#flow3 span{display:grid;place-items:center;background:#283850;border:2px solid transparent;border-radius:9px;width:clamp(42px,5.6cqw,66px);aspect-ratio:1;font-weight:700;font-size:clamp(22px,2.85cqw,34px)}
+#flow3 .taken{color:var(--cyan);background:#124252}#flow3 .now{background:var(--lime);color:#102133}
+#flow3 .waiting{background:#0f1826;color:#8398b3}
+#math3{background:#0f1826;border:1px solid #34445d;text-align:center;border-radius:12px;padding:10px;margin:18px 0 12px;min-height:2.2em;display:grid;place-items:center;font-size:clamp(17px,2.15cqw,25px);font-weight:600;color:var(--cyan)}
+.row3{display:grid;grid-template-columns:25% 16% 1fr;align-items:center;font-size:clamp(17px,2.12cqw,24px);min-height:1.85em;gap:2%}
+.row3 b,.row3 span:nth-child(2){text-align:center}.row3 b{color:var(--cyan)}
+.row3>div{display:grid;align-items:center;grid-template-columns:1fr 5em;gap:.6em}.row3 strong{text-align:right}.row3 i{background:linear-gradient(to right,var(--shade,#78e3f3) var(--pct),#314158 var(--pct));height:.8em;border-radius:5px}
+.row3.win3{color:var(--lime);--shade:var(--lime);font-weight:700}.hdr3{color:var(--muted);font-size:clamp(14px,1.65cqw,19px)}
+#seek3{accent-color:var(--lime);height:28px;margin:8px 0}#play3{background:var(--lime);color:#162030}#clock3{margin-left:auto;color:var(--muted)}
+#proof3 p{color:var(--cyan)}#pick3 [aria-pressed=true]{background:var(--cyan);color:#162030}
+@media(max-width:700px){#shot{padding:14px 10px}#heading3{min-height:2.3em}#copy3{min-height:4.2em;font-size:15px}#flow3{gap:2cqw;font-size:15px}#flow3 small{display:block}#flow3 span{width:min(13cqw,56px)}#matrix3,#vector3{gap:3px}#direction{font-size:5cqw}#math3{min-height:3.6em;font-size:16px;padding:6px;margin:12px 0 8px}.row3{grid-template-columns:29% 17% 1fr;font-size:clamp(14px,4.6cqw,18px);min-height:2.25em}.row3>div{grid-template-columns:1fr 4.1em;gap:.2em}#toolbar3{justify-content:space-between;gap:3px}#toolbar3 button{padding:6px;font-size:14px;min-width:40px}#clock3,#again3 span{display:none}#pick3 button{font-size:14px;padding:8px}}
+#explore{scroll-margin-top:1rem;font-size:clamp(26px,3vw,38px);margin-bottom:0;letter-spacing:-.03em}
+#lab4{margin:14px 0 36px}#lab4 .opts{gap:6px}#lab4 button{font-size:15px}#lab4 h3{margin:6px 0 12px}#lab4 .controls{grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+#lab4 .controls>div{background:#101927;border-radius:12px;padding:12px}#lab4 label{margin:4px 0 6px;color:var(--text);font-weight:600}#lab4 select{font:inherit;background:#1e3046}#lab4 input{accent-color:var(--cyan);height:22px;margin:0}#lab4 .controls div div{color:var(--cyan);margin:1px 0 8px}
+#lab4 .stat4{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:20px 0}#lab4 .stat4>div{color:var(--muted);border-top:2px solid var(--cyan);padding:10px 0}#lab4 .stat4 b{display:block;color:var(--lime);font-size:clamp(20px,2.2vw,29px);font-variant-numeric:tabular-nums}
+#lab4 .track4{display:grid;grid-template-columns:1.15fr 1.4fr 1fr;gap:8px;padding:11px 6px;align-items:center;border-bottom:1px solid var(--line);font-variant-numeric:tabular-nums}
+.track4 b{color:var(--cyan);font-size:1.08em}.track4 span:last-child{text-align:right}.track4.head4{font-size:14px;color:var(--muted)}#lab4 details{padding:0 14px;background:#111b29;border-radius:12px}#lab4 pre{font-size:15px;line-height:1.55}#lab4 .node{min-width:98px;font-size:14px;padding:12px 8px;background:#1b3043;border-color:#375970}#lab4 .pipeline{gap:6px}
+#comparison4{color:var(--lime);line-height:1.55}#review4 article{padding:16px 0;border-top:1px solid var(--line)}#review4 output{display:block;margin-top:10px;color:var(--cyan)}#lab4 a{display:inline-block;padding:8px 0}#lab4 .math4{font-size:1.2em;color:var(--cyan);margin:12px auto}#lab4 .small{font-size:16px}#lab4 .note{line-height:1.55}#lab4 .compare{table-layout:fixed}
+@media(max-width:900px){#lab4 .controls{grid-template-columns:repeat(2,minmax(0,1fr))}#lab4 .stat4{grid-template-columns:1fr 1fr}#lab4 .stat4>div:last-child{grid-column:1/-1}}
+@media(max-width:570px){#lab4 .controls{grid-template-columns:1fr}#lab4 .controls>div{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:6px}#lab4 .controls>div input{grid-column:2;grid-row:2}#lab4 .controls>div div{grid-column:2;grid-row:3}#lab4 .controls>div label{grid-row:1;align-self:start}#lab4 .controls>div:nth-child(2) input,#lab4 .controls>div:nth-child(3) input,#lab4 .controls>div:nth-child(2) div,#lab4 .controls>div:nth-child(3) div{grid-column:1}#lab4 .controls select{grid-row:2/4;padding:7px 4px;width:100%}#lab4 .track4{font-size:14px;gap:3px;padding:9px 0;grid-template-columns:1fr 1.25fr 1fr}#lab4 .track4 b{font-size:14px}#lab4 .pipeline{flex-direction:column}#lab4 .arrow{transform:rotate(90deg)}#lab4 .node{width:100%}#lab4 .grid:not(.controls){grid-template-columns:1fr}#lab4 details{padding:0 10px}#lab4 .compare td,#lab4 .compare th{padding:6px;font-size:14px}#lab4 .stage{grid-template-columns:minmax(0,1fr)}}
+</style><style>.saltar-contenido{position:fixed;z-index:9999;left:10px;top:10px;transform:translateY(-180%);padding:12px 16px;background:#d6f878;color:#101921;font:bold 16px system-ui;border-radius:8px}.saltar-contenido:focus{transform:none;outline:3px solid #78e3f3;outline-offset:2px}</style></head>
+<body><a class="saltar-contenido" href="#contenido-principal">Saltar al contenido</a><div class="mast"><div><b>ML</b> Visión artificial</div><a href="https://juliopez.github.io/Machine-Learning/#simuladores" target="_top">← Simuladores</a></div>
+<main id="contenido-principal" tabindex="-1">
+<div class="tag">CNN · Redes convolucionales</div>
+<a href="#poollab" style="display:inline-block;margin:6px 0 12px">Ir a ReLU y Max Pooling ↓</a> · <a href="#flatLab">Flatten y clasificación ↓</a> · <a href="#explore">Construir CNN ↓</a><h1>¿Cómo detecta un borde una CNN?</h1>
+<section id="demo" aria-label="Demostración de convolución">
+<div id="lesson">
+<div aria-live="polite"><div id="cue"></div><h2 id="claim"></h2><p id="desc"></p></div>
+<div id="scene">
+<div id="first"><div class="labtitle">Imagen <small>6 × 6</small></div><div class="mat" id="source" style="--n:6" role="img"></div><div class="hint" id="where"></div></div>
+<div id="second"><div class="labtitle">Filtro <small>3 × 3</small></div><div class="mat" id="kernel" style="--n:3" role="img"></div><div class="hint"><span class="peach">Resta</span> · Ignora · <span class="blue">Suma</span></div></div>
+<div id="third"><div class="labtitle">Mapa <small>4 × 4</small></div><div class="mat" id="response" style="--n:4" role="img"></div><div id="filled" class="hint"></div></div>
+<div id="sumline"><div><small>Por cada fila</small><strong id="one"></strong></div><div><small>Suma de las 3 filas</small><strong id="three"></strong></div><div><small>Valor en el mapa</small><strong><b id="val"></b></strong></div></div>
+</div></div>
+<input id="timeline" type="range" min="0" max="20" value="0" step=".05" aria-label="Tiempo de la demostración en segundos">
+<div id="tools"><button id="start">▶ Ver demostración</button><button id="again" aria-label="Repetir">↻ <span>Repetir</span></button><button id="back" aria-label="Posición anterior">←</button><button id="forward" aria-label="Posición siguiente">→</button><span id="time"></span></div>
+</section>
+<details><summary>Prueba otro patrón de luz</summary><div class="opts"><button data-p="0">Oscuro a claro</button><button data-p="1">Claro a oscuro</button><button data-p="2">Todo claro</button><button data-p="3">Dos franjas</button></div>
+<p id="explain"></p><p>Las flechas recorren las 16 posiciones. El mapa muestra las respuestas antes de aplicar ReLU. Si aplicáramos ReLU, cada respuesta negativa pasaría a cero.</p></details>
+<details><summary>Comprueba las nueve multiplicaciones</summary><p>Multiplica cada píxel de la ventana por el peso en la misma posición. Suma los nueve productos. Este filtro repite la misma operación en cada fila.</p><div id="products"></div>
+<p>El filtro avanza un píxel por vez, sin añadir relleno. En cada dirección caben 6 − 3 + 1 = 4 posiciones. En el ejemplo de oscuro a claro, dos ventanas contiguas lo abarcan, por eso aparecen dos columnas con respuesta.</p>
+<p>El ejemplo usa una sola entrada en escala de grises, sin sesgo y con un filtro elegido a mano. Conv2D aplica esta operación sin invertir el filtro, conocida como correlación cruzada. En una CNN entrenada los pesos suelen aprenderse de los datos.</p></details>
+<section id="poollab" aria-label="ReLU y Max Pooling">
+<div class="tag2">02 · Activación y reducción</div><h2>¿Qué conserva la red?</h2>
+<p>Prueba una imagen con dos franjas claras o trae el mapa del primer ejercicio. Usamos el mismo filtro vertical.</p>
+<div class="opts"><button id="mixed">Dos franjas</button><button id="loadMap">Usar mapa anterior</button><button id="inspect">Ver origen ↑</button></div>
+<p id="patternName"></p>
+<div id="movie">
+<div class="tag2" id="part"></div>
+<div aria-live="polite"><h2 id="action"></h2><p id="why"></p></div>
+<div id="trip">
+<div><h3>Convolución</h3><div class="tiles" id="raw"></div><small>4 × 4 · 16 valores</small></div>
+<div><h3>ReLU</h3><div class="tiles" id="relu"></div><small>4 × 4 · 16 valores</small></div>
+<div id="pooled"><h3>Max Pooling</h3><div class="tiles" id="maxGrid"></div><small>2 × 2 · 4 valores</small></div>
+<div id="logic"><span id="operation"></span><strong id="answer"></strong></div>
 </div>
-<div class="grid" style="margin-top:18px">
+</div>
+<input id="seek2" type="range" min="0" max="20" step=".05" value="0" aria-label="Tiempo de ReLU y Max Pooling en segundos">
+<div class="opts" id="playbar"><button id="play2">▶ Ver demostración</button><button id="repeat2" aria-label="Repetir">↻ <span>Repetir</span></button><button id="prev2" aria-label="Paso anterior">←</button><button id="next2" aria-label="Paso siguiente">→</button><span id="clock2"></span></div>
+</section>
+<details><summary>¿Qué información se pierde?</summary><p>ReLU reemplaza cada valor negativo por cero. Después ya no sabemos si un cero era una respuesta negativa o un cero original. Los valores positivos mantienen su posición y magnitud.</p><p>Max Pooling conserva el mayor valor de cada bloque de 2 × 2. Aquí el paso es 2 y los bloques no se solapan. El mapa conserva la zona de respuesta, pero no la ubicación exacta dentro del bloque.</p></details>
+<section id="flatLab" aria-label="Flatten y clasificación">
+<div class="tag2">03 · Flatten, Dense y Softmax</div>
+<h2>¿Cómo se elige una clase?</h2>
+<p>Elige una imagen para las tres etapas. La red busca un borde que cambie de posición (escalón), un borde recto o la ausencia de señal positiva. Los pesos son de ejemplo.</p>
+<div class="opts" id="pick3"><button>Oscuro a claro</button><button>Claro a oscuro</button><button>Todo claro</button><button>Dos franjas</button></div>
+<p><a href="#poollab">↑ Ver el mapa de origen</a></p>
+<div id="shot">
+<div id="chapter" class="tag2"></div>
+<div aria-live="polite"><h2 id="heading3"></h2><p id="copy3"></p></div>
+<div id="flow3">
+<div><b>Max Pooling <small>2 × 2</small></b><div id="matrix3"></div></div>
+<div id="direction">→</div>
+<div><b>Flatten <small>4 valores</small></b><div id="vector3"></div></div>
+</div>
+<div id="math3"></div>
+<div id="scores3">
+<div class="row3 hdr3"><span>Clase</span><span>Dense</span><span>Softmax</span></div>
+<div class="row3"><span>Escalón</span><b></b><div><i></i><strong></strong></div></div>
+<div class="row3"><span>Recto</span><b></b><div><i></i><strong></strong></div></div>
+<div class="row3"><span>Sin señal</span><b></b><div><i></i><strong></strong></div></div>
+</div>
+</div>
+<input type="range" id="seek3" aria-label="Tiempo de Flatten y clasificación en segundos" min="0" max="20" step=".05" value="0">
+<div class="opts" id="toolbar3"><button id="play3">▶ Ver demostración</button><button id="again3" aria-label="Repetir">↻ <span>Repetir</span></button><button id="prev3" aria-label="Paso anterior">←</button><button id="next3" aria-label="Paso siguiente">→</button><span id="clock3"></span></div>
+</section>
+<details><summary>Comprueba las puntuaciones y las probabilidades</summary>
+<p>Con un solo canal, Flatten lee primero la fila superior y después la inferior. Llamamos a, b, c y d a esos cuatro valores. Cada salida de Dense multiplica los valores por sus pesos, suma los productos y añade un sesgo.</p>
+<div id="proof3"></div>
+<p>Los pesos y sesgos son didácticos, elegidos a mano. La clase «Sin señal» tiene puntuación fija 0 como referencia. Un modelo entrenado ajustaría sus parámetros con ejemplos etiquetados.</p>
+<math display="block" style="font-size:1.4rem;color:#78e3f3"><mi>P</mi><mo>(</mo><mi>i</mi><mo>)</mo><mo>=</mo><mfrac><msup><mi>e</mi><msub><mi>z</mi><mi>i</mi></msub></msup><mrow><msup><mi>e</mi><msub><mi>z</mi><mn>1</mn></msub></msup><mo>+</mo><msup><mi>e</mi><msub><mi>z</mi><mn>2</mn></msub></msup><mo>+</mo><msup><mi>e</mi><msub><mi>z</mi><mn>3</mn></msub></msup></mrow></mfrac></math>
+<p>Softmax convierte cada puntuación z en una cantidad positiva mediante la exponencial y la divide por la suma de las tres exponenciales. Las probabilidades suman 1 antes del redondeo. Una probabilidad alta no garantiza un acierto.</p><p id="softproof"></p></details>
+<details><summary>Desafío · ¿Puede distinguir dos imágenes distintas?</summary><p>Compara «Claro a oscuro» y «Todo claro». ¿Por qué la red entrega las mismas probabilidades?</p><div class="opts" id="quiz3"><button>Flatten elimina los ceros</button><button>ReLU ya igualó los mapas</button><button>Softmax ignora la entrada</button></div><p role="status" id="feedback3"></p></details>
+<h2 id="explore">Construye tu propia CNN</h2>
+<p>Las escenas anteriores usan una imagen en gris y un filtro fijo. Aquí diseñarás una red para clasificar imágenes RGB con dos bloques convolucionales. Los tamaños y los parámetros se calculan antes de entrenar.</p>
+<section id="lab4" class="card"><div class="tag2">01 · Configuración</div><h3>¿Qué cambia al modificar una capa?</h3>
+<p><strong>Clasificación de imágenes: piedra, papel o tijera.</strong> El botón configura la red para tres clases de imágenes RGB de 128 × 128 píxeles. No carga fotografías ni entrena el modelo.</p>
+<div class="opts"><button id="nb4">Cargar ejemplo práctico</button><button id="reset4">Restablecer</button></div>
+<div class="grid controls">
+<div><label for="imgSize">Tamaño de imagen</label><select id="imgSize"><option value="64">64 × 64</option><option value="128">128 × 128</option><option value="224" selected>224 × 224</option></select><label for="classes">Número de clases</label><input id="classes" type="range" min="2" max="10" value="4"><div><span id="classesV">4</span> clases</div></div>
+<div><label for="f1">Filtros Conv2D bloque 1</label><input id="f1" type="range" min="8" max="64" step="8" value="32"><div><span id="f1v">32</span> filtros</div><label for="k1">Kernel bloque 1</label><select id="k1"><option value="3" selected>3 × 3</option><option value="5">5 × 5</option><option value="7">7 × 7</option></select></div>
+<div><label for="f2">Filtros Conv2D bloque 2</label><input id="f2" type="range" min="16" max="128" step="16" value="64"><div><span id="f2v">64</span> filtros</div><label for="pool">Pooling</label><select id="pool"><option value="2" selected>2 × 2</option><option value="3">3 × 3</option></select></div>
+<div><label for="padding">Padding</label><select id="padding"><option value="same" selected>same</option><option value="valid">valid</option></select><label for="dense">Neuronas Dense</label><input id="dense" type="range" min="16" max="256" step="16" value="64"><div><span id="denseV">64</span> neuronas</div></div>
+</div>
+<div hidden>
 <div class="card" style="margin:0"><div class="small">Entrada</div><div class="metric" id="dim0"></div></div>
 <div class="card" style="margin:0"><div class="small">Después de Conv1</div><div class="metric" id="dim1"></div></div>
 <div class="card" style="margin:0"><div class="small">Después de Pool1</div><div class="metric" id="dim2"></div></div>
@@ -72,60 +193,72 @@ button{background:#2b5fb8;color:white;border:0;padding:10px 14px;border-radius:1
 <div class="card" style="margin:0"><div class="small">Flatten</div><div class="metric" id="flat"></div></div>
 </div>
 <div class="note warn" id="paramWarn"></div>
-</section>
 
-<section class="card">
-<h2>4. ¿Qué hace cada capa?</h2>
+<div class="stat4" aria-live="polite"><div>Valores de Flatten<b id="width4"></b></div><div>Parámetros totales<b id="total4"></b></div><div>Porcentaje en la primera Dense<b id="share4"></b></div></div>
+<div class="opts"><button id="save4">Guardar referencia</button><button id="return4" disabled>Recuperar referencia</button></div><p id="comparison4" role="status"></p>
+<div class="tag2">02 · Arquitectura</div><h3>Sigue las dimensiones de entrada a salida</h3>
+<p>Lee las formas como alto × ancho × canales. La columna de parámetros cuenta pesos y sesgos entrenables.</p>
+<div class="track4 head4"><span>Capa</span><span>Salida</span><span>Parámetros</span></div><div id="ledger4"></div>
+<p class="small">El último recuento corresponde a la capa densa de salida. Softmax transforma sus puntuaciones sin añadir parámetros.</p><details><summary>¿Cómo se calcula el total?</summary><p>Para una convolución, multiplica los pesos de un filtro más su sesgo por la cantidad de filtros.</p>
+<math class="math4" display="block"><mi>P</mi><mo>=</mo><mo>(</mo><msup><mi>k</mi><mn>2</mn></msup><mo>·</mo><mi>C</mi><mo>+</mo><mn>1</mn><mo>)</mo><mo>·</mo><mi>F</mi></math>
+<p>k es el lado del filtro, C los canales de entrada y F los filtros de salida.</p><div id="mathExplain4"></div></details><details><summary>Anatomía de la red y lectura guiada</summary>
+<div class="pipeline" id="pipeline"></div>
+<p class="small">La arquitectura mostrada es deliberadamente simple para aprender. Más capas o más filtros no significan automáticamente un mejor modelo.</p>
+
+<div id="reading"></div>
+</details><details><summary>¿Qué hace cada capa?</summary>
 <div class="grid">
 <div><h3>Conv2D</h3><p>Aplica pequeños filtros sobre regiones locales de la imagen. Cada filtro aprende a responder ante un patrón distinto.</p></div>
 <div><h3>ReLU</h3><p>Introduce no linealidad. Mantiene valores positivos y lleva los negativos a cero.</p></div>
-<div><h3>MaxPooling2D</h3><p>Reduce la resolución espacial conservando activaciones relevantes y disminuyendo el costo computacional.</p></div>
+<div><h3>MaxPooling2D</h3><p>Conserva el máximo de cada ventana y reduce la resolución cuando el paso es mayor que uno.</p></div>
 <div><h3>Flatten</h3><p>Convierte los mapas de características en un vector para conectarlos con capas densas.</p></div>
 <div><h3>Dense</h3><p>Combina las características extraídas por la CNN para apoyar la clasificación.</p></div>
 <div><h3>Softmax</h3><p>Entrega una distribución de probabilidad sobre las clases.</p></div>
 </div>
-</section>
-
-<section class="card">
-<h2>5. Visualiza el efecto de una convolución</h2>
+</details><details><summary>Compara una red densa con una convolucional</summary>
+<table class="compare">
+<tr><th>Red densa que ya conoces</th><th>Red convolucional</th></tr>
+<tr><td><span class="kbd">Dense(32)</span></td><td><span class="kbd">Conv2D(32, 3)</span></td></tr>
+<tr><td>32 neuronas</td><td>32 filtros</td></tr>
+<tr><td>En este ejemplo recibe un vector</td><td>Usa posiciones vecinas de la imagen</td></tr>
+<tr><td>Combina todas las entradas de cada vector</td><td>Aprende patrones locales: bordes, texturas, formas</td></tr>
+<tr><td><span class="kbd">Dense → Dense → Softmax</span></td><td><span class="kbd">Conv → Pool → Conv → Pool → Dense → Softmax</span></td></tr>
+</table>
+<div class="note"><strong>Idea clave:</strong> en una CNN, la parte final con <span class="kbd">Dense</span> y <span class="kbd">Softmax</span> ya te resulta familiar. Lo nuevo es cómo la red transforma la imagen antes de clasificarla.</div>
+</details><details><summary>Prueba un detector de bordes</summary>
 <div class="stage">
-<div><h3>Imagen de ejemplo</h3><canvas id="src" width="280" height="280"></canvas><div style="text-align:center;margin-top:10px"><button id="drawEdge">Patrón con bordes</button><button id="drawBlob" class="secondary">Patrón circular</button></div></div>
-<div><h3>Mapa de características conceptual</h3><canvas id="feat" width="280" height="280"></canvas><p class="small">Esta visualización es conceptual: muestra cómo un filtro puede resaltar regiones donde detecta un patrón. En una CNN real los valores del filtro son aprendidos durante el entrenamiento.</p></div>
+<div><h3>Imagen de ejemplo</h3><canvas aria-label="Patrón de entrada" id="src" width="280" height="280"></canvas><div style="text-align:center;margin-top:10px"><button id="drawEdge">Patrón con bordes</button><button id="drawBlob" class="secondary">Patrón circular</button></div></div>
+<div><h3>Mapa de características conceptual</h3><canvas aria-label="Bordes del patrón" id="feat" width="280" height="280"></canvas><p class="small">Esta visualización es conceptual: muestra cómo un filtro puede resaltar regiones donde detecta un patrón. En una CNN real los valores del filtro son aprendidos durante el entrenamiento.</p></div>
 </div>
-</section>
-
-<section class="card">
-<h2>6. Generador de arquitectura Keras</h2>
-<pre id="code"></pre>
-<div class="note"><strong>Observa:</strong> <span class="kbd">Conv2D(32, 3)</span> significa 32 filtros de tamaño 3×3; <span class="kbd">Dense(64)</span> significa 64 neuronas.</div>
-</section>
-
-<section class="card">
-<h2>7. Lectura guiada de la arquitectura</h2>
-<div id="reading"></div>
-</section>
-
-<section class="card">
-<h2>8. Desafíos rápidos</h2>
-<div class="grid">
-<div><h3>Desafío A</h3><p>Cambia <strong>padding</strong> de <span class="kbd">same</span> a <span class="kbd">valid</span>. ¿Qué ocurre con las dimensiones?</p></div>
-<div><h3>Desafío B</h3><p>Aumenta filtros de 32 a 64. ¿Cambia el ancho y alto? ¿Qué dimensión sí cambia?</p></div>
-<div><h3>Desafío C</h3><p>Observa el tamaño de <span class="kbd">Flatten</span>. ¿Por qué puede producir demasiados parámetros?</p></div>
-<div><h3>Desafío D</h3><p>Sube el tamaño de la imagen a 224×224. ¿Qué efecto tiene sobre el vector antes de Dense?</p></div>
-</div>
-</section>
-
-<section class="card">
-<h2>9. Puente hacia el NB04</h2>
+<p>Este detector fijo de tipo Sobel combina cambios horizontales y verticales. Es independiente de los filtros que entrenaría la arquitectura configurada arriba.</p></details><div class="tag2">03 · Aplicación</div><h3>Del diseño al código</h3><details><summary>Código Keras de tu configuración</summary><p id="read4"></p><button id="copy4">Copiar código</button> <span id="status4" role="status"></span><pre id="code"></pre><p>Ejecuta este bloque en Python con TensorFlow. Construye y compila el modelo sin entrenarlo. Para entrenar necesitarás imágenes, etiquetas y una partición de validación.</p></details><details><summary>Practica con cuatro decisiones</summary><div id="review4"></div></details><details><summary>Lleva tu modelo a Python</summary><p>Pulsa «Cargar ejemplo práctico» y luego «Guardar referencia». Trabajarás con imágenes RGB de 128 × 128 y tres clases. Deberías obtener 926.819 parámetros. Cambia solo los filtros del segundo bloque y predice el efecto antes de revisar el total.</p>
 <div class="pipeline"><div class="node">Dataset preparado</div><div class="arrow">→</div><div class="node">Primera CNN básica</div><div class="arrow">→</div><div class="node">Entrenamiento</div><div class="arrow">→</div><div class="node">Curvas y métricas</div><div class="arrow">→</div><div class="node">CNN más completa</div></div>
-</section>
-<div class="footer">Recurso didáctico — Machine Learning</div>
+<p>Compara las métricas de validación bajo las mismas condiciones. Reserva la prueba para la evaluación final. El número de parámetros por sí solo no indica cuál modelo generaliza mejor.</p></details><a href="#explore">↑ Volver a los controles</a></section><div class="footer">Recurso didáctico — Machine Learning</div>
 </main>
 <script>
 const qs=id=>document.getElementById(id);
 function convOut(n,k,padding){return padding==='same'?n:Math.max(1,n-k+1)}
 function poolOut(n,p){return Math.floor(n/p)}
 function fmt(n){return n.toLocaleString('es-CL')}
+let reference4=null,active4;
+const inputs4=['imgSize','classes','f1','k1','f2','pool','padding','dense'];
+function info4(s,cls,f1,f2,k1,p,pad,dense,flat,d){
+ const counts=[(k1*k1*3+1)*f1,(9*f1+1)*f2,(flat+1)*dense,(dense+1)*cls],total=counts.reduce((a,b)=>a+b,0);
+ const rows=[['Entrada','dim0',0],['Conv 1','dim1',counts[0]],['Pool 1','dim2',0],['Conv 2','dim3',counts[1]],['Pool 2','dim4',0],['Flatten','flat',0],['Dense',null,counts[2]],['Softmax',null,counts[3]]];
+ qs('ledger4').innerHTML=rows.map(([name,id,n],i)=>'<div class="track4"><span>'+name+'</span><b>'+(id?qs(id).textContent:i===6?dense:cls)+'</b><span>'+fmt(n)+'</span></div>').join('');
+ qs('total4').textContent=fmt(total);qs('width4').textContent=fmt(flat);qs('share4').textContent=(counts[2]/total*100).toFixed(1).replace('.',',')+' %';
+ qs('mathExplain4').innerHTML='<p>La primera convolución usa '+f1+' filtros. Cada uno tiene '+k1+' × '+k1+' × 3 pesos y un sesgo.</p><p class="blue">('+k1+' × '+k1+' × 3 + 1) × '+f1+' = '+fmt(counts[0])+'</p><p>La segunda convolución recibe los '+f1+' canales de la primera.</p><p class="blue">(3 × 3 × '+f1+' + 1) × '+f2+' = '+fmt(counts[1])+'</p><p>Flatten conserva los '+d+' × '+d+' × '+f2+' valores. Cada neurona densa recibe uno por conexión y añade un sesgo.</p><p class="blue">('+fmt(flat)+' + 1) × '+dense+' = '+fmt(counts[2])+'</p><p>La salida aprende una combinación por clase.</p><p class="blue">('+dense+' + 1) × '+cls+' = '+fmt(counts[3])+'</p>';
+ active4={config:inputs4.map(k=>qs(k).value),total,flat};
+ compare4();
+ qs('code').textContent='from tensorflow import keras\nfrom tensorflow.keras import layers\n\n'+qs('code').textContent+'\n\nmodel.summary()\nprint(model.count_params())';
+ qs('read4').textContent='El resumen debe mostrar '+fmt(total)+' parámetros para imágenes RGB de '+s+' × '+s+' y '+cls+' clases excluyentes. Usa etiquetas enteras desde 0 hasta '+(cls-1)+'.';
+}
+function compare4(){
+ const x=qs('comparison4');if(!reference4){x.textContent='Guarda esta red como referencia y cambia un control para comparar.';return}
+ const diff=n=>n>0?'+'+fmt(n):fmt(n),labels=['Imagen','Clases','Filtros 1','Kernel','Filtros 2','Pooling','Padding','Unidades Dense'];
+ const changes=active4.config.map((v,i)=>v===reference4.config[i]?'':labels[i]+' de '+reference4.config[i]+' a '+v).filter(Boolean);
+ x.textContent='Referencia de '+fmt(reference4.total)+' parámetros. '+(changes.length?changes.join(' · ')+'. Diferencia de parámetros '+diff(active4.total-reference4.total)+' · Diferencia en Flatten '+diff(active4.flat-reference4.flat)+'.':'Ahora modifica una sola variable.');
+}
+
 function update(){
  const s=+qs('imgSize').value, cls=+qs('classes').value, f1=+qs('f1').value, f2=+qs('f2').value, k1=+qs('k1').value, p=+qs('pool').value, pad=qs('padding').value, dense=+qs('dense').value;
  qs('classesV').textContent=cls;qs('f1v').textContent=f1;qs('f2v').textContent=f2;qs('denseV').textContent=dense;
@@ -143,9 +276,10 @@ function update(){
  ];
  qs('pipeline').innerHTML=items.map((x,i)=>'<div class="node">'+x+'</div>'+(i<items.length-1?'<div class="arrow">→</div>':'')).join('');
  const denseParams=flat*dense+dense;
- qs('paramWarn').innerHTML='Con esta configuración, solo la capa <strong>Dense('+dense+')</strong> posterior a Flatten tendría aproximadamente <strong>'+fmt(denseParams)+'</strong> parámetros. Si este número crece demasiado, en arquitecturas posteriores puede ser conveniente usar <span class="kbd">GlobalAveragePooling2D</span>.';
+ qs('paramWarn').innerHTML='Con esta configuración, solo la capa <strong>Dense('+dense+')</strong> posterior a Flatten tiene <strong>'+fmt(denseParams)+'</strong> parámetros. Si este número crece demasiado, en arquitecturas posteriores puede ser conveniente usar <span class="kbd">GlobalAveragePooling2D</span>.';
  qs('code').textContent='model = keras.Sequential([\n    layers.Input(shape=('+s+', '+s+', 3)),\n\n    layers.Conv2D('+f1+', ('+k1+', '+k1+'), activation="relu", padding="'+pad+'"),\n    layers.MaxPooling2D(('+p+', '+p+')),\n\n    layers.Conv2D('+f2+', (3, 3), activation="relu", padding="'+pad+'"),\n    layers.MaxPooling2D(('+p+', '+p+')),\n\n    layers.Flatten(),\n    layers.Dense('+dense+', activation="relu"),\n    layers.Dense('+cls+', activation="softmax")\n])\n\nmodel.compile(\n    optimizer="adam",\n    loss="sparse_categorical_crossentropy",\n    metrics=["accuracy"]\n)';
  qs('reading').innerHTML='<p><strong>1.</strong> Entrada: <span class="kbd">'+s+'×'+s+'×3</span>.</p><p><strong>2.</strong> La primera convolución aprende <strong>'+f1+' filtros</strong>.</p><p><strong>3.</strong> El pooling reduce de <strong>'+a+'×'+a+'</strong> a <strong>'+b+'×'+b+'</strong>.</p><p><strong>4.</strong> La segunda convolución produce <strong>'+f2+' mapas de características</strong>.</p><p><strong>5.</strong> Después del segundo pooling quedan <strong>'+d+'×'+d+'×'+f2+'</strong> activaciones.</p><p><strong>6.</strong> Flatten las transforma en <strong>'+fmt(flat)+' valores</strong>.</p><p><strong>7.</strong> Dense('+dense+') combina esas características y Softmax entrega probabilidades para <strong>'+cls+' clases</strong>.</p>';
+ info4(s,cls,f1,f2,k1,p,pad,dense,flat,d);
 }
 ['imgSize','classes','f1','f2','k1','pool','padding','dense'].forEach(id=>qs(id).addEventListener('input',update));
 function drawBase(type){
@@ -161,5 +295,199 @@ function featureFromSource(){
  fx.putImageData(out,0,0);
 }
 qs('drawEdge').onclick=()=>drawBase('edge');qs('drawBlob').onclick=()=>drawBase('blob');drawBase('edge');update();
+function apply4(arr){inputs4.forEach((id,i)=>qs(id).value=arr[i]);update()}
+const initial4=active4.config.slice();
+qs('save4').onclick=()=>{reference4=active4;qs('return4').disabled=false;compare4()};
+qs('return4').onclick=()=>apply4(reference4.config);
+qs('reset4').onclick=()=>{reference4=null;qs('return4').disabled=true;apply4(initial4)};
+qs('nb4').onclick=()=>apply4([128,3,16,3,32,2,'valid',32]);
+qs('copy4').onclick=async()=>{try{await navigator.clipboard.writeText(qs('code').textContent);qs('status4').textContent='Código copiado.'}catch{const r=document.createRange();r.selectNodeContents(qs('code'));const s=window.getSelection();s.removeAllRanges();s.addRange(r);qs('status4').textContent='Código seleccionado. Usa la opción Copiar de tu dispositivo.'}};
+const quiz4=[
+ ['Con un filtro 3 × 3 y paso 1, ¿qué cambia al pasar de same a valid?',['Se pierden dos posiciones por eje','Se duplican los canales'],0,'Sin relleno solo caben ventanas completas. En 128 × 128 quedan 126 × 126 tras la primera convolución.'],
+ ['Si duplicas los filtros del primer bloque, ¿qué se duplica en su salida?',['El ancho','Los canales'],1,'Cada filtro aporta un mapa. El ancho depende del kernel, el paso y el relleno.'],
+ ['¿Dónde se aprenden los pesos que conectan el vector con las neuronas?',['En Flatten','En Dense'],1,'Flatten solo reorganiza valores. Dense aprende una conexión por entrada y neurona, más un sesgo por neurona.'],
+ ['Con same y dos pooling de 2 × 2, ¿qué ocurre al subir la imagen de 128 a 224 sin cambiar los filtros?',['Flatten crece','Flatten sigue igual'],0,'El último mapa pasa de 32 × 32 a 56 × 56 por canal. La cantidad de filtros no cambia.']
+];
+quiz4.forEach(([q,options,correct,why],i)=>{const a=document.createElement('article');a.innerHTML='<h3>'+(i+1)+'. '+q+'</h3><div class="opts"></div><output role="status"></output>';options.forEach((v,j)=>{const btn=document.createElement('button');btn.textContent=v;btn.onclick=()=>{a.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b===btn));a.querySelector('output').textContent=(j===correct?'Correcto. ':'Revisa tu respuesta. ')+why};a.querySelector('div').append(btn)});qs('review4').append(a)});
+
+</script>
+<script>
+(()=>{
+const $=id=>document.getElementById(id),media=matchMedia('(prefers-reduced-motion: reduce)'),times=[3,7.6,10.3,12.6,...Array.from({length:12},(_,j)=>14+j*.31)],weights=[-1,0,1,-1,0,1,-1,0,1],num=n=>String(n).replace('-','−');
+let t=0,pattern=0,play=false,frame,origin,imageData,cells,last='',targets;
+function grid(id,values){
+ $(id).innerHTML=values.map(v=>'<span>'+v+'</span>').join('');
+ return [...$(id).children]
+}
+const filt=grid('kernel',weights.map(num));filt.forEach((e,i)=>e.className=['neg','','pos'][i%3]);$('kernel').setAttribute('aria-label','Tres filas iguales de pesos menos uno, cero y uno');
+function setup(k){
+ pattern=k;last='';
+ imageData=Array.from({length:36},(_,i)=>k===3?Number((i<18?"011000":"000110")[i%6]):k===2?1:Number((i%6>=3)!==Boolean(k)));
+ cells=grid('source',imageData);$('source').insertAdjacentHTML('beforeend','<div id="lens"></div>');
+ targets=grid('response',Array(16).fill('·'));
+ document.querySelectorAll('[data-p]').forEach(e=>e.setAttribute('aria-pressed',+e.dataset.p===k));
+ $('explain').textContent=['El filtro responde con +3 al pasar de oscuro a claro.','Al invertir la imagen, el mismo borde da −3. El signo indica la dirección del cambio.','Sin cambios de luz, la suma y la resta se cancelan en todas las posiciones.','La franja superior está a la izquierda y la inferior a la derecha. Los dos sentidos de transición producen signos opuestos.'][k];
+}
+function calc(i){
+ const offset=Math.floor(i/4)*6+i%4,window9=weights.map((_,j)=>imageData[offset+Math.floor(j/3)*6+j%3]),products=weights.map((w,j)=>w*window9[j]),rows=[0,3,6].map(j=>products[j]+products[j+1]+products[j+2]);
+ return {window9,rows,sum:rows.reduce((a,b)=>a+b,0)}
+}
+function render(n){
+ t=Math.min(20,Math.max(0,n));const count=times.filter(v=>v<=t).length,
+ i=t<5.5?0:t<9.6?1:t<11.9?2:Math.max(3,count-1),row=Math.floor(i/4),col=i%4,phase=t<3?0:t<5.5?1:t<9.6?2:t<11.9?3:t<13.9?4:t<17.6?5:6,
+ edge=pattern!==2,{window9,rows,sum}=calc(i),done=count>i,active=t>=1.2;
+ const key=[phase,count,active].join('.');
+ if(last!==key){
+ last=key;
+ const [title,text]=pattern===3?[
+ ['Dos franjas de luz','La franja superior está a la izquierda y la inferior a la derecha. El filtro es el mismo.'],
+ ['De oscuro a claro','En la primera ventana, cada fila aporta 1 − 0 = 1. Al sumarlas obtenemos 3.'],
+ ['De claro a oscuro','Ahora se invierte el cambio. Cada fila aporta 0 − 1 = −1 y la suma da −3.'],
+ ['El borde sigue en la ventana','En esta posición también pasamos de claro a oscuro.'],
+ ['Termina la primera fila','Aquí ambos extremos valen cero. El filtro devuelve cero.'],
+ ['El borde cambia de lugar','Algunas ventanas incluyen partes de las dos franjas. Las filas pueden aportar valores distintos.'],
+ ['El mapa combina ambos signos','Las dos direcciones del cambio producen respuestas de signos opuestos.']
+ ][phase]:[
+ ['¿Dónde cambia la luz?','0 es oscuro y 1 es claro. El filtro lee los nueve píxeles del recuadro.'],
+ ['Una zona uniforme da cero','En cada fila restamos el píxel izquierdo al derecho. Si son iguales, se anulan.'],
+ edge?['El filtro cruza el borde','En cada fila, '+window9[2]+' − '+window9[0]+' = '+num(rows[0])+'. Al sumar las tres filas obtenemos '+num(sum)+'.']:['La ventana avanza un píxel','Todos los píxeles valen 1. Al restar 1 de 1, el resultado sigue siendo cero.'],
+ [edge?'Otra ventana, el mismo borde':'El resultado sigue en cero','La columna central pesa cero. Solo cuentan los extremos de cada fila.'],
+ ['Termina la primera fila','Los dos extremos son iguales. La respuesta vuelve a cero.'],
+ ['El filtro recorre la imagen','Cada ventana aporta un valor al mapa. El filtro mantiene los mismos pesos.'],
+ edge?['El mapa revela un borde vertical','Dos columnas responden al mismo borde. Las zonas uniformes quedan en cero.']:['El mapa queda en cero','Sin diferencias de luz entre las columnas, este filtro no detecta un borde.']
+ ][phase];
+ $('cue').textContent='Convolución   /   0'+(phase+1)+' de 07';$('claim').textContent=title;$('desc').textContent=text;
+ cells.forEach((e,j)=>{let y=Math.floor(j/6)-row,x=j%6-col;e.className=active&&y>=0&&y<3&&(x===0||x===2)?(x?'rightcol':'leftcol'):imageData[j]?'light':''});
+ $('lens').style.cssText='top:'+row*100/6+'%;left:'+col*100/6+'%';
+ $('source').setAttribute('aria-label',['Cada fila tiene tres ceros y tres unos.','Cada fila tiene tres unos y tres ceros.','Todos los píxeles valen uno.','Tres filas de 011000 y tres de 000110.'][pattern]+' Ventana en fila '+(row+1)+', columna '+(col+1));
+ $('where').textContent='Fila '+(row+1)+' · Columna '+(col+1);
+ targets.forEach((e,j)=>{const a=calc(j).sum;e.className=(j>=count?'empty':a?'hit':'low')+(i===j?' current':'');e.textContent=j<count?num(a):'·'});
+ $('response').setAttribute('aria-label','Mapa por filas. '+targets.slice(0,count).map(e=>e.textContent).join(', '));
+ $('filled').textContent=count+' de 16 valores';
+ $('one').previousElementSibling.textContent=pattern===3?'Primera fila':'Por cada fila';
+ $('one').innerHTML=active?'<span class="blue">'+window9[2]+'</span> − <span class="peach">'+window9[0]+'</span> = '+num(rows[0]):'—';
+ $('three').textContent=active?rows.map((v,j)=>j?(v<0?' − ':' + ')+Math.abs(v):num(v)).join(''):'—';
+ $('val').textContent=done?num(sum):'?';
+ $('products').innerHTML=rows.map((v,j)=>window9[j*3]+' × (−1) + '+window9[j*3+1]+' × 0 + '+window9[j*3+2]+' × 1 = '+num(v)).join('<br>')+'<br>Total = '+num(sum);
+ }
+ $('timeline').value=t;$('time').textContent=Math.floor(t)+' / 20 s';$('back').disabled=!t;$('forward').disabled=count===16;
+ $('start').textContent=media.matches?(count===16?'Inicio':'Siguiente paso'):play?'Ⅱ Pausar':t===20?'▶ Repetir':t?'▶ Continuar':'▶ Ver demostración';
+}
+function halt(){cancelAnimationFrame(frame);play=false}
+function go(n){halt();render(n)}
+function tick(now){if(!play)return;const time=(now-origin)/1000;if(time>=20)return go(20);render(time);frame=requestAnimationFrame(tick)}
+function run(){halt();if(t===20)t=0;origin=performance.now()-t*1000;play=true;render(t);frame=requestAnimationFrame(tick)}
+function step(){const j=times.findIndex(v=>v>t);go(j<0?0:j===15?20:times[j])}
+$('forward').onclick=step;$('back').onclick=()=>{const k=times.filter(v=>v<=t).length;go(k>1?times[k-2]:0)};
+$('start').onclick=()=>media.matches?step():play?go(t):run();
+$('again').onclick=()=>{go(0);if(!media.matches)run()};
+$('timeline').oninput=e=>go(+e.target.value);
+document.querySelectorAll('[data-p]').forEach(e=>e.onclick=()=>{setup(+e.dataset.p);go(20)});
+media.onchange=()=>go(0);setup(0);render(0);
+const steps=[0,2.5,5.5,8,10,11,12.5,13.5,15,16,17,17.5,20],names=['Oscuro a claro','Claro a oscuro','Todo claro','Dos franjas'];
+let a2=[],k2=3,sec=0,playing2=false,frame2,base2,last2='';
+function pause2(){cancelAnimationFrame(frame2);playing2=false}
+function show2(n){
+ sec=Math.min(20,Math.max(0,n));const a=a2,b=a.map(v=>Math.max(0,v)),position=steps.findLastIndex(x=>x<=sec),mask=sec<2.5?0:sec<5.5?Math.min(16,1+Math.floor((sec-2.5)/.17)):16,part=sec<2.5?0:sec<5.5?1:sec<8?2:sec<17.5?3:4,
+ idx=sec<11?0:sec<13.5?1:sec<16?2:3,filled=[10,12.5,15,17].filter(x=>x<=sec).length,
+ blocks=[0,2,8,10].map(o=>[o,o+1,o+4,o+5]),vals=blocks.map(ids=>ids.map(i=>b[i])),maxes=vals.map(v=>Math.max(...v)),key=[part,idx,mask,filled].join('_');
+ if(key!==last2){
+ last2=key;
+ const negatives=a.filter(v=>v<0).length,lowest=Math.min(...a),big=Math.max(...b),pick=vals[idx],neg=lowest<0,answer=maxes[idx];
+ const [tag,title,why,op,result]=[
+ ['Entrada','El filtro entrega 16 valores',neg?'Las respuestas negativas aparecen en naranja. ¿Qué hará ReLU con ellas?':'Todos los valores son cero o positivos. ¿Qué cambiará al aplicar ReLU?','Mapa de convolución',negatives+' negativos'],
+ ['ReLU','Los negativos pasan a cero','ReLU compara cada valor con cero y conserva el mayor. Cada celda mantiene su posición.',neg?'Ejemplo negativo':'Ejemplo sin negativos','máx(0, '+num(lowest)+') = 0'],
+ ['ReLU','El tamaño sigue igual',big?'Los positivos conservan su valor. ReLU cambia valores sin reducir las dimensiones.':'En este mapa no había respuestas positivas. Después de ReLU solo quedan ceros.',big?'Ejemplo positivo':'Una celda de salida','máx(0, '+big+') = '+big],
+ ['Max Pooling · Bloque '+(idx+1)+' de 4',idx?'Avanzamos dos posiciones':'De cuatro valores queda uno',idx===0?'El recuadro agrupa cuatro celdas. Solo el máximo pasa al mapa de salida.':idx===1?'Tomamos dos columnas nuevas. Este bloque no comparte celdas con el anterior.':idx===2?'Bajamos dos filas y volvemos a la izquierda. Buscamos el mayor valor de este bloque.':'El último bloque completa el mapa. Si hay empate, guardamos el máximo una vez.','máx('+pick.join(', ')+')',filled>idx?'Máximo = '+answer:'¿Cuál es el mayor?'],
+ ['Resultado','De 16 valores a 4','ReLU conserva el tamaño. Max Pooling lo reduce y pierde la posición exacta de cada máximo.','ReLU · 4 × 4','Max Pooling · 2 × 2']
+ ][part];
+ $('part').textContent=tag;$('action').textContent=title;$('why').textContent=why;$('operation').textContent=op;$('answer').textContent=result;
+ function matrix(id,arr,limit){
+ const node=$(id);
+ node.innerHTML=arr.map((v,j)=>{const blank=j>=limit,mark=part===3&&id==='relu'&&blocks[idx].includes(j)&&filled>idx&&v===answer;
+ return '<span class="'+(blank?'blank':mark||id==='maxGrid'?'winner':v>0?'plus':v<0?'minus':'')+((part===1&&j===mask-1&&id!=='maxGrid')?' focused':'')+'">'+(blank?'·':num(v))+'</span>'}).join('');
+ node.setAttribute('role','img');node.setAttribute('aria-label',node.previousElementSibling.textContent+' por filas. '+arr.slice(0,limit).join(', '));
+ if(part===3&&id==='relu')node.insertAdjacentHTML('beforeend','<i style="left:'+idx%2*50+'%;top:'+Math.floor(idx/2)*50+'%"></i>');
+ }
+ matrix('raw',a,16);matrix('relu',b,mask);matrix('maxGrid',maxes,filled);
+ }
+ $('seek2').value=sec;$('clock2').textContent=Math.floor(sec)+' / 20 s';$('prev2').disabled=sec===0;$('next2').disabled=sec===20;
+ $('play2').textContent=media.matches?sec===20?'Inicio':'Siguiente paso':playing2?'Ⅱ Pausar':sec===20?'▶ Repetir':sec?'▶ Continuar':'▶ Ver demostración'
+}
+function jump2(x){pause2();show2(x)}
+function choose2(k,from){
+ const old=pattern;
+ setup(k);a2=Array.from({length:16},(_,j)=>calc(j).sum);setup(old);go(t);k2=k;last2='';
+ $('mixed').setAttribute('aria-pressed',!from);$('loadMap').setAttribute('aria-pressed',from);
+ $('patternName').textContent='Imagen utilizada · '+names[k]+(from?' · Mapa completo del primer ejercicio':' · El borde cambia de posición a media altura.');
+ jump2(0);reset3();
+}
+function run2(){pause2();go(t);if(sec===20)sec=0;playing2=true;base2=performance.now()-sec*1000;
+ function step2(now){if(!playing2)return;let v=(now-base2)/1000;if(v>=20)return jump2(20);show2(v);frame2=requestAnimationFrame(step2)}
+ frame2=requestAnimationFrame(step2)
+}
+$('mixed').onclick=()=>choose2(3,false);$('loadMap').onclick=()=>choose2(pattern,true);
+$('inspect').onclick=()=>{jump2(sec);setup(k2);go(20);$('demo').scrollIntoView({block:'center'})};
+$('next2').onclick=()=>jump2(steps.find(x=>x>sec)??0);$('prev2').onclick=()=>jump2(steps.findLast(x=>x<sec)??0);
+$('play2').onclick=()=>media.matches?$('next2').onclick():playing2?jump2(sec):run2();
+$('repeat2').onclick=()=>{jump2(0);if(!media.matches)run2()};
+$('seek2').oninput=e=>jump2(+e.target.value);media.addEventListener('change',()=>jump2(0));
+$('start').addEventListener('click',()=>jump2(sec));$('again').addEventListener('click',()=>jump2(sec));const stops3=[0,1.5,2.5,3.5,4.5,6,9,10.5,12,15,17,20],labels3=['Escalón','Recto','Sin señal'];
+let s3=0,anim3=false,raf3,base3,vec3,z3,pr3,prior3=-1;
+const number3=(v,d=1)=>v.toFixed(d).replace('.',',').replace('-','−');
+function expression(j){
+return j===2?'0 (referencia)': '0,5 × ('+vec3[0]+(j?' + ':' − ')+vec3.slice(1).join(' + ')+') − '+(j?'4':'2,5')
+}
+function reset3(){
+ vec3=[0,2,8,10].map(o=>Math.max(0,...[0,1,4,5].map(d=>a2[o+d])));
+ const [a,b,c,d]=vec3;
+ z3=[.5*(a-b+c+d)-2.5,.5*(a+b+c+d)-4,0];
+ const ex=z3.map(Math.exp),total=ex.reduce((a,b)=>a+b,0);
+ pr3=ex.map(x=>x/total);
+ $('proof3').innerHTML='<p>[a, b, c, d] = ['+vec3.join(', ')+']</p>'+labels3.map((l,j)=>'<p><b>'+l+'</b> · '+expression(j)+' = '+number3(z3[j])+'</p>').join('');
+ $('softproof').textContent=labels3.map((l,j)=>l+' ≈ '+number3(ex[j],3)+' / '+number3(total,3)+' ≈ '+number3(pr3[j]*100)+' %').join(' · ');
+ [...$('pick3').children].forEach((e,j)=>e.setAttribute('aria-pressed',j===k2));
+ prior3=-1;jump3(0)
+}
+function render3(time){
+ s3=Math.max(0,Math.min(time,20));
+ const step=stops3.findLastIndex(x=>x<=s3),count=Math.min(step,4),win=pr3.indexOf(Math.max(...pr3)),fraction=Math.max(0,Math.min(1,(s3-13)/1.8));
+ const rows=[...$('scores3').children].slice(1);
+ if(step!==prior3){
+ prior3=step;
+ const [title,why,math]=step===0?['Cuatro valores llegan del mapa','Cada celda contiene el máximo de un bloque. Vamos a leerlas en orden.','2 filas × 2 columnas = 4 valores']:
+ step<=4?['Flatten conserva los valores','Primero leemos la fila superior de izquierda a derecha. Después, la inferior.','Posición '+count+' de 4  ·  Valor '+vec3[count-1]]:
+ step===5?['Dense calcula una puntuación','Cada clase combina los cuatro valores con pesos propios y añade un sesgo.','Escalón · '+expression(0)+' = '+number3(z3[0])]:
+ step<=7?['Tres clases, tres puntuaciones','Usamos pesos de ejemplo. Una puntuación puede ser negativa y no es un porcentaje.',step===6?'Recto · '+expression(1)+' = '+number3(z3[1]):'Sin señal · Puntuación de referencia = 0']:
+ step===8?['Softmax convierte las puntuaciones','Para cada clase dividimos su exponencial por la suma de las tres exponenciales.','Escalón ≈ '+number3(Math.exp(z3[0]),2)+' / '+number3(z3.map(Math.exp).reduce((x,y)=>x+y),2)+' ≈ '+number3(pr3[0]*100)+' %']:
+ step===9?['Las probabilidades suman 100 %','La puntuación más alta también tiene la probabilidad más alta.','Mayor probabilidad · '+number3(100*pr3[win])+' %']:
+ ['Predicción · '+labels3[win],win===2?'Este filtro no dejó señal positiva. Eso no descarta un borde en sentido inverso.':win===0?'El borde cambia de posición entre filas. Con estos pesos, gana la clase Escalón.':'El borde se mantiene en la misma posición. Con estos pesos, gana la clase Recto.',labels3[win]+' · '+number3(pr3[win]*100)+' %'];
+ $('chapter').textContent=(step<5?'Flatten':step<8?'Dense':step<10?'Softmax':'Clasificación')+' · '+names[k2];
+ $('heading3').textContent=title;$('copy3').textContent=why;$('math3').textContent=math;
+ for(const id of ['matrix3','vector3'])$(id).innerHTML=vec3.map((v,i)=>'<span class="'+(i>=count?(id==='matrix3'?'':'waiting'):step<=4&&i===count-1?'now':'taken')+'">'+(id==='matrix3'||i<count?v:'·')+'</span>').join('');
+ rows.forEach((row,j)=>{row.querySelector('b').textContent=step>=5+j?number3(z3[j]):'—';row.classList.toggle('win3',step>=10&&j===win)})
+ }
+ rows.forEach((row,j)=>{row.querySelector('i').style.setProperty('--pct',pr3[j]*100*(media.matches&&step>=8?1:fraction)+'%');row.querySelector('strong').textContent=fraction===1||media.matches&&step>=8?number3(pr3[j]*100)+' %':'—'});
+ $('seek3').value=s3;$('prev3').disabled=s3===0;$('next3').disabled=s3===20;$('clock3').textContent=Math.floor(s3)+' / 20 s';
+ $('play3').textContent=media.matches?(s3===20?'Inicio':'Siguiente paso'):anim3?'Ⅱ Pausar':s3===20?'▶ Repetir':s3?'▶ Continuar':'▶ Ver demostración'
+}
+function jump3(n){cancelAnimationFrame(raf3);anim3=false;render3(n)}
+function run3(){go(t);jump2(sec);jump3(s3===20?0:s3);anim3=true;base3=performance.now()-s3*1000;
+ function tick3(now){if(!anim3)return;const u=(now-base3)/1000;if(u>=20)return jump3(20);render3(u);raf3=requestAnimationFrame(tick3)}
+ raf3=requestAnimationFrame(tick3)
+}
+$('next3').onclick=()=>jump3(stops3.find(x=>x>s3)??0);
+$('prev3').onclick=()=>jump3(stops3.findLast(x=>x<s3)??0);
+$('play3').onclick=()=>media.matches?$('next3').onclick():anim3?jump3(s3):run3();
+$('again3').onclick=()=>{jump3(0);if(!media.matches)run3()};
+$('seek3').oninput=e=>jump3(+e.target.value);
+media.addEventListener('change',()=>jump3(0));
+for(let id of ['start','again','play2','repeat2'])$(id).addEventListener('click',()=>jump3(s3));
+[...$('pick3').children].forEach((e,j)=>e.onclick=()=>{setup(j);go(20);choose2(j,true);jump2(20)});
+[...$('quiz3').children].forEach((e,i)=>e.onclick=()=>{$('feedback3').textContent=['Flatten conserva los cuatro valores, incluidos los ceros. Prueba otra vez.','Correcto. ReLU convierte las respuestas negativas en ceros. Ambas imágenes llegan a Flatten con cuatro ceros.','Softmax utiliza las puntuaciones de Dense. Compara las dos matrices antes de Flatten.'][i]});
+
+choose2(3,false);
+
+})();
 </script>
 </body></html>

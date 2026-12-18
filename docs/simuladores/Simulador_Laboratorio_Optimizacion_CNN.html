@@ -17,22 +17,57 @@ pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#122438;color:#e5f3ff
 svg{width:100%;height:auto;max-height:320px} .pill{display:inline-block;background:#dceef8;color:#174e72;padding:5px 11px;border-radius:20px;margin:3px}
 details{padding:12px;border:1px solid var(--line);border-radius:9px;margin:8px 0}summary{cursor:pointer;font-weight:700}
 @media(max-width:640px){.metrics{grid-template-columns:1fr} .card{padding:15px}}
-</style></head>
-<body><a href="../simuladores.html" style="display:inline-block;padding:10px 16px;background:#fff;color:#075985;border:1px solid #94a3b8;border-radius:6px;margin:8px;font:16px system-ui">← Volver a simuladores</a><header><h1>Laboratorio de optimización y generalización de CNN</h1>
-<p>Simulador interactivo para la sección 13 del NB04 · Piedra, papel o tijeras · <b>Diagnosticar → Experimentar → Fundamentar</b></p>
-<p>Los cambios de arquitectura y los parámetros se calculan. Los resultados predictivos <b>no se inventan</b>: se obtienen entrenando realmente en Google Colab.</p></header>
-<main>
-<section class="card"><h2>1. Diagnosticar: ¿qué nos dicen los resultados?</h2>
+</style><style>
+:root{--bg:#0d141f;--ink:#f4f8ff;--muted:#bdcce0;--card:#162030;--line:#37475e;--accent:#76e2f6;--soft:#20334a;--ok:#d5f883;--warn:#ffb08e}
+main,.mast{max-width:1120px;margin:auto;padding:14px 20px}.mast{display:flex;align-items:center;justify-content:space-between;gap:8px;border-bottom:1px solid var(--line);font-weight:700}.mast b{background:var(--ok);color:#101921;border-radius:7px;padding:4px 7px;margin-right:5px}a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
+input[type=number],select,textarea,th,.pill,button.secondary{background:#101b29;color:var(--ink);border-color:#617790}input{accent-color:var(--ok)}.warning{background:#392a22;color:#fff0d8}button{font:600 16px system-ui;min-height:44px;background:var(--soft);color:var(--ink);border-color:#495e77}button:hover,#oplay,button[aria-pressed=true]{background:var(--ok);color:#101921}button:disabled{color:#adbbd0;background:#172436}h1{letter-spacing:-.04em;line-height:1.12;margin:5px 0 18px}.card{box-shadow:none;overflow-wrap:anywhere}.grid>*{min-width:0}.grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr))}
+.tagO{color:var(--accent);text-transform:uppercase;letter-spacing:.1em;font:700 14px/1.4 monospace}
+#ofilm{padding:20px 28px;container-type:inline-size;border:1px solid var(--line);background:var(--card);border-radius:18px;font-variant-numeric:tabular-nums}
+#ofilm h2{font-size:clamp(23px,3.3cqw,37px);margin:6px 0;line-height:1.13;letter-spacing:-.03em}
+#ostory{font-size:clamp(16px,2.05cqw,23px);line-height:1.35;min-height:2.75em;margin:0;color:#dce6f4}
+#okey{display:flex;gap:3cqw;align-items:center;justify-content:center;font-size:clamp(15px,1.94cqw,23px);font-weight:600;margin:5px 0}
+#okey span:first-child{color:var(--accent)}#okey span:last-child{color:var(--warn)}#okey b{margin-left:6px}#ograph{display:block;max-height:none;width:100%;overflow:visible}
+#osummary{display:grid;grid-template-columns:1fr 1.5fr 1.4fr;align-items:start;background:#0e1825;border-radius:12px;text-align:center;gap:4px;padding:12px 0}
+#osummary span{color:var(--muted);font-size:clamp(14px,1.7cqw,20px)}#osummary span+span{border-left:1px solid var(--line)}#osummary b{display:block;font-size:clamp(18px,2.35cqw,27px);color:var(--ok)}
+#oscrub{margin:7px 0 2px;height:28px}.oct{display:flex;gap:7px;align-items:center;flex-wrap:wrap}.oct button{margin:0}#oclock{margin-left:auto;color:var(--muted)}
+#otune{padding:14px 18px;margin:18px 0;background:var(--card)}#otune p{margin:10px 0;color:var(--muted)}#otune summary{color:var(--accent)}#otune output{display:block;margin:12px 0;color:var(--ok)}
+#real{margin-top:32px}#real h2{margin:4px 0}#real p{color:var(--muted)}
+@media(max-width:700px){main,.mast{padding:12px}.mast{font-size:14px}#ofilm{padding:14px 10px}.tagO{font-size:12px}#ofilm h2{min-height:2.3em;font-size:clamp(20px,6cqw,23px)}#ostory{min-height:4.15em;font-size:15px}#okey{justify-content:space-around;gap:3px;font-size:14px}#okey b{display:block;margin:0;text-align:center;font-size:18px}#osummary{grid-template-columns:.8fr 1.25fr 1.2fr}#osummary span{font-size:13px}#osummary b{font-size:15px}#oclock,#oreplay span{display:none}.oct{gap:4px;justify-content:space-between}.oct button{font-size:14px;padding:5px 8px;min-width:40px}td,th{padding:5px;overflow-wrap:anywhere}table{width:100%;table-layout:fixed}#otune{padding:12px}}
+@media(max-width:440px){#ophase{min-height:2.8em}#ostory{min-height:5.5em}}.route{display:flex;gap:6px;flex-wrap:wrap;margin:12px 0}.route a{background:var(--soft);border-radius:10px;padding:10px 12px}.route a:focus-visible{outline:3px solid var(--warn)}.bars{background:#101926;margin:14px 0;padding:15px;border-radius:12px}.bars>div{display:grid;grid-template-columns:125px 1fr minmax(105px,auto);align-items:center;gap:12px;margin:10px 0}.bars i{background:linear-gradient(to right,var(--color) var(--width),#304359 var(--width));height:15px;border-radius:5px}.bars strong{text-align:right;font-variant-numeric:tabular-nums}.bars b{color:var(--muted)}#impact,#current,#practice p{color:var(--ok)}#practice article{border-bottom:1px solid var(--line);padding:5px 0}#practice button[aria-pressed=true]{background:var(--accent);color:#102034}#practice button{font-size:15px}.card pre{font-size:15px}.card summary{color:var(--accent)}.card small{display:block;font-size:15px}.card h2{line-height:1.2}.card input[type=range]{height:26px}.card .metric strong{color:var(--ok)}.card textarea{min-height:108px}#labs select{max-width:100%}#labs input[type=number]{min-width:0}.card td,.card th{overflow-wrap:anywhere}#labs .grid>div{min-width:0}#labs h3{font-size:19px}
+@media(max-width:600px){.bars{padding:12px}.bars>div{grid-template-columns:1fr auto;gap:4px}.bars i{grid-column:1/-1;grid-row:2}.bars span,.bars strong{font-size:14px}.route a{font-size:14px}#labs .metrics{grid-template-columns:repeat(3,minmax(0,1fr));gap:5px}#labs .metrics .metric{font-size:13px;padding:8px 2px;overflow-wrap:anywhere}#labs .metrics .metric strong{font-size:18px}.card pre{padding:10px;font-size:14px}}
+@media(max-width:410px){#labs .metrics{grid-template-columns:1fr}#labs .metrics .metric{display:flex;justify-content:space-between;align-items:center;padding:8px 12px;font-size:16px}}
+@media(max-width:540px){#architecture table,#architecture tbody,#architecture tr,#architecture td{display:block}#architecture thead{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}#architecture td{border:0;padding:4px 0}#architecture td:first-child{font-weight:700;color:var(--accent)}#architecture tr{padding:10px 0;border-bottom:1px solid var(--line)}#architecture td:nth-child(2)::before{content:"Original · ";color:var(--muted)}#architecture td:nth-child(3)::before{content:"Experimental · ";color:var(--muted)}} </style><style>.saltar-contenido{position:fixed;z-index:9999;left:10px;top:10px;transform:translateY(-180%);padding:12px 16px;background:#d6f878;color:#101921;font:bold 16px system-ui;border-radius:8px}.saltar-contenido:focus{transform:none;outline:3px solid #78e3f3;outline-offset:2px}</style></head><body><a class="saltar-contenido" href="#contenido-principal">Saltar al contenido</a>
+<div class="mast"><div><b>ML</b> Optimización CNN</div><a href="https://juliopez.github.io/Machine-Learning/#simuladores" target="_top">← Simuladores</a></div>
+<main id="contenido-principal" tabindex="-1">
+<div class="tagO">Generalización · Parada temprana</div>
+<h1>¿Cuándo conviene dejar de entrenar?</h1>
+<section id="ofilm" aria-label="Evolución de la pérdida durante el entrenamiento">
+<div class="tagO" id="ophase"></div><div aria-live="polite"><h2 id="otitle"></h2><p id="ostory"></p></div>
+<div id="okey"><span>● Entrenamiento <b id="otr"></b></span><span>◆ Validación <b id="ova"></b></span></div>
+<svg xmlns="http://www.w3.org/2000/svg" id="ograph" role="img"></svg>
+<div id="osummary"><span>Época<b id="oepoch"></b></span><span>Mejor validación<b id="obest"></b></span><span>Sin mejora<b id="owait"></b></span></div>
+</section>
+<input type="range" id="oscrub" min="0" max="20" step=".05" value="0" aria-label="Tiempo de demostración en segundos">
+<div class="oct"><button id="oplay">▶ Ver demostración</button><button id="oreplay" aria-label="Repetir">↻ <span>Repetir</span></button><button id="oprev" aria-label="Época anterior">←</button><button id="onext" aria-label="Época siguiente">→</button><span id="oclock"></span></div>
+<details id="otune"><summary>Experimenta con la paciencia de la parada temprana</summary>
+<p>Una época es un recorrido por los datos de entrenamiento. La paciencia indica cuántas épocas consecutivas sin una nueva pérdida mínima de validación estamos dispuestos a esperar.</p>
+<div class="oct" id="opat"><button>1 época</button><button>2 épocas</button><button>3 épocas</button><button>5 épocas</button></div>
+<output id="ores" aria-live="polite"></output>
+<p>Fíjate en la época 7. Un repunte aislado puede ser temporal. El contador vuelve a cero cuando aparece un mínimo nuevo. Estos datos son ilustrativos y no proceden del experimento de Colab.</p>
+<details><summary>¿Cómo se configura en Keras?</summary><pre id="opy"></pre><p>Añade este callback al entrenamiento con datos de validación. El ejemplo usa una mejora mínima de cero y recupera los pesos con menor pérdida de validación. Revisa la capacidad de generalizar en un conjunto de prueba independiente al finalizar.</p></details></details>
+<details><summary>Comprueba tu decisión</summary><p>La pérdida de entrenamiento sigue bajando y la de validación lleva tres épocas subiendo. Si la paciencia es 3, ¿qué pesos recuperarías?</p><div class="oct" id="oquiz"><button>Los de la última época</button><button>Los del mínimo de validación</button></div><p id="ofeed" role="status"></p></details>
+<div id="real"><div class="tagO">Laboratorio experimental</div><h2>Piedra, papel o tijera</h2><p>Ahora trabajaremos con otro caso. Las cifras iniciales son exactitudes de una ejecución de referencia. Para comparar tus modelos, entrena en Colab e introduce los resultados obtenidos.</p></div>
+
+<div id="labs"><nav class="route" aria-label="Etapas del experimento"><a href="#lab1">1. Diagnóstico</a><a href="#lab2">2. Experimento</a><a href="#lab3">3. Keras</a><a href="#lab4">4. Comparación</a><a href="#lab5">5. Práctica</a></nav><section id="lab1" class="card"><h2>1. Diagnostica la brecha de exactitud</h2>
 <div class="metrics"><div class="metric">Entrenamiento<strong>≈ 99 %</strong></div><div class="metric">Validación<strong>≈ 98 %</strong></div><div class="metric">Prueba<strong>76 %</strong></div></div>
-<p class="muted">Valores observados en una ejecución del NB04, no resultados garantizados de cualquier entrenamiento.</p>
-<label for="diagnosis">¿Qué interpretación investigarías primero?</label><select id="diagnosis">
+<p class="muted">Valores observados en una ejecución del ejercicio de referencia, no resultados garantizados de cualquier entrenamiento.</p>
+<p class="notice">La exactitud de prueba queda unos 22 puntos porcentuales por debajo de la de validación. ¿Qué revisarías antes de añadir capas?</p><label for="diagnosis">¿Qué interpretación investigarías primero?</label><select id="diagnosis">
 <option value="general">Entrenamiento y validación altos, pero prueba menor</option><option value="overfit">Entrenamiento alto, validación baja</option><option value="underfit">Entrenamiento y validación bajos</option><option value="unknown">Necesito más evidencia</option></select>
 <div id="diagnosisFeedback" class="notice" aria-live="polite"></div>
 <details><summary>¿Qué conviene revisar antes de cambiar capas?</summary><p>Inspecciona ejemplos de entrenamiento y prueba, preprocesamiento, errores por clase y matriz de confusión. Una brecha entre validación y prueba puede indicar diferencias entre distribuciones u otras causas; no demuestra por sí sola una causa específica.</p></details>
-</section>
-<section class="card"><h2>2. Experimentar: modifica una variable</h2>
-<p>La configuración inicial reproduce la arquitectura del NB04: imágenes 128×128×3, dos convoluciones 3×3 válidas, dos max pooling 2×2, Flatten, Dense y Softmax de tres clases.</p>
-<div class="grid"><div>
+</section><section id="lab2" class="card"><h2>2. Cambia una variable</h2>
+<p>La configuración inicial reproduce la arquitectura del ejercicio de referencia: imágenes 128×128×3, dos convoluciones 3×3 válidas, dos max pooling 2×2, Flatten, Dense y Softmax de tres clases.</p>
+<label for="cases">Recupera una configuración con anotaciones</label><select id="cases"></select><p class="muted">Al cambiar de configuración se conservan tus resultados experimentales mientras esta página siga abierta. Las métricas del modelo original se comparten. Descarga cada informe antes de salir.</p><div class="grid"><div>
 <label for="epochs">Épocas: <output id="epochsVal">5</output></label><input type="range" id="epochs" min="5" max="20" step="5" value="5">
 <label for="filters">Filtros Conv2D</label><select id="filters"><option value="16,32">16 / 32 (original)</option><option value="32,64">32 / 64</option><option value="64,128">64 / 128</option></select>
 <label for="dense">Neuronas Dense: <output id="denseVal">32</output></label><input type="range" id="dense" min="32" max="128" step="32" value="32">
@@ -44,31 +79,27 @@ details{padding:12px;border:1px solid var(--line);border-radius:9px;margin:8px 0
 </div></div>
 <div id="changeFeedback" class="notice" aria-live="polite"></div>
 <div class="grid"><div class="metric"><span>Parámetros entrenables</span><strong id="params">—</strong><small id="ratio"></small></div><div class="metric"><span>Dimensión tras segunda convolución + pooling</span><strong id="shape">30 × 30</strong><small id="flat">—</small></div><div class="metric"><span>Actualización por época (aprox.)</span><strong id="steps">—</strong><small>360 imágenes de entrenamiento</small></div></div>
-<h3>Arquitectura comparativa</h3><div id="architecture" aria-live="polite"></div>
+<div id="parameterBars"></div><p id="impact"></p><details><summary>Compara las capas y sus dimensiones</summary><div id="architecture" aria-live="polite"></div></details>
 <h3>¿Qué cambia y qué no podemos garantizar?</h3><div id="interpretation" class="notice"></div>
-</section>
-<section class="card"><h2>3. Fundamentar: contrasta con evidencia real</h2>
-<p>Primero formula una hipótesis y después ejecuta el cambio en Colab. Registra aquí los valores <b>de validación</b>. No ajustes reiteradamente usando el conjunto de prueba.</p>
-<label for="hypothesis">Mi hipótesis (antes del experimento)</label><textarea id="hypothesis" placeholder="Si modifico ..., espero ..., porque ..."></textarea>
+<label for="hypothesis">Mi hipótesis (antes del experimento)</label><textarea id="hypothesis" placeholder="Si modifico ..., espero ..., porque ..."></textarea></section><section id="lab3" class="card"><h2>3. Prueba tu hipótesis en Colab</h2>
+<p>El código crea y compila una CNN nueva. <b>Usa los mismos datos y particiones del ejercicio de referencia</b>; no es un notebook completo ni reemplaza la preparación del dataset.</p>
+<p>Prepara imágenes RGB de 128 × 128 y etiquetas enteras de 0 a 2 en <code>train_ds</code> y <code>val_ds</code>. El entrenamiento usa épocas fijas. La paciencia de la demostración es independiente.</p><details><summary>Ver el código de la configuración elegida</summary><pre id="code"></pre></details><button id="copyCode">Copiar código Keras</button>
+<div class="notice warning">Para cambiar el batch size, debes reconstruir los datasets de entrenamiento y validación con ese tamaño de lote. Cambiar únicamente el valor del control no altera los datasets que ya están en memoria en Colab. Mantén la semilla y las mismas particiones. Compara configuraciones mediante validación; reserva la prueba para la evaluación final del modelo elegido.</div>
+<p>Registra la exactitud y la pérdida de validación de la última época en ambos modelos. Si empleas parada temprana, aplica la misma regla en ambos y evalúa los pesos restaurados.</p></section><section id="lab4" class="card"><h2>4. Compara la evidencia de validación</h2>
+<p id="current"></p><p>Primero formula una hipótesis y después ejecuta el cambio en Colab. Registra aquí los valores <b>de validación</b>. No ajustes reiteradamente usando el conjunto de prueba.</p>
+
 <div class="grid"><div><h3>CNN original</h3><label for="baseAcc">Accuracy de validación (%)</label><input type="number" id="baseAcc" min="0" max="100" step="0.01" placeholder="Ingresa el valor real"><label for="baseLoss">Loss de validación</label><input type="number" id="baseLoss" min="0" step="0.0001" placeholder="Ingresa el valor real"><label for="baseTime">Tiempo de entrenamiento (s)</label><input type="number" id="baseTime" min="0" step="0.1" placeholder="Opcional"></div>
 <div><h3>CNN experimental</h3><label for="newAcc">Accuracy de validación (%)</label><input type="number" id="newAcc" min="0" max="100" step="0.01" placeholder="Ingresa el valor real"><label for="newLoss">Loss de validación</label><input type="number" id="newLoss" min="0" step="0.0001" placeholder="Ingresa el valor real"><label for="newTime">Tiempo de entrenamiento (s)</label><input type="number" id="newTime" min="0" step="0.1" placeholder="Opcional"></div></div>
-<button id="compare">Comparar resultados ingresados</button><div id="comparison" class="notice" aria-live="polite">Completa las métricas obtenidas en Colab para compararlas. El simulador no estima accuracy.</div>
+<button id="compare">Comparar resultados ingresados</button><div id="resultBars"></div><div id="comparison" class="notice" aria-live="polite">Completa las métricas obtenidas en Colab para compararlas. El simulador no estima accuracy.</div>
 <label for="conclusion">Conclusión fundamentada</label><textarea id="conclusion" placeholder="Conservaría ... porque los resultados de validación muestran ..."></textarea>
 <button id="copyReport">Copiar informe experimental</button>
-</section>
-<section class="card"><h2>4. Código Keras para probar la hipótesis</h2>
-<p>El código crea y compila una CNN nueva. <b>Usa los mismos datos y particiones del NB04</b>; no es un notebook completo ni reemplaza la preparación del dataset.</p>
-<pre id="code"></pre><button id="copyCode">Copiar código Keras</button>
-<div class="notice warning">Para cambiar el batch size, debes reconstruir los datasets de entrenamiento y validación con ese tamaño de lote. Cambiar únicamente el valor del control no altera los datasets que ya están en memoria en Colab. Mantén la semilla y las mismas particiones. Compara configuraciones mediante validación; reserva la prueba para la evaluación final del modelo elegido.</div>
-</section>
-<section class="card"><h2>5. Desafíos de reflexión</h2>
+<button id="download" class="secondary">Descargar informe TXT</button><output id="saveStatus"></output></section><section id="lab5" class="card"><h2>5. Comprueba tus decisiones</h2><div id="practice"></div><h3>Para profundizar</h3>
 <details><summary>¿Por qué 10 épocas no garantizan una mejor predicción?</summary><p>Más épocas ofrecen más oportunidades de ajustar los pesos, pero también pueden aumentar el sobreajuste. Compara las curvas de pérdida y accuracy de entrenamiento y validación.</p></details>
 <details><summary>¿Por qué más filtros o neuronas no siempre mejoran la generalización?</summary><p>Incrementan la capacidad y el número de parámetros, pero pueden aumentar el costo computacional y la tendencia a memorizar particularidades del entrenamiento.</p></details>
 <details><summary>¿Qué harías si validación sigue alta y prueba baja?</summary><p>Investiga primero la diferencia entre conjuntos, los errores por clase, el preprocesamiento y la representatividad de las imágenes. Un cambio arquitectónico por sí solo puede no resolver el problema.</p></details>
 <details><summary>¿Qué variable cambia el número de parámetros de la red?</summary><p>Los filtros y las neuronas densas modifican los parámetros entrenables. Épocas, batch size y learning rate afectan el entrenamiento, pero no el número de parámetros de esta arquitectura.</p></details>
-<p class="muted">Recurso de apoyo a la experimentación del NB04. HTML independiente, sin dependencias externas y sin entrenamiento dentro del navegador.</p>
-</section>
-</main>
+<p class="muted">Recurso de apoyo a la experimentación del ejercicio de referencia. HTML independiente, sin dependencias externas y sin entrenamiento dentro del navegador.</p>
+</section><a href="#real">↑ Volver al laboratorio</a></div></main>
 <script>
 'use strict';
 const $=id=>document.getElementById(id);
@@ -84,7 +115,7 @@ lr:'El learning rate regula el tamaño de los pasos de optimización. Valores de
 function config(){return Object.fromEntries(ids.map(id=>[id,$(id).value]));}
 function count(c){const [f1,f2]=c.filters.split(',').map(Number),d=Number(c.dense);return (3*3*3+1)*f1+(3*3*f1+1)*f2+(30*30*f2+1)*d+(d+1)*3;}
 function code(c){const [f1,f2]=c.filters.split(',');return [
-'# Reutiliza train_ds y val_ds del NB04; inicializa un modelo nuevo.',
+'# Reutiliza train_ds y val_ds del ejercicio de referencia; inicializa un modelo nuevo.',
 '# Conserva la semilla y las mismas particiones.',
 'import tensorflow as tf',
 'from tensorflow import keras',
@@ -109,12 +140,60 @@ function code(c){const [f1,f2]=c.filters.split(',');return [
 '',
 '# IMPORTANTE: reconstruye train_ds y val_ds si cambias batch size.',
 '# Tamaño seleccionado: '+c.batch,
-'# Si no cambias batch size, puedes reutilizar los datasets del NB04.',
+'# Si no cambias batch size, puedes reutilizar los datasets del ejercicio de referencia.',
 'historial_experimental = modelo_experimental.fit(',
 '    train_ds, validation_data=val_ds, epochs='+c.epochs+', verbose=1',
 ')',
 '# Compara resultados de VALIDACIÓN antes de utilizar el conjunto de prueba.'
 ].join('\n');}
+const groups=new Map(),fields=['hypothesis','newAcc','newLoss','newTime','conclusion'],keyOf=()=>JSON.stringify(config());
+let key=null;
+const numCL=(v,d=4)=>v.toLocaleString('es-CL',{maximumFractionDigits:d});
+function track(){
+ const c=config(),k=keyOf(),prev=key;
+ if(k!==prev){
+ if(prev)groups.set(prev,fields.map(id=>$(id).value));
+ key=k;fields.forEach((id,j)=>$(id).value=groups.get(k)?.[j]??'');
+ $('current').textContent='Experimento · '+c.epochs+' épocas · '+c.filters.replace(',',' / ')+' filtros · Dense '+c.dense+' · lote '+c.batch+' · tasa '+c.lr;
+ invalidate();
+ }
+ const base=count(original),n=count(c),max=Math.max(base,n);
+ $('parameterBars').innerHTML=bars('Parámetros entrenables',base,n,max,'');
+ $('impact').textContent=(n===base?'Misma cantidad de parámetros.':numCL(n-base)+' parámetros adicionales.')+' Con 360 imágenes y sin descartar el último lote, el plan completo pasa de '+(original.epochs*Math.ceil(360/original.batch))+' a '+(c.epochs*Math.ceil(360/c.batch))+' actualizaciones.';
+ $('cases').replaceChildren();
+ const seen=new Map(groups);seen.set(key,fields.map(id=>$(id).value));
+ for(const [id,values] of seen){
+ if(!values.some(Boolean)&&id!==key)continue;
+ const cfg=JSON.parse(id),opt=document.createElement('option');opt.value=id;opt.textContent=cfg.epochs+' épocas · '+cfg.filters.replace(',','/')+' filtros · '+cfg.dense+' neuronas · lote '+cfg.batch+' · tasa '+cfg.lr;
+ $('cases').append(opt)
+ }
+ $('cases').value=key;
+}
+function bars(title,a,b,max,unit){
+ return '<div class="bars"><b>'+title+'</b>'+[a,b].map((x,j)=>'<div><span>'+(j?'Experimental':'Original')+'</span><i style="--width:'+100*x/(max||1)+'%;--color:'+(j?'var(--accent)':'var(--muted)')+'"></i><strong>'+numCL(x,7)+unit+'</strong></div>').join('')+'</div>'
+}
+function invalidate(){
+ $('comparison').textContent='Introduce ambas exactitudes y pérdidas de validación para comparar.';
+ $('resultBars').replaceChildren();$('saveStatus').textContent='';
+}
+function valid(){
+ for(const id of ['baseAcc','baseLoss','newAcc','newLoss','baseTime','newTime']){
+ const e=$(id);if(id.endsWith('Time')&&!e.value&&!e.validity.badInput)continue;
+ if(numeric(id)===null){$('comparison').textContent='Revisa '+e.labels[0].textContent+' en la CNN '+(id.startsWith('base')?'original':'experimental')+'. '+(id.endsWith('Acc')?'Usa un porcentaje de 0 a 100.':'Usa un número mayor o igual que cero.');e.focus();return false}
+ }return true
+}
+function assess(){
+ invalidate();if(!valid())return false;
+ const [a,b,l,m,t,u]=['baseAcc','newAcc','baseLoss','newLoss','baseTime','newTime'].map(numeric);
+ $('resultBars').innerHTML=bars('Exactitud de validación · mayor es mejor',a,b,100,' %')+bars('Pérdida de validación · menor es mejor',l,m,Math.max(l,m),'')+(t!==null&&u!==null?bars('Duración del entrenamiento',t,u,Math.max(t,u),' s'):'');
+ const delta=v=>v===0?'0':(v>0?'+':'−')+(Math.abs(v)<1e-7?Math.abs(v).toExponential(2):numCL(Math.abs(v),7));
+ const flags=[Math.sign(b-a),Math.sign(l-m)],up=flags.includes(1),down=flags.includes(-1);
+ const msg=up&&down?'Las métricas favorecen a modelos distintos. Justifica cuál priorizas según el objetivo.':!up&&!down?'Las dos métricas coinciden. Compara también el costo de entrenar.':'La '+(up?'CNN experimental':'CNN original')+' mejora '+(flags.includes(0)?'una métrica y empata en la otra.':'ambas métricas de validación.');
+ const n=ids.filter(i=>config()[i]!==original[i]).length;
+ $('comparison').textContent='Exactitud '+delta(b-a)+' puntos porcentuales · Pérdida '+delta(m-l)+'. '+msg+' '+(n===0?'Las configuraciones son iguales. Una diferencia puede deberse al azar. ':n>1?'Cambiaste varios componentes. No puedes aislar el efecto de uno solo. ':'')+'Repite el experimento y reserva la prueba para el modelo elegido.';
+ return true
+}
+
 function update(){
 const c=config(),changed=ids.filter(id=>c[id]!==original[id]),n=count(c),[f1,f2]=c.filters.split(',').map(Number);
 $('epochsVal').textContent=c.epochs;$('denseVal').textContent=c.dense;
@@ -123,20 +202,88 @@ $('shape').textContent='30 × 30 × '+f2;$('flat').textContent=(900*f2).toLocale
 $('steps').textContent=Math.ceil(360/Number(c.batch));
 $('architecture').innerHTML='<table><thead><tr><th>Capa</th><th>Original</th><th>Experimental</th></tr></thead><tbody>'+
 [['Entrada','128×128×3','128×128×3'],['Conv2D + MaxPooling','16 filtros · 63×63',''+f1+' filtros · 63×63'],['Conv2D + MaxPooling','32 filtros · 30×30',f2+' filtros · 30×30'],['Flatten','28.800 valores',(900*f2).toLocaleString('es-CL')+' valores'],['Dense','32 neuronas',c.dense+' neuronas'],['Softmax','3 clases','3 clases']].map(r=>'<tr>'+r.map(v=>'<td>'+v+'</td>').join('')+'</tr>').join('')+'</tbody></table>';
-$('changeFeedback').textContent=changed.length===0?'Configuración original: selecciona un cambio para formular una hipótesis.':changed.length===1?'Un componente modificado ('+changed[0]+'): adecuado para un experimento controlado.':'Atención: has cambiado '+changed.length+' componentes. Para el NB04 se recomienda modificar solo uno y conservar los demás.';
+$('changeFeedback').textContent=changed.length===0?'Configuración original: selecciona un cambio para formular una hipótesis.':changed.length===1?'Un componente modificado ('+({epochs:'épocas',filters:'filtros',batch:'tamaño del lote',lr:'tasa de aprendizaje',dense:'neuronas densas'})[changed[0]]+'): adecuado para un experimento controlado.':'Atención: has cambiado '+changed.length+' componentes. En este ejercicio se recomienda modificar solo uno y conservar los demás.';
 $('changeFeedback').className='notice'+(changed.length>1?' warning':'');
 $('interpretation').textContent=changed.length?changed.map(k=>explanations[k]).join(' '):'Sin modificaciones: la red tiene la misma arquitectura e hiperparámetros que la CNN inicial.';
-$('code').textContent=code(c);
+$('code').textContent=code(c);track();
 }
 function diagnose(){const msg={general:'Este patrón coincide con el caso observado: entrenamiento y validación altos, prueba menor. Investiga diferencias entre conjuntos y errores por clase; no presupongas que la solución es ampliar la red.',overfit:'Cuando entrenamiento es alto y validación baja, considera sobreajuste y revisa regularización, capacidad y datos. No describe exactamente la ejecución observada.',underfit:'Si entrenamiento y validación son bajos, revisa aprendizaje, capacidad, hiperparámetros y calidad de los datos.',unknown:'Es razonable pedir más evidencia: matriz de confusión, ejemplos mal clasificados, curvas y comparación entre conjuntos.'};$('diagnosisFeedback').textContent=msg[$('diagnosis').value];}
 function numeric(id){const e=$(id);if(e.value.trim()==='')return null;const n=Number(e.value);return Number.isFinite(n)&&n>=0&&((id.endsWith('Acc')&&n<=100)||!id.endsWith('Acc'))?n:null;}
-function compare(){const a=numeric('baseAcc'),b=numeric('newAcc'),l=numeric('baseLoss'),m=numeric('newLoss');if([a,b,l,m].some(x=>x===null)){$('comparison').textContent='Ingresa accuracy entre 0 y 100 y loss no negativa de ambos modelos, obtenidas en validación.';return;}
-const da=b-a,dl=m-l,fmt=n=>n.toFixed(2);
-let s='Cambio de accuracy de validación: '+(da>=0?'+':'')+fmt(da)+' puntos porcentuales. Cambio de loss: '+(dl>=0?'+':'')+fmt(dl)+'. ';
-s+=(da>0&&dl<0)?'Ambas métricas favorecen al modelo experimental.':(da<0&&dl>0)?'Ambas métricas favorecen al modelo original.':'Las métricas no ofrecen una mejora inequívoca; examina curvas, variabilidad y costo.';
-const t=numeric('baseTime'),u=numeric('newTime');if(t!==null&&u!==null)s+=' Tiempo: '+fmt(t)+' s → '+fmt(u)+' s.';
-s+=' La comparación es exploratoria y no sustituye la evaluación final sobre prueba.';$('comparison').textContent=s;}
-function report(){const c=config();return ['LABORATORIO CNN — Informe experimental','Configuración: '+JSON.stringify(c),'Parámetros: '+count(c),'Hipótesis: '+$('hypothesis').value,'Accuracy validación original/experimental: '+$('baseAcc').value+' / '+$('newAcc').value,'Loss validación original/experimental: '+$('baseLoss').value+' / '+$('newLoss').value,'Tiempo (s) original/experimental: '+$('baseTime').value+' / '+$('newTime').value,'Interpretación: '+$('comparison').textContent,'Conclusión: '+$('conclusion').value].join('\n');}
+function report(){const c=config();return ['LABORATORIO CNN — Informe experimental','Configuración original '+JSON.stringify(original),'Configuración experimental '+JSON.stringify(c),'Parámetros: '+count(c),'Hipótesis: '+$('hypothesis').value,'Accuracy validación original/experimental: '+$('baseAcc').value+' / '+$('newAcc').value,'Loss validación original/experimental: '+$('baseLoss').value+' / '+$('newLoss').value,'Tiempo (s) original/experimental: '+$('baseTime').value+' / '+$('newTime').value,'Interpretación: '+$('comparison').textContent,'Conclusión: '+$('conclusion').value].join('\n');}
 async function copy(t,button){try{await navigator.clipboard.writeText(t);const old=button.textContent;button.textContent='Copiado';setTimeout(()=>button.textContent=old,1500);}catch(e){const el=document.createElement('textarea');el.value=t;document.body.appendChild(el);el.select();document.execCommand('copy');el.remove();button.textContent='Texto seleccionado/copiadο';}}
-ids.forEach(id=>$(id).addEventListener('input',update));$('diagnosis').addEventListener('change',diagnose);$('reset').addEventListener('click',()=>{ids.forEach(id=>$(id).value=original[id]);update();});$('compare').addEventListener('click',compare);$('copyCode').addEventListener('click',()=>copy($('code').textContent,$('copyCode')));$('copyReport').addEventListener('click',()=>copy(report(),$('copyReport')));update();diagnose();
-</script></body></html>
+ids.forEach(id=>$(id).addEventListener('input',update));$('diagnosis').addEventListener('change',diagnose);$('reset').addEventListener('click',()=>{ids.forEach(id=>$(id).value=original[id]);update();});$('compare').addEventListener('click',assess);$('copyCode').addEventListener('click',()=>copy($('code').textContent,$('copyCode')));$('copyReport').addEventListener('click',()=>{if(assess())copy(report(),$('copyReport'))});update();diagnose();
+$('cases').onchange=()=>{const c=JSON.parse($('cases').value);ids.forEach(id=>$(id).value=c[id]);update()};
+['baseAcc','baseLoss','baseTime','newAcc','newLoss','newTime'].forEach(id=>$(id).addEventListener('input',invalidate));
+$('download').onclick=()=>{if(!assess())return;const link=document.createElement('a'),url=URL.createObjectURL(new Blob([report()],{type:'text/plain;charset=utf-8'}));link.href=url;link.download='Informe-CNN.txt';link.click();setTimeout(()=>URL.revokeObjectURL(url),1500);$('saveStatus').textContent='Informe preparado.'};
+const tasks=[
+ ['¿Qué permite concluir la diferencia entre 98 % en validación y 76 % en prueba?',['Demuestra sobreajuste','Hay una brecha que investigar'],1,'Revisa las particiones y el preprocesamiento. Esas dos cifras por sí solas no identifican la causa.'],
+ ['Si pasas de 5 a 10 épocas y mantienes la arquitectura, ¿qué aumenta?',['Las actualizaciones previstas','Los parámetros entrenables'],0,'Con lotes de 16 y 360 imágenes pasas de 115 a 230 actualizaciones previstas. Los pesos cambian de valor, pero su cantidad es la misma.'],
+ ['La exactitud sube y la pérdida también. ¿Qué puede estar ocurriendo?',['Hay más aciertos y algunos errores más seguros','Es matemáticamente imposible'],0,'La entropía cruzada penaliza con fuerza los errores de alta confianza. La exactitud solo cuenta aciertos.'],
+ ['¿Qué conjunto conviene usar para elegir la tasa de aprendizaje?',['Prueba','Validación'],1,'Si eliges la tasa usando prueba, pierdes una evaluación independiente al final.']
+];
+tasks.forEach(([q,options,correct,why],j)=>{const a=document.createElement('article');a.innerHTML='<h3>'+(j+1)+'. '+q+'</h3><div></div><p role="status"></p>';options.forEach((name,k)=>{const b=document.createElement('button');b.textContent=name;b.className='secondary';b.onclick=()=>{a.querySelectorAll('button').forEach(e=>e.setAttribute('aria-pressed',e===b));a.querySelector('p').textContent=(k===correct?'Correcto. ':'Revisa tu decisión. ')+why};a.querySelector('div').append(b)});$('practice').append(a)});
+
+</script><script>
+(()=>{
+const el=id=>document.getElementById(id),svg=el('ograph'),reduced=matchMedia('(prefers-reduced-motion: reduce)'),
+train=[1.09,1.01,.92,.79,.67,.56,.50,.42,.36,.30,.25,.21,.17,.14,.11,.09,.07],
+val=[1.12,1.06,.96,.85,.74,.64,.66,.50,.45,.39,.35,.32,.38,.49,.62,.72,.81],
+fmt=v=>v.toFixed(2).replace('.',','),green='#d5f883',blue='#76e2f6',orange='#ffb08e',gray='#bdcce0',base='#162030';
+let patience=3,record=[],end,times,t=0,playing=false,id,start,old='';
+function setup(p){
+ patience=p;let best=0;record=[];
+ for(let j=0;j<val.length;j++){if(val[j]<val[best])best=j;record.push(best);if(j-best===p)break}
+ end=record.length-1;times=end===6?[0,2,4,6,8,10,13]:[0,1,2,3,4,5,6,7,8,9,10,11,...Array.from({length:p},(_,k)=>11+4*(k+1)/p)];
+ [...el('opat').children].forEach((e,j)=>e.setAttribute('aria-pressed',[1,2,3,5][j]===p));
+ el('ores').textContent='Con paciencia '+p+', el entrenamiento se detiene en la época '+(end+1)+' y recupera la época '+(best+1)+' (pérdida '+fmt(val[best])+').'+(p===1?' La espera corta impide observar la mejora de la época 8.':'');
+ el('opy').textContent='from tensorflow.keras.callbacks import EarlyStopping\n\nparada = EarlyStopping(\n    monitor="val_loss",\n    mode="min",\n    patience='+p+',\n    min_delta=0,\n    restore_best_weights=True\n)\n\n# En model.fit, incluye callbacks=[parada]';
+ old='';
+}
+function render(time){
+ t=Math.min(20,Math.max(0,time));const i=times.findLastIndex(x=>x<=t),b=record[i],wait=i-b,finish=t>=17.5,stop=i===end,frac=i===end||reduced.matches?0:(t-times[i])/(times[i+1]-times[i]);
+ const phase=finish?6:stop?5:i>=12?4:i>=7?3:i===6?2:i>=4?1:0;
+ const [tag,title,text]=[
+ ['Subajuste','La red aún no se ajusta bien','Ambas pérdidas son altas. Buscamos que las dos bajen.'],
+ ['Aprendizaje','Las dos curvas bajan','La red también mejora en los ejemplos de validación, que no usa para ajustar sus pesos.'],
+ ['Seguimiento','Un repunte aislado','Una subida aislada puede ser temporal.'],
+ ['Ajuste adecuado','La validación vuelve a mejorar','Guardamos los pesos cada vez que la curva naranja alcanza un mínimo nuevo.'],
+ ['Sobreajuste','Las curvas se separan','Baja la pérdida de entrenamiento, pero sube la de validación.'],
+ ['Parada temprana','Paramos en la época '+(end+1),patience===1?'La primera subida agotó la paciencia. Esta regla puede detener el entrenamiento demasiado pronto.':'Se agotó la paciencia. Van '+patience+' épocas sin mejorar el mínimo de validación.'],
+ ['Recuperación','Recuperamos la época '+(b+1),'Su pérdida de validación fue '+fmt(val[b])+', frente a '+fmt(val[end])+' al parar. Falta la prueba final.']
+ ][phase];
+ if(old!==phase){old=phase;el('ophase').textContent=tag+' · Datos simulados';el('otitle').textContent=title;el('ostory').textContent=text}
+ const shown=finish?b:i;
+ el('otr').textContent=fmt(train[shown]);el('ova').textContent=fmt(val[shown]);el('oepoch').textContent=finish?(b+1)+' ✓':i+1;el('obest').textContent=fmt(val[b])+' · E'+(b+1);el('owait').textContent=finish?'Fin':wait+' / '+patience;
+ const compact=svg.clientWidth<600,W=compact?360:1040,H=compact?259:322,L=compact?43:72,R=W-(compact?16:30),T=compact?32:39,B=H-(compact?47:54),fs=compact?14:20,x=j=>L+(R-L)*j/16,y=v=>B-(B-T)*v/1.2;
+ let s='';const label=(a,h,str,anchor='middle',color=gray)=>s+='<text x="'+a+'" y="'+h+'" text-anchor="'+anchor+'" font-size="'+fs+'" font-weight="550" fill="'+color+'">'+str+'</text>';
+ const line=(a,g,c,d,col,sw=1,dash='')=>s+='<line x1="'+a+'" y1="'+g+'" x2="'+c+'" y2="'+d+'" stroke="'+col+'" stroke-width="'+sw+'" stroke-dasharray="'+dash+'"/>';
+ label(L,fs,'Pérdida ↓','start');label((L+R)/2,H-3,'Época');
+ for(let j=0;j<=4;j++){let h=y(.3*j);line(L,h,R,h,'#42536b');label(L-9,h+fs*.34,(j*.3).toFixed(1).replace('.',','),'end')}
+ for(let j of [0,3,6,9,11,14,16])label(x(j),B+fs+5,j+1,'middle',finish&&j===b?green:gray);
+ if(i>0&&i!==b){s+='<rect x="'+x(b)+'" y="'+T+'" width="'+(x(i+frac)-x(b))+'" height="'+(B-T)+'" fill="#ffb08e" opacity=".065"/>';line(x(b),T,x(b),B,green,2,'5 5')}
+ function curve(arr,col,diamond){
+ let pts=arr.slice(0,i+1).map((v,j)=>x(j)+','+y(v));
+ const xx=x(i+frac),yy=y(arr[i]+frac*((arr[i+1]??arr[i])-arr[i]));pts.push(xx+','+yy);
+ s+='<polyline points="'+pts.join(' ')+'" stroke="'+col+'" stroke-linejoin="round" stroke-width="'+(compact?3:4)+'" fill="none"/>';
+ const rad=compact?4:6;
+ for(let j=0;j<=i;j++){let a=x(j),h=y(arr[j]);s+=diamond?'<path d="M'+a+' '+(h-rad)+'l'+rad+' '+rad+' -'+rad+' '+rad+' -'+rad+' -'+rad+'Z" fill="'+col+'"/>':'<circle cx="'+a+'" cy="'+h+'" r="'+(rad*.75)+'" fill="'+col+'"/>'}
+ if(!finish)s+='<circle cx="'+xx+'" cy="'+yy+'" r="'+(rad+1)+'" stroke="'+col+'" stroke-width="3" fill="'+base+'"/>'
+ }
+ curve(train,blue,false);curve(val,orange,true);
+ if(i>0&&(finish||wait||i===11)){s+='<circle cx="'+x(b)+'" cy="'+y(val[b])+'" r="'+(compact?8:12)+'" stroke="'+green+'" stroke-width="3" fill="none"/>';label(x(b),fs,'Mín. E'+(b+1),'middle',green)}
+ svg.setAttribute('viewBox','0 0 '+W+' '+H);svg.innerHTML=s;svg.setAttribute('aria-label','Pérdida en la época '+(shown+1)+'. Entrenamiento '+fmt(train[shown])+'. Validación '+fmt(val[shown])+'. Mínimo en época '+(b+1));
+ el('oscrub').value=t;el('oclock').textContent=Math.floor(t)+' / 20 s';el('oprev').disabled=t===0;el('onext').disabled=finish;
+ el('oplay').textContent=reduced.matches?finish?'Inicio':'Siguiente época':playing?'Ⅱ Pausar':t===20?'▶ Repetir':t?'▶ Continuar':'▶ Ver demostración'
+}
+function jump(n){cancelAnimationFrame(id);playing=false;render(n)}
+function run(){jump(t===20?0:t);playing=true;start=performance.now()-t*1000;function tick(now){if(!playing)return;let sec=(now-start)/1000;if(sec>=20)return jump(20);render(sec);id=requestAnimationFrame(tick)}id=requestAnimationFrame(tick)}
+function next(){jump(times.find(v=>v>t)??(t<17.5?20:0))}
+el('oplay').onclick=()=>reduced.matches?next():playing?jump(t):run();
+el('oprev').onclick=()=>jump(times.findLast(v=>v<t)??0);el('onext').onclick=next;el('oreplay').onclick=()=>{jump(0);if(!reduced.matches)run()};
+el('oscrub').oninput=e=>jump(+e.target.value);
+[...el('opat').children].forEach((e,j)=>e.onclick=()=>{setup([1,2,3,5][j]);jump(20)});
+[...el('oquiz').children].forEach((e,j)=>e.onclick=()=>el('ofeed').textContent=(j?'Correcto. ':'Revisa la curva naranja. ')+'Con los datos de esta demostración, se detiene en la época 15 y se recuperan los pesos de la 12. El mínimo de entrenamiento no determina la elección.');
+window.addEventListener('resize',()=>render(t));reduced.addEventListener('change',()=>jump(0));setup(3);render(0);
+})();
+</script>
+</body></html>
